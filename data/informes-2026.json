@@ -12968,7 +12968,8 @@
      "Jul",
      "Ago",
      "Sep",
-     "Oct"
+     "Oct",
+     "Nov"
     ],
     "filas": [
      {
@@ -12982,9 +12983,10 @@
        67,
        22,
        47,
-       7
+       7,
+       50
       ],
-      "t": 289
+      "t": 339
      },
      {
       "p": "Workshop · junio",
@@ -12994,6 +12996,7 @@
        0,
        0,
        214,
+       0,
        0,
        0,
        0,
@@ -13012,6 +13015,7 @@
        0,
        136,
        3,
+       0,
        0
       ],
       "t": 139
@@ -13027,6 +13031,7 @@
        0,
        0,
        49,
+       0,
        0
       ],
       "t": 49
@@ -13040,6 +13045,7 @@
        8,
        2,
        1,
+       0,
        0,
        0,
        0
@@ -13057,9 +13063,10 @@
        0,
        5,
        12,
-       7
+       7,
+       6
       ],
-      "t": 24
+      "t": 30
      },
      {
       "p": "Upsell Aceleradora",
@@ -13072,7 +13079,8 @@
        1,
        0,
        3,
-       1
+       1,
+       0
       ],
       "t": 5
      },
@@ -13087,9 +13095,26 @@
        0,
        0,
        1,
+       1,
+       2
+      ],
+      "t": 4
+     },
+     {
+      "p": "Cáscara TV",
+      "v": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
        1
       ],
-      "t": 2
+      "t": 1
      }
     ],
     "totales": [
@@ -13101,10 +13126,11 @@
      69,
      163,
      115,
-     16
+     16,
+     59
     ],
-    "total": 751,
-    "foot": "751 unidades entre febrero y octubre (noviembre todavía no está cargado). El curso suma 289 y los dos workshops 353, a un ticket de US$27. Son ventas cerradas por fecha de cierre, no facturación: la planilla descuenta las reservas caídas y los planes de pago reparten el cobro en cuotas."
+    "total": 810,
+    "foot": "810 unidades entre febrero y noviembre. <b>Noviembre es el mes más alto del curso desde julio: 50 ventas cerradas contra 7 en octubre</b>, por un valor de contrato de US$94.100. Founders cerró 6 por US$25.000 y Founders Group 2 por US$4.600; aparece además la primera venta de Cáscara TV. El curso suma 339 en el año y los dos workshops 353, a un ticket de US$27. Son ventas cerradas por fecha de cierre, no facturación: la planilla descuenta las reservas caídas y los planes de pago reparten el cobro en cuotas."
    }
   },
   "sections": [
