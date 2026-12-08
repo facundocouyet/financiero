@@ -12778,7 +12778,7 @@
   "title": "Informes 2026 · Cáscara Collective",
   "kicker": "Reporte interno · Uso entre socios",
   "h1": "Informes <span class=\"em\">2026</span>",
-  "lede": "Los primeros diez meses del año, mes a mes y en conjunto. Cada informe se lee con dos números — <b>el trabajo del mes</b> (lo facturado y sus costos) y <b>la caja</b> (lo que realmente entró y salió) — con el detalle completo de la planilla a un clic.",
+  "lede": "Los primeros once meses del año, mes a mes y en conjunto. Cada informe se lee con dos números — <b>el trabajo del mes</b> (lo facturado y sus costos) y <b>la caja</b> (lo que realmente entró y salió) — con el detalle completo de la planilla a un clic.",
   "dash": {
    "kpis": [
     {
@@ -12806,66 +12806,66 @@
    "donuts": [
     {
      "t": "De dónde vino la caja",
-     "sub": "US$585.592 cobrados · 10 meses",
-     "donut": "conic-gradient(var(--cc-blue) 0 60.41%, var(--cc-ink) 60.41% 74.49%, var(--cc-ink-muted) 74.49% 81.01%, var(--cc-ink-faint) 81.01% 100%)",
-     "centerBig": "US$586k",
+     "sub": "US$664.166 cobrados · 11 meses",
+     "donut": "conic-gradient(var(--cc-blue) 0 61.15%, var(--cc-ink) 61.15% 75.90%, var(--cc-ink-muted) 75.90% 83.26%, var(--cc-ink-faint) 83.26% 100%)",
+     "centerBig": "US$664k",
      "centerLabel": "Cobrado",
      "legend": [
       {
        "dot": "var(--cc-blue)",
        "nm": "Curso B2C",
-       "amt": "US$353.765",
-       "pc": "60%"
+       "amt": "US$406.108",
+       "pc": "61%"
       },
       {
        "dot": "var(--cc-ink)",
        "nm": "Cáscara Founders",
-       "amt": "US$82.438",
-       "pc": "14%"
+       "amt": "US$98.021",
+       "pc": "15%"
       },
       {
        "dot": "var(--cc-ink-muted)",
        "nm": "0800",
-       "amt": "US$38.197",
+       "amt": "US$48.845",
        "pc": "7%"
       },
       {
        "dot": "var(--cc-ink-faint)",
        "nm": "Otras entradas",
        "amt": "US$111.192",
-       "pc": "19%"
+       "pc": "17%"
       }
      ]
     },
     {
      "t": "En qué se fue la plata",
-     "sub": "US$490.791 de costos · 10 meses",
-     "donut": "conic-gradient(var(--cc-ink) 0 45.4%, var(--cc-ink-muted) 45.4% 77.2%, var(--cc-blue) 77.2% 96.5%, var(--cc-ink-faint) 96.5% 100%)",
-     "centerBig": "US$491k",
+     "sub": "US$569.654 de costos · 11 meses",
+     "donut": "conic-gradient(var(--cc-ink) 0 45.42%, var(--cc-ink-muted) 45.42% 77.02%, var(--cc-blue) 77.02% 95.68%, var(--cc-ink-faint) 95.68% 100%)",
+     "centerBig": "US$570k",
      "centerLabel": "Costos",
      "legend": [
       {
        "dot": "var(--cc-ink)",
        "nm": "Reparto a los cinco",
-       "amt": "US$223.017",
+       "amt": "US$258.710",
        "pc": "45%"
       },
       {
        "dot": "var(--cc-ink-muted)",
        "nm": "Equipo y producción",
-       "amt": "US$156.046",
+       "amt": "US$180.013",
        "pc": "32%"
       },
       {
        "dot": "var(--cc-blue)",
        "nm": "Comercial del curso B2C",
-       "amt": "US$94.794",
+       "amt": "US$106.295",
        "pc": "19%"
       },
       {
        "dot": "var(--cc-ink-faint)",
        "nm": "Herramientas y otros",
-       "amt": "US$16.934",
+       "amt": "US$24.636",
        "pc": "4%"
       }
      ]
@@ -12944,11 +12944,18 @@
       "factH": 48,
       "cobH": 66,
       "m": "Octubre"
+     },
+     {
+      "v": "US$137.898",
+      "vCob": "US$78.574",
+      "factH": 145,
+      "cobH": 82,
+      "m": "Noviembre"
      }
     ],
-    "foot": "Octubre facturó US$45.875 y cobró US$67.428; septiembre había facturado US$142.900 y cobrado US$104.139. La barra llena es lo facturado por el trabajo del mes; la de contorno, lo que se cobró."
+    "foot": "Noviembre facturó US$137.898 y cobró US$78.574: es el mes más alto del año en facturación. Octubre había facturado US$45.875 y cobrado US$67.428. La barra llena es lo facturado por el trabajo del mes; la de contorno, lo que se cobró."
    },
-   "dashNote": "<b>Facturación = cobrado + falta cobrar</b> (US$617.408 = 572.942 + 44.466). A la cuenta entraron US$585.592 en total: esos US$572.942 de facturación más US$12.650 de las cuentas personales de Juana y Fede, que no son ventas.",
+   "dashNote": "<b>Facturación = cobrado + falta cobrar</b> (US$755.306 = 651.516 + 103.790). A la cuenta entraron US$664.166 en total: esos US$651.516 de facturación más US$12.650 de las cuentas personales de Juana y Fede, que no son ventas. <b>Desde noviembre 0800 incluye a Livo</b>; en los meses anteriores Livo figura aparte.",
    "unidades": {
     "t": "Las unidades vendidas, mes a mes",
     "sub": "Ventas cerradas por producto, según la fecha de cierre en Airtable",
@@ -13097,7 +13104,7 @@
      16
     ],
     "total": 751,
-    "foot": "751 unidades entre febrero y octubre. El curso suma 289 y los dos workshops 353, a un ticket de US$27. Son ventas cerradas por fecha de cierre, no facturación: la planilla descuenta las reservas caídas y los planes de pago reparten el cobro en cuotas."
+    "foot": "751 unidades entre febrero y octubre (noviembre todavía no está cargado). El curso suma 289 y los dos workshops 353, a un ticket de US$27. Son ventas cerradas por fecha de cierre, no facturación: la planilla descuenta las reservas caídas y los planes de pago reparten el cobro en cuotas."
    }
   },
   "sections": [
@@ -13435,7 +13442,7 @@
     ]
    }
   ],
-  "footer": "<b>Moneda:</b> dólares (US$). &nbsp;·&nbsp; <b>Cómo se lee:</b> \"trabajo\" = lo facturado por el trabajo del mes y sus costos; \"caja\" = lo que realmente entró y salió de la cuenta. &nbsp;·&nbsp; Números según planillas <b>Informes 2026</b> y <b>Gestión 2026</b> (Informes actualizada a octubre; libro diario al 10 de noviembre)."
+  "footer": "<b>Moneda:</b> dólares (US$). &nbsp;·&nbsp; <b>Cómo se lee:</b> \"trabajo\" = lo facturado por el trabajo del mes y sus costos; \"caja\" = lo que realmente entró y salió de la cuenta. &nbsp;·&nbsp; Números según planillas <b>Informes 2026</b> y <b>Gestión 2026</b> (Informes actualizada a noviembre; libro diario al 6 de diciembre)."
  },
  "unidades": [
   {
