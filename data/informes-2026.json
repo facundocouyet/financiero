@@ -3,7 +3,7 @@
   "titulo": "Informes 2026 · Cáscara Collective",
   "moneda": "USD",
   "uso": "interno entre socios",
-  "actualizado": "2026-11",
+  "actualizado": "2026-12",
   "fuentes": [
    "Informes 2026 (4).xlsx (resumen mensual, octubre cerrado)",
    "Gestión 2026 (4).xlsx (libro diario al 10 de noviembre + económico + cuentas + distribución)",
@@ -2910,6 +2910,127 @@
      "nota": "La página de Notion muestra US$3.254: dos subtotales quedaron sin actualizar (edición 1.002 y diseño 890)."
     }
    }
+  },
+  {
+   "key": "noviembre",
+   "label": "Noviembre",
+   "n": 11,
+   "facturado": 137898,
+   "costos": 60160,
+   "resTrabajo": 77738,
+   "cobrado": 78574,
+   "pagado": 115266,
+   "resCaja": -36692,
+   "saldoInicial": 85056.93,
+   "saldoFinal": 48364.64,
+   "socios": {
+    "Facu": 6224,
+    "Fede": 8104,
+    "Juana": 5981
+   },
+   "ingresos": [
+    {
+     "n": "La cáscara · B2C",
+     "eco": 95750,
+     "fin": 52343,
+     "tag": "b2c"
+    },
+    {
+     "n": "Cáscara Founders",
+     "eco": 31500,
+     "fin": 15583
+    },
+    {
+     "n": "0800",
+     "eco": 10648,
+     "fin": 10648
+    }
+   ],
+   "egresos": [
+    {
+     "n": "Reparto a los cinco",
+     "eco": 35693,
+     "fin": 61621
+    },
+    {
+     "n": "Contenido y diseño",
+     "eco": 14891,
+     "fin": 16572
+    },
+    {
+     "n": "Resto del equipo",
+     "eco": 9076,
+     "fin": 11618
+    },
+    {
+     "n": "Comercial · B2C",
+     "eco": 0,
+     "fin": 13083
+    },
+    {
+     "n": "Herramientas y otros",
+     "eco": 500,
+     "fin": 12373
+    }
+   ],
+   "totalIngresos": {
+    "facturado": 137897.87,
+    "cobrado": 78573.87
+   },
+   "totalEgresos": {
+    "costo": 60160.25,
+    "pagado": 115266.16
+   },
+   "nota": "<b>Facturado / del mes</b> = el trabajo de noviembre y sus costos. <b>Caja</b> = lo que entró y salió de la cuenta. <b>Provisorio.</b> El económico de noviembre está a medio cargar: <b>comercial del curso (US$13.083 en caja), herramientas (US$3.589), inversión (US$3.613), el evento (US$2.927), comisiones (US$689) y otros gastos (US$1.055) no tienen costo cargado</b>. Con esas líneas al nivel de lo pagado el costo del mes sería cerca de US$85.100 y el resultado del trabajo US$52.800 en lugar de US$77.738. El número de arriba es un techo, no el resultado del mes. <b>El saldo no empalma con octubre en este sitio.</b> La planilla corrigió septiembre y octubre hacia abajo en US$13.424: cierra octubre en US$85.057 y este informe de octubre lo muestra en US$97.605. Noviembre arranca de los US$85.057 de la planilla, así que la cadena de saldos queda cortada hasta que se corrijan septiembre y octubre. Desde noviembre <b>0800 incluye Livo</b>: son US$5.000 de Livo, US$5.000 de Coderhouse y US$648 de Lola.",
+   "proporciones": {
+    "ingresos": {
+     "base": "caja",
+     "total": 78574,
+     "partes": [
+      {
+       "cat": "Curso B2C",
+       "val": 52343,
+       "pct": 67
+      },
+      {
+       "cat": "Founders",
+       "val": 15583,
+       "pct": 20
+      },
+      {
+       "cat": "0800",
+       "val": 10648,
+       "pct": 14
+      }
+     ]
+    },
+    "egresos": {
+     "base": "costo del mes",
+     "total": 60160,
+     "partes": [
+      {
+       "cat": "Reparto a los cinco",
+       "val": 35693,
+       "pct": 59
+      },
+      {
+       "cat": "Contenido y diseño",
+       "val": 14891,
+       "pct": 25
+      },
+      {
+       "cat": "Resto del equipo",
+       "val": 9076,
+       "pct": 15
+      },
+      {
+       "cat": "Herramientas y otros",
+       "val": 500,
+       "pct": 1
+      }
+     ]
+    }
+   }
   }
  ],
  "resumenes": {
@@ -3062,6 +3183,13 @@
    "pagado": 95825.0,
    "resCaja": -28396.53,
    "saldoFinal": 97605.0
+  },
+  {
+   "mes": "Noviembre",
+   "cobrado": 78573.87,
+   "pagado": 115266.16,
+   "resCaja": -36692.29,
+   "saldoFinal": 48364.64
   }
  ],
  "cursoB2CMensual": [
@@ -12324,6 +12452,326 @@
      "pageLabel": "Proyección · noviembre y diciembre 2026"
     }
    ]
+  },
+  "noviembre": {
+   "screenLabel": "Noviembre",
+   "title": "Noviembre 2026 · Cáscara Collective",
+   "detail": "month",
+   "detalle": {
+    "ingresos": [
+     {
+      "n": "La cáscara · B2C",
+      "eco": 95750,
+      "fin": 52343,
+      "tag": "b2c"
+     },
+     {
+      "n": "Cáscara Founders",
+      "eco": 31500,
+      "fin": 15583
+     },
+     {
+      "n": "0800",
+      "eco": 10648,
+      "fin": 10648
+     }
+    ],
+    "egresos": [
+     {
+      "n": "Reparto a los cinco",
+      "eco": 35693,
+      "fin": 61621
+     },
+     {
+      "n": "Contenido y diseño",
+      "eco": 14891,
+      "fin": 16572
+     },
+     {
+      "n": "Resto del equipo",
+      "eco": 9076,
+      "fin": 11618
+     },
+     {
+      "n": "Comercial · B2C",
+      "eco": 0,
+      "fin": 13083
+     },
+     {
+      "n": "Herramientas y otros",
+      "eco": 500,
+      "fin": 12373
+     }
+    ]
+   },
+   "slides": [
+    {
+     "type": "cover",
+     "label": "Portada · Noviembre",
+     "kicker": "Informe mensual · 2026",
+     "no": "Mes 11",
+     "month": "Noviembre",
+     "sub": "Los números de noviembre: lo facturado y sus costos, lo que entró y salió de la cuenta. El costo del mes está incompleto — ver la nota.",
+     "meta": [
+      {
+       "label": "Resultado del trabajo",
+       "value": "+US$77.738 *"
+      },
+      {
+       "label": "Resultado de caja",
+       "value": "−US$36.692"
+      },
+      {
+       "label": "Saldo final",
+       "value": "US$48.365"
+      }
+     ]
+    },
+    {
+     "type": "lecturas",
+     "label": "Las dos lecturas",
+     "kicker": "01 · El mes en dos lecturas",
+     "title": "El trabajo y la <span class=\"em\">caja</span>",
+     "trabajo": {
+      "tag": "El trabajo del mes",
+      "sub": "Lo facturado por el trabajo de noviembre y sus costos. El costo está incompleto.",
+      "io": [
+       {
+        "l": "Facturado",
+        "v": "US$137.898"
+       },
+       {
+        "l": "Costos cargados",
+        "v": "US$60.160"
+       }
+      ],
+      "resL": "Resultado del trabajo · provisorio",
+      "resFig": "+US$77.738"
+     },
+     "caja": {
+      "tag": "La caja del mes",
+      "sub": "La plata que realmente entró y salió de la cuenta en noviembre.",
+      "io": [
+       {
+        "l": "Entró",
+        "v": "US$78.574"
+       },
+       {
+        "l": "Salió",
+        "v": "US$115.266"
+       }
+      ],
+      "resL": "Resultado de caja",
+      "resFig": "−US$36.692",
+      "resNeg": true
+     },
+     "flow": [
+      {
+       "l": "Saldo inicial",
+       "v": "US$85.057"
+      },
+      {
+       "l": "+ Cobros",
+       "v": "US$78.574",
+       "blue": true
+      },
+      {
+       "l": "− Pagos",
+       "v": "US$115.266"
+      },
+      {
+       "l": "Saldo final",
+       "v": "US$48.365",
+       "accent": true
+      }
+     ],
+     "foot": "<div><b>Provisorio.</b> El económico de noviembre está a medio cargar: <b>comercial del curso (US$13.083 en caja), herramientas (US$3.589), inversión (US$3.613), el evento (US$2.927), comisiones (US$689) y otros gastos (US$1.055) no tienen costo cargado</b>. Con esas líneas al nivel de lo pagado el costo del mes sería cerca de US$85.100 y el resultado del trabajo US$52.800 en lugar de US$77.738. El número de arriba es un techo, no el resultado del mes. <b>El saldo no empalma con octubre en este sitio.</b> La planilla corrigió septiembre y octubre hacia abajo en US$13.424: cierra octubre en US$85.057 y este informe de octubre lo muestra en US$97.605. Noviembre arranca de los US$85.057 de la planilla, así que la cadena de saldos queda cortada hasta que se corrijan septiembre y octubre.</div>",
+     "pageNum": "01"
+    },
+    {
+     "type": "barras",
+     "label": "De dónde entró",
+     "kicker": "02 · Ingresos",
+     "title": "De dónde entró la plata",
+     "totals": {
+      "fact": "US$137.898",
+      "factSmall": "Trabajo facturado en noviembre",
+      "cob": "US$78.574",
+      "cobSmall": "Las cuotas se cobran en los meses siguientes"
+     },
+     "rowsMarginTop": "20px",
+     "bars": [
+      {
+       "label": "La cáscara",
+       "small": "Curso propio",
+       "width": "100%",
+       "amount": "US$52.343",
+       "amountSpan": "67% de la caja",
+       "b2c": true
+      },
+      {
+       "label": "Cáscara Founders",
+       "small": "Aceleradora",
+       "width": "30%",
+       "amount": "US$15.583",
+       "amountSpan": "20% de la caja"
+      },
+      {
+       "label": "0800",
+       "small": "Incluye Livo, Coderhouse y Lola",
+       "width": "20%",
+       "amount": "US$10.648",
+       "amountSpan": "14% de la caja"
+      }
+     ],
+     "foot": "<div>El curso facturó US$95.750 y cobró US$52.343; Founders facturó US$31.500 y cobró US$15.583. En las dos la facturación del mes está muy por encima de lo cobrado: son ventas en cuotas que entran en los meses siguientes. 0800 facturó y cobró US$10.648.</div>",
+     "footMarginTop": "18px",
+     "pageNum": "02"
+    },
+    {
+     "type": "egresos",
+     "label": "En qué se fue",
+     "kicker": "03 · Egresos",
+     "title": "En qué se fue la plata",
+     "rowsGap": "12px",
+     "sub": "El <b>costo de noviembre</b> se paga en la primera quincena de diciembre. Lo <b>pagado durante noviembre</b> corresponde al trabajo de octubre.",
+     "legendEco": "Costo de noviembre",
+     "legendFin": "Pagado durante noviembre",
+     "groups": [
+      {
+       "label": "Reparto a los cinco",
+       "pct": "59%",
+       "small": "Socios, Franco y Teo",
+       "eco": "US$35.693",
+       "ecoW": "58%",
+       "fin": "US$61.621",
+       "finW": "100%"
+      },
+      {
+       "label": "Contenido y diseño",
+       "pct": "25%",
+       "small": "Producción y diseño",
+       "eco": "US$14.891",
+       "ecoW": "24%",
+       "fin": "US$16.572",
+       "finW": "27%"
+      },
+      {
+       "label": "Resto del equipo",
+       "pct": "15%",
+       "small": "Equipo de apoyo",
+       "eco": "US$9.076",
+       "ecoW": "15%",
+       "fin": "US$11.618",
+       "finW": "19%"
+      },
+      {
+       "label": "Comercial · B2C",
+       "pct": "0%",
+       "small": "Sin cargar en el económico",
+       "eco": "US$0",
+       "ecoW": "0%",
+       "fin": "US$13.083",
+       "finW": "21%"
+      },
+      {
+       "label": "Herramientas y otros",
+       "pct": "1%",
+       "small": "Herramientas, inversión, evento y comisiones",
+       "eco": "US$500",
+       "ecoW": "1%",
+       "fin": "US$12.373",
+       "finW": "20%"
+      }
+     ],
+     "foot": "Durante noviembre salieron US$115.266 de la cuenta, que pagan el trabajo de octubre. <b>Provisorio.</b> El económico de noviembre está a medio cargar: <b>comercial del curso (US$13.083 en caja), herramientas (US$3.589), inversión (US$3.613), el evento (US$2.927), comisiones (US$689) y otros gastos (US$1.055) no tienen costo cargado</b>. Con esas líneas al nivel de lo pagado el costo del mes sería cerca de US$85.100 y el resultado del trabajo US$52.800 en lugar de US$77.738. El número de arriba es un techo, no el resultado del mes.",
+     "footRight": "Costo cargado · <b>US$60.160</b> &nbsp;·&nbsp; pagado · <b>US$115.266</b>",
+     "footMarginTop": "26px",
+     "pageNum": "03"
+    },
+    {
+     "type": "proporciones",
+     "label": "La proporción del mes",
+     "kicker": "04 · En proporción",
+     "title": "El mes en <span class=\"em\">porcentajes</span>",
+     "cols": [
+      {
+       "t": "De dónde entró la plata",
+       "s": "Sobre la caja del mes (lo que entró)",
+       "donut": "conic-gradient(var(--cc-blue) 0 66.62%, var(--cc-ink) 66.62% 86.45%, var(--cc-ink-muted) 86.45% 100%)",
+       "centerBig": "US$78.574",
+       "centerLabel": "Entró",
+       "legend": [
+        {
+         "pc": "67%",
+         "dot": "var(--cc-blue)",
+         "nm": "Curso B2C",
+         "amt": "US$52.343"
+        },
+        {
+         "pc": "20%",
+         "dot": "var(--cc-ink)",
+         "nm": "Founders",
+         "amt": "US$15.583"
+        },
+        {
+         "pc": "14%",
+         "dot": "var(--cc-ink-muted)",
+         "nm": "0800",
+         "amt": "US$10.648"
+        }
+       ]
+      },
+      {
+       "t": "En qué se fue la plata",
+       "s": "Sobre el costo cargado del mes (incompleto)",
+       "donut": "conic-gradient(var(--cc-ink) 0 59.33%, var(--cc-ink-muted) 59.33% 84.08%, var(--cc-ink-faint) 84.08% 99.17%, var(--cc-blue) 99.17% 100%)",
+       "centerBig": "US$60.160",
+       "centerLabel": "Costo",
+       "legend": [
+        {
+         "pc": "59%",
+         "dot": "var(--cc-ink)",
+         "nm": "Reparto a los cinco",
+         "amt": "US$35.693"
+        },
+        {
+         "pc": "25%",
+         "dot": "var(--cc-ink-muted)",
+         "nm": "Contenido y diseño",
+         "amt": "US$14.891"
+        },
+        {
+         "pc": "15%",
+         "dot": "var(--cc-ink-faint)",
+         "nm": "Resto del equipo",
+         "amt": "US$9.076"
+        },
+        {
+         "pc": "1%",
+         "dot": "var(--cc-blue)",
+         "nm": "Herramientas y otros",
+         "amt": "US$500"
+        }
+       ]
+      }
+     ],
+     "foot": "<div>El reparto a los cinco es el 59% del costo cargado del mes, muy por encima del 42% de octubre: es consecuencia de que falten el comercial, las herramientas y la inversión en el económico.</div>",
+     "footMarginTop": "24px",
+     "pageNum": "04"
+    },
+    {
+     "type": "cierre",
+     "label": "Cierre · Noviembre",
+     "variant": "blue",
+     "kicker": "05 · La lectura del mes",
+     "big": "Noviembre, con el costo <span class=\"em\" style=\"color:#fff;\">a medio cargar</span>.",
+     "note": "Facturado US$137.898 contra US$60.160 de costos cargados. Entraron US$78.574 y salieron US$115.266: resultado de caja −US$36.692. El saldo pasa de US$85.057 a US$48.365. <b>Provisorio.</b> El económico de noviembre está a medio cargar: <b>comercial del curso (US$13.083 en caja), herramientas (US$3.589), inversión (US$3.613), el evento (US$2.927), comisiones (US$689) y otros gastos (US$1.055) no tienen costo cargado</b>. Con esas líneas al nivel de lo pagado el costo del mes sería cerca de US$85.100 y el resultado del trabajo US$52.800 en lugar de US$77.738. El número de arriba es un techo, no el resultado del mes. <b>El saldo no empalma con octubre en este sitio.</b> La planilla corrigió septiembre y octubre hacia abajo en US$13.424: cierra octubre en US$85.057 y este informe de octubre lo muestra en US$97.605. Noviembre arranca de los US$85.057 de la planilla, así que la cadena de saldos queda cortada hasta que se corrijan septiembre y octubre.",
+     "pageLabel": "11 · Noviembre 2026",
+     "noteOpacity": "0.85",
+     "pageNum": "05"
+    }
+   ]
   }
  },
  "home": {
@@ -12335,24 +12783,24 @@
    "kpis": [
     {
      "l": "Facturación total",
-     "v": "US$617.408",
-     "s": "Todo el <b>trabajo facturado</b> en 10 meses. Hasta agosto, <b>sin las reservas caídas</b> del curso; septiembre va provisorio."
+     "v": "US$755.306",
+     "s": "Todo el <b>trabajo facturado</b> en 11 meses. Noviembre va provisorio."
     },
     {
      "l": "Cobrado de eso",
-     "v": "US$572.942",
+     "v": "US$651.516",
      "s": "La parte de esa facturación que <b>ya entró</b> a la cuenta."
     },
     {
      "l": "Falta cobrar",
-     "v": "US$44.466",
+     "v": "US$103.790",
      "s": "<b>Facturado que todavía no entró</b> — cuotas del curso y de Founders ya vendidas."
     },
     {
      "key": true,
      "l": "Saldo en cuenta",
-     "v": "US$97.605",
-     "s": "La plata que <b>hay al cierre de octubre</b> según la hoja de Informes; el libro diario marca US$98.481. Arrancó el año en −US$5.428 y el máximo fue septiembre, con US$126.002."
+     "v": "US$48.365",
+     "s": "La plata que <b>hay al cierre de noviembre</b> según la hoja de Informes. La planilla corrigió septiembre y octubre hacia abajo en <b>US$13.424</b>, que todavía no está reflejado en esos dos informes."
     }
    ],
    "donuts": [
@@ -12854,6 +13302,25 @@
        {
         "label": "Caja",
         "value": "−US$28.397",
+        "cls": "neg"
+       }
+      ]
+     },
+     {
+      "kind": "report",
+      "href": "mes.html?m=noviembre",
+      "no": "11",
+      "month": "Noviembre",
+      "head": "Mes récord de facturación: US$137.898. El costo del mes todavía está a medio cargar.",
+      "metrics": [
+       {
+        "label": "Trabajo",
+        "value": "+US$77.738 *",
+        "cls": "pos"
+       },
+       {
+        "label": "Caja",
+        "value": "−US$36.692",
         "cls": "neg"
        }
       ]
