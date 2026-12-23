@@ -1798,7 +1798,7 @@
     "costo": 57893.01,
     "pagado": 75461.67
    },
-   "nota": "Facturado US$83.376 con US$57.893 de costos: resultado del trabajo +US$25.483. Entraron US$72.710 y salieron US$75.462, que incluyen un <b>reintegro de US$10.000 a un cliente de 0800</b>: resultado de caja −US$2.752. El saldo pasa de US$79.207 a US$76.455. Aparece la unidad <b>0800</b> con US$18.422 facturados y Cáscara Founders con US$17.000. <b>Corregido en diciembre:</b> la planilla bajó el curso de US$47.024 a US$37.300 facturados y de US$44.790 a US$31.367 cobrados. Con eso agosto cierra en US$76.455, igual que el libro diario.",
+   "nota": "Facturado US$83.376 con US$57.893 de costos: resultado del trabajo +US$25.483. Entraron US$72.710 y salieron US$75.462, que incluyen un <b>reintegro de US$10.000 a un cliente de 0800</b>: resultado de caja −US$2.752. El saldo pasa de US$79.207 a US$76.455. Aparece la unidad <b>0800</b> con US$18.422 facturados y Cáscara Founders con US$17.000.",
    "proporciones": {
     "ingresos": {
      "base": "caja",
@@ -2057,7 +2057,7 @@
     "costo": 92029.09,
     "pagado": 68015.82
    },
-   "nota": "Facturado US$142.900 con US$92.029 de costos: resultado del trabajo +US$50.871. Entraron US$104.139 y salieron US$68.016: resultado de caja +US$36.123. El saldo pasa de US$76.455 a US$112.578. <b>Cáscara Founders</b> facturó US$48.200 y el curso US$72.205. La facturación del curso va provisoria, con señas: falta descontar las reservas caídas del mes. <b>Corregido en noviembre:</b> las herramientas (US$2.472), la pauta (US$479) y la inversión (US$2.470) no estaban contadas como costo del mes y ahora sí, por eso el costo sube US$5.421. Con eso septiembre cierra exacto contra el libro diario.",
+   "nota": "Facturado US$142.900 con US$92.029 de costos: resultado del trabajo +US$50.871. Entraron US$104.139 y salieron US$68.016: resultado de caja +US$36.123. El saldo pasa de US$76.455 a US$112.578. <b>Cáscara Founders</b> facturó US$48.200 y el curso US$72.205. La facturación del curso va provisoria, con señas: falta descontar las reservas caídas del mes.",
    "proporciones": {
     "ingresos": {
      "base": "caja",
@@ -2653,7 +2653,7 @@
     "costo": 68263.62,
     "pagado": 94949.0
    },
-   "nota": "<b>Facturado / del mes</b> = el trabajo de este mes y sus costos, se haya cobrado o no. <b>Caja</b> = lo que realmente entró y salió de la cuenta. Octubre facturó US$45.875 con US$68.264 de costos: resultado del trabajo −US$22.389. Entraron US$67.428 y salieron US$94.949: resultado de caja −US$27.521. Lo cobrado por Cáscara Founders (US$31.930) y por el curso (US$21.723) está por encima de lo facturado del mes porque son cuotas de ventas de meses anteriores. La línea <b>Evento</b> (US$12.231) es el viaje a España. <b>Corregido en diciembre:</b> el evento pasó de US$13.107 a US$12.231, el valor del libro diario. Octubre arranca en US$112.578, el cierre de septiembre, y cierra en US$85.057 — igual que el diario.",
+   "nota": "<b>Facturado / del mes</b> = el trabajo de este mes y sus costos, se haya cobrado o no. <b>Caja</b> = lo que realmente entró y salió de la cuenta. Octubre facturó US$45.875 con US$68.264 de costos: resultado del trabajo −US$22.389. Entraron US$67.428 y salieron US$94.949: resultado de caja −US$27.521. Lo cobrado por Cáscara Founders (US$31.930) y por el curso (US$21.723) está por encima de lo facturado del mes porque son cuotas de ventas de meses anteriores. La línea <b>Evento</b> (US$12.231) es el viaje a España. El saldo pasa de US$112.578 a US$85.057.",
    "proporciones": {
     "ingresos": {
      "base": "caja",
@@ -2950,7 +2950,7 @@
     {
      "n": "Reparto a los cinco",
      "eco": 35693,
-     "fin": 61621
+     "fin": 25280
     },
     {
      "n": "Contenido y diseño",
@@ -2958,9 +2958,9 @@
      "fin": 16572
     },
     {
-     "n": "Comercial · B2C",
+     "n": "Comercial · curso y Founders",
      "eco": 12243,
-     "fin": 13083
+     "fin": 13082
     },
     {
      "n": "Resto del equipo",
@@ -2971,6 +2971,11 @@
      "n": "Herramientas y otros",
      "eco": 12459,
      "fin": 12373
+    },
+    {
+     "n": "Préstamo y adelantos a socios · fuera del ejercicio",
+     "eco": 0,
+     "fin": 36341
     }
    ],
    "totalIngresos": {
@@ -2981,7 +2986,7 @@
     "costo": 86762.31,
     "pagado": 115266.16
    },
-   "nota": "<b>Facturado / del mes</b> = el trabajo de noviembre y sus costos. <b>Caja</b> = lo que entró y salió de la cuenta. Noviembre facturó US$133.398 con US$86.762 de costos: resultado del trabajo +US$46.636. Entraron US$76.126 y salieron US$115.266: resultado de caja −US$39.140. El saldo pasa de US$85.057 a US$45.917. El <b>evento</b> son US$2.927: Airbnb US$2.000, Gamma Digital US$321, viáticos de Fede US$293 y de Juana US$184, y el DJ US$129. La <b>inversión</b> son US$3.613, toda pauta de Facebook en 13 cargos. <b>Otros gastos</b> son US$1.055: GROW US$1.050 y un pedido de comida. A diferencia de octubre, la planilla carga el evento, los otros gastos y las comisiones también como costo del mes. Desde noviembre <b>0800 incluye Livo</b>: US$5.000 de Livo, US$5.000 de Coderhouse, US$1.500 de Cocos facturados sin cobrar y US$648 de Lola.",
+   "nota": "Noviembre facturó US$133.398 con US$86.762 de costos: resultado del trabajo +US$46.636. Entraron US$76.126 y salieron US$115.266: resultado de caja −US$39.140. El saldo pasa de US$85.057 a US$45.917.",
    "proporciones": {
     "ingresos": {
      "base": "caja",
@@ -3019,7 +3024,7 @@
        "pct": 17
       },
       {
-       "cat": "Comercial del curso B2C",
+       "cat": "Comercial · curso y Founders",
        "val": 12243,
        "pct": 14
       },
@@ -6994,7 +6999,7 @@
       "fin": 69
      }
     ],
-    "nota": "<b>Facturado / del mes</b> = el trabajo de julio y sus costos, se haya cobrado o no. <b>Caja</b> = lo que realmente entró y salió. El curso B2C va en criterio real: US$68.092 (descuenta 5 reservas caídas y suma el cash de sus señas). Saldo: US$35.250 → US$79.207. Corrección oct-2026: el libro diario paga a Teo US$2.736 en el mes (la planilla de Informes tenía US$1.614), así que lo pagado del mes es US$35.556 y julio cierra en US$79.207.",
+    "nota": "<b>Facturado / del mes</b> = el trabajo de julio y sus costos, se haya cobrado o no. <b>Caja</b> = lo que realmente entró y salió. El curso B2C va en criterio real: US$68.092 (descuenta 5 reservas caídas y suma el cash de sus señas). Saldo: US$35.250 → US$79.207.",
     "totIngEco": 82886,
     "totIngFin": 79513,
     "totEgrEco": 61448,
@@ -7427,7 +7432,7 @@
      "variant": "blue",
      "kicker": "06 · La lectura del mes",
      "big": "Una <span class=\"em\" style=\"color:#fff;\">unidad nueva</span>, y la caja en rojo por un reintegro.",
-     "note": "Facturado US$83.376 con US$57.893 de costos: resultado del trabajo +US$25.483. Entraron US$72.710 y salieron US$75.462, que incluyen un <b>reintegro de US$10.000 a un cliente de 0800</b>: resultado de caja −US$2.752. El saldo pasa de US$79.207 a US$76.455. Aparece la unidad <b>0800</b> con US$18.422 facturados y Cáscara Founders con US$17.000. <b>Corregido en diciembre:</b> la planilla bajó el curso de US$47.024 a US$37.300 facturados y de US$44.790 a US$31.367 cobrados. Con eso agosto cierra en US$76.455, igual que el libro diario.",
+     "note": "Facturado US$83.376 con US$57.893 de costos: resultado del trabajo +US$25.483. Entraron US$72.710 y salieron US$75.462, que incluyen un <b>reintegro de US$10.000 a un cliente de 0800</b>: resultado de caja −US$2.752. El saldo pasa de US$79.207 a US$76.455. Aparece la unidad <b>0800</b> con US$18.422 facturados y Cáscara Founders con US$17.000.",
      "pageLabel": "08 · Agosto 2026",
      "noteOpacity": "0.85"
     }
@@ -7601,7 +7606,7 @@
     "totEgrEco": 57893,
     "totEgrFin": 75462
    },
-   "nota": "Re-sincronizado con la planilla (dic-2026): el costo del mes es US$57.893 y lo pagado US$75.462. En diciembre la planilla bajó el curso de US$47.024 a US$37.300 facturados y de US$44.790 a US$31.367 cobrados, así que agosto cierra en US$76.455 — el mismo número que el libro diario y el saldo con el que abre septiembre."
+   "nota": "El costo del mes es US$57.893 y lo pagado US$75.462. Agosto cierra en US$76.455."
   },
   "septiembre": {
    "screenLabel": "Septiembre",
@@ -7687,7 +7692,7 @@
        "accent": true
       }
      ],
-     "foot": "<div>US$142.900 facturados contra US$92.029 de costos dan +US$50.871 de resultado del trabajo. Entraron US$104.139 y salieron US$68.016, y el saldo pasa de US$76.455 a US$112.578. En noviembre la planilla corrigió el contenido y el diseño del mes a US$11.310: el costo pasó de US$83.998 a US$92.029. El curso figura provisorio, con señas.</div>",
+     "foot": "<div>US$142.900 facturados contra US$92.029 de costos dan +US$50.871 de resultado del trabajo. Entraron US$104.139 y salieron US$68.016, y el saldo pasa de US$76.455 a US$112.578. El curso figura provisorio, con señas.</div>",
      "pageNum": "01"
     },
     {
@@ -8729,7 +8734,7 @@
       },
       {
        "nm": "Contenido y diseño del mes",
-       "s": "Económico corregido",
+       "s": "Económico del mes",
        "tot": true,
        "cells": [
         {
@@ -8768,7 +8773,7 @@
        ]
       }
      ],
-     "foot": "El informe por cuenta suma US$8.700,10. En noviembre la planilla corrigió el económico de septiembre a US$11.310 —el mismo monto que se pagó en octubre—, así que quedan US$2.610 sin asignar a una cuenta. <b>Delfi Ferro está adentro de 0800.</b>",
+     "foot": "El informe por cuenta suma US$8.700,10. El contenido y diseño del mes suma US$11.310: quedan US$2.610 sin asignar a una cuenta. <b>Delfi Ferro está adentro de 0800.</b>",
      "footMarginTop": "16px",
      "dense": true
     },
@@ -9124,7 +9129,7 @@
       "fin": 244
      }
     ],
-    "nota": "Reconciliado contra el libro diario de Gestión 2026: entraron US$104.138,34 y salieron US$68.015,82. El reparto por oferta sale de la hoja Distribución. El curso figura provisorio con señas (US$72.205): falta descontar las reservas caídas del mes. La cuenta por unidad sale de Unidades - Cascara.xlsx; el reparto se calcula sobre el resultado de cada unidad. Cero no es una venta: es el recupero de lo que Cáscara pagó de contenido de ese proyecto. En noviembre la planilla corrigió el contenido y el diseño del mes a US$11.310 —el mismo monto que se pagó en octubre—, y el costo del mes pasó de US$83.998 a US$92.029.",
+    "nota": "Entraron US$104.138,34 y salieron US$68.015,82. El reparto por oferta sale de la hoja Distribución. El curso figura provisorio con señas (US$72.205): falta descontar las reservas caídas del mes. La cuenta por unidad sale de Unidades - Cascara.xlsx; el reparto se calcula sobre el resultado de cada unidad. Cero no es una venta: es el recupero de lo que Cáscara pagó de contenido de ese proyecto.",
     "totIngEco": 142900,
     "totIngFin": 104138,
     "totEgrEco": 92029,
@@ -9277,7 +9282,7 @@
       "fin": 25
      }
     ],
-    "nota": "Reconciliado contra el libro diario de Gestión 2026: entraron US$67.428 y salieron US$94.949, y octubre cierra en US$85.057 en las dos planillas. En diciembre se resolvió la diferencia de US$876 que quedaba anotada en la línea del evento: el informe decía US$13.107 y el diario US$12.231; vale el diario. Octubre arranca en US$112.578, el cierre de septiembre. El reparto por unidad sale de la hoja Distribución, la cuenta de cada unidad de Unidades - Cascara y el contenido por persona de la hoja Equipo. La línea <b>Evento</b> (US$12.231) es el viaje a España, que no tiene costo económico cargado a ningún mes.",
+    "nota": "Entraron US$67.428 y salieron US$94.949. El saldo pasa de US$112.578 a US$85.057. La línea <b>Evento</b> (US$12.231) es el viaje a España.",
     "totIngEco": 45875,
     "totIngFin": 67428,
     "totEgrEco": 68264,
@@ -9365,7 +9370,7 @@
        "accent": true
       }
      ],
-     "foot": "<div>US$45.875 facturados contra US$68.264 de costos dan −US$22.389 de resultado del trabajo. Entraron US$67.428 y salieron US$94.949, y el saldo pasa de US$112.578 a US$85.057 — el mismo cierre que el libro diario. <b>Corregido en diciembre:</b> la línea del evento pasó de US$13.107 a US$12.231, el valor del diario, y los saldos de septiembre y octubre bajaron US$13.423 al corregirse el cobro del curso de agosto.</div>",
+     "foot": "<div>US$45.875 facturados contra US$68.264 de costos dan −US$22.389 de resultado del trabajo. Entraron US$67.428 y salieron US$94.949, y el saldo pasa de US$112.578 a US$85.057.</div>",
      "pageNum": "01"
     },
     {
@@ -9495,7 +9500,7 @@
        ]
       }
      ],
-     "foot": "<b>Son ventas cerradas en el mes, no facturación.</b> El ticket es el valor del contrato dividido por las unidades: los cuatro productos suman US$43.600 de valor de contrato. Los US$13.100 del curso son los mismos que factura la planilla. La venta de Tomás Visser (US$3.500) va en Founders; en Airtable todavía figura como curso. Septiembre había cerrado 115 unidades, 49 de ellas de Board Room."
+     "foot": "<b>Son ventas cerradas en el mes, no facturación.</b> El ticket es el valor del contrato dividido por las unidades: los cuatro productos suman US$43.600 de valor de contrato. La venta de Tomás Visser (US$3.500) va en Founders. Septiembre había cerrado 115 unidades, 49 de ellas de Board Room."
     },
     {
      "type": "egresos",
@@ -12498,7 +12503,7 @@
      {
       "n": "Reparto a los cinco",
       "eco": 35693,
-      "fin": 61621
+      "fin": 25280
      },
      {
       "n": "Contenido y diseño",
@@ -12506,9 +12511,9 @@
       "fin": 16572
      },
      {
-      "n": "Comercial · B2C",
+      "n": "Comercial · curso y Founders",
       "eco": 12243,
-      "fin": 13083
+      "fin": 13082
      },
      {
       "n": "Resto del equipo",
@@ -12519,6 +12524,11 @@
       "n": "Herramientas y otros",
       "eco": 12459,
       "fin": 12373
+     },
+     {
+      "n": "Préstamo y adelantos a socios · fuera del ejercicio",
+      "eco": 0,
+      "fin": 36341
      }
     ],
     "totIngEco": 133398,
@@ -12598,8 +12608,12 @@
        "blue": true
       },
       {
-       "l": "− Pagos",
-       "v": "US$115.266"
+       "l": "− Pagos del trabajo",
+       "v": "US$78.925"
+      },
+      {
+       "l": "− Préstamo y adelantos",
+       "v": "US$36.341"
       },
       {
        "l": "Saldo final",
@@ -12607,8 +12621,92 @@
        "accent": true
       }
      ],
-     "foot": "<div>US$133.398 facturados contra US$86.762 de costos dan +US$46.636 de resultado del trabajo. Entraron US$76.126 y salieron US$115.266, y el saldo pasa de US$85.057 a US$45.917 — el mismo cierre que el libro diario. A diferencia de octubre, la planilla carga el <b>evento</b> (US$2.927), los <b>otros gastos</b> (US$1.055) y las <b>comisiones</b> (US$689) también como costo del mes, no sólo en caja.</div>",
+     "foot": "",
      "pageNum": "01"
+    },
+    {
+     "type": "tabla",
+     "label": "La rentabilidad",
+     "kicker": "Rentabilidad",
+     "title": "La <span class=\"em\">rentabilidad</span> del mes",
+     "sub": "Calculada sobre lo facturado en noviembre. Montos en dólares, sin el US$.",
+     "cols": [
+      {
+       "l": "Concepto",
+       "w": "3fr"
+      },
+      {
+       "l": "Noviembre",
+       "w": "1fr"
+      },
+      {
+       "l": "% de lo facturado",
+       "w": "1fr"
+      }
+     ],
+     "rows": [
+      {
+       "nm": "Facturado",
+       "cells": [
+        {
+         "v": "133.398",
+         "em": true
+        },
+        "100%"
+       ]
+      },
+      {
+       "nm": "Costos sin el reparto",
+       "s": "Equipo, contenido, comercial, herramientas y gastos",
+       "cells": [
+        {
+         "v": "−51.069",
+         "em": true
+        },
+        "38,3%"
+       ]
+      },
+      {
+       "nm": "Resultado antes del reparto",
+       "tot": true,
+       "cells": [
+        {
+         "v": "82.329",
+         "em": true
+        },
+        {
+         "v": "61,7%",
+         "em": true
+        }
+       ]
+      },
+      {
+       "nm": "Reparto a los cinco",
+       "s": "Socios, Franco y Teo",
+       "cells": [
+        {
+         "v": "−35.693",
+         "em": true
+        },
+        "26,8%"
+       ]
+      },
+      {
+       "nm": "EBITDA",
+       "s": "Resultado del trabajo",
+       "tot": true,
+       "cells": [
+        {
+         "v": "46.636",
+         "em": true
+        },
+        {
+         "v": "35,0%",
+         "em": true
+        }
+       ]
+      }
+     ]
     },
     {
      "type": "barras",
@@ -12646,7 +12744,7 @@
        "amountSpan": "14% de la caja"
       }
      ],
-     "foot": "<div>El curso facturó US$93.750 y cobró US$51.295; Founders facturó US$27.500 y cobró US$14.183. En las dos la facturación del mes está muy por encima de lo cobrado: son ventas en cuotas que entran en los meses siguientes. 0800 facturó US$12.148 y cobró US$10.648: los US$1.500 de Cocos quedaron sin cobrar.</div>",
+     "foot": "",
      "footMarginTop": "18px",
      "pageNum": "02"
     },
@@ -12656,7 +12754,7 @@
      "kicker": "03 · Egresos",
      "title": "En qué se fue la plata",
      "rowsGap": "12px",
-     "sub": "El <b>costo de noviembre</b> se paga en la primera quincena de diciembre. Lo <b>pagado durante noviembre</b> corresponde al trabajo de octubre.",
+     "sub": "El <b>costo de noviembre</b> se paga en la primera quincena de diciembre. Lo <b>pagado durante noviembre</b> es sobre todo el trabajo de octubre.",
      "legendEco": "Costo de noviembre",
      "legendFin": "Pagado durante noviembre",
      "groups": [
@@ -12665,51 +12763,345 @@
        "pct": "41%",
        "small": "Socios, Franco y Teo",
        "eco": "US$35.693",
-       "ecoW": "58%",
-       "fin": "US$61.621",
-       "finW": "100%"
+       "ecoW": "100%",
+       "fin": "US$25.280",
+       "finW": "71%"
       },
       {
        "label": "Contenido y diseño",
        "pct": "17%",
        "small": "Producción y diseño",
        "eco": "US$14.891",
-       "ecoW": "24%",
+       "ecoW": "42%",
        "fin": "US$16.572",
-       "finW": "27%"
+       "finW": "46%"
       },
       {
-       "label": "Comercial · B2C",
+       "label": "Comercial",
        "pct": "14%",
-       "small": "Comercial del curso y de Founders",
+       "small": "Curso 9.957 · Founders 2.285",
        "eco": "US$12.243",
-       "ecoW": "20%",
-       "fin": "US$13.083",
-       "finW": "21%"
+       "ecoW": "34%",
+       "fin": "US$13.082",
+       "finW": "37%"
       },
       {
        "label": "Resto del equipo",
        "pct": "13%",
        "small": "Equipo de apoyo",
        "eco": "US$11.476",
-       "ecoW": "19%",
+       "ecoW": "32%",
        "fin": "US$11.618",
-       "finW": "19%"
+       "finW": "33%"
       },
       {
        "label": "Herramientas y otros",
        "pct": "15%",
        "small": "Herramientas, pauta e inversión",
        "eco": "US$12.459",
-       "ecoW": "20%",
+       "ecoW": "35%",
        "fin": "US$12.373",
-       "finW": "20%"
+       "finW": "35%"
       }
      ],
-     "foot": "Durante noviembre salieron US$115.266 de la cuenta, que pagan el trabajo de octubre. El <b>evento</b> son US$2.927: Airbnb US$2.000, Gamma Digital US$321, viáticos de Fede US$293 y de Juana US$184, y el DJ US$129. La <b>inversión</b> son US$3.613, toda pauta de Facebook en 13 cargos. <b>Otros gastos</b> son US$1.055: GROW US$1.050 y un pedido de comida. A diferencia de octubre, la planilla carga el evento, los otros gastos y las comisiones también como costo del mes.",
-     "footRight": "Costo del mes · <b>US$86.762</b> &nbsp;·&nbsp; pagado · <b>US$115.266</b>",
+     "foot": "",
+     "footRight": "Costo del mes · <b>US$86.762</b> &nbsp;·&nbsp; pagado por trabajo · <b>US$78.925</b>",
      "footMarginTop": "26px",
      "pageNum": "03"
+    },
+    {
+     "type": "tabla",
+     "label": "Pagos a personas",
+     "kicker": "El detalle de lo pagado",
+     "title": "Lo que se pagó a <span class=\"em\">personas</span>",
+     "sub": "Los pagos de noviembre del libro diario. Montos en dólares, sin el US$.",
+     "dense": true,
+     "cols": [
+      {
+       "l": "Concepto",
+       "w": "5fr"
+      },
+      {
+       "l": "Pagado",
+       "s": "en noviembre",
+       "w": "1fr"
+      }
+     ],
+     "rows": [
+      {
+       "nm": "Reparto de octubre",
+       "s": "Franco 8.347 · Facu 7.651 · Teo 4.101 · Juana 3.613 · Fede 1.567",
+       "cells": [
+        {
+         "v": "25.279,54",
+         "em": true
+        }
+       ]
+      },
+      {
+       "nm": "Comercial",
+       "s": "Francisca 7.866 · Scania 3.065 · Agustina 1.192 · Alejandro 898 · Milagros 60",
+       "cells": [
+        {
+         "v": "13.082,52",
+         "em": true
+        }
+       ]
+      },
+      {
+       "nm": "Contenido",
+       "s": "Tomás Etchandy 2.801 · Facundo Suárez 1.829 · Milone 1.230 · Pedro Principi 1.199 · Felipe Luna 725 · Fran Martín 550 · Nayara 472 · Matías Núñez 425 · otros siete 1.220",
+       "cells": [
+        {
+         "v": "10.450,90",
+         "em": true
+        }
+       ]
+      },
+      {
+       "nm": "Diseño",
+       "s": "Valentín Castro 2.166 · Paulina 1.090 · Juana Morales 1.020 · Nic Mellone 915 · Santiago Barragán 730 · Olivia Díaz 200",
+       "cells": [
+        {
+         "v": "6.121,00",
+         "em": true
+        }
+       ]
+      },
+      {
+       "nm": "Resto del equipo",
+       "s": "Aldi 2.673 · Segundo 2.000 · Mila 1.985 · Carlota 1.300 · Azul 1.260 · Aye 900 · Flor 800 · Anto 500 · Mora 200",
+       "cells": [
+        {
+         "v": "11.618,00",
+         "em": true
+        }
+       ]
+      },
+      {
+       "nm": "Subtotal personas",
+       "tot": true,
+       "cells": [
+        {
+         "v": "66.551,96",
+         "em": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "tabla",
+     "label": "Pagos de gastos",
+     "kicker": "El detalle de lo pagado",
+     "title": "Lo que se pagó en <span class=\"em\">gastos</span>",
+     "sub": "Los pagos de noviembre del libro diario. Montos en dólares, sin el US$.",
+     "dense": true,
+     "cols": [
+      {
+       "l": "Concepto",
+       "w": "5fr"
+      },
+      {
+       "l": "Pagado",
+       "s": "en noviembre",
+       "w": "1fr"
+      }
+     ],
+     "rows": [
+      {
+       "nm": "Inversión en pauta",
+       "s": "Facebook, 13 cargos",
+       "cells": [
+        {
+         "v": "3.613,24",
+         "em": true
+        }
+       ]
+      },
+      {
+       "nm": "Pauta",
+       "s": "Dylan",
+       "cells": [
+        {
+         "v": "500,00",
+         "em": true
+        }
+       ]
+      },
+      {
+       "nm": "Herramientas de IA",
+       "s": "Anthropic 591 · Higgsfield 337 · Wispr 144 · Lovable 100 · OpenAI 41 · Transcribeme 4",
+       "cells": [
+        {
+         "v": "1.217,35",
+         "em": true
+        }
+       ]
+      },
+      {
+       "nm": "Herramientas de trabajo",
+       "s": "Slack 455 · Airtable 378 · Fathom 209 · Manychat 172 · Google 167 · PandaDoc 130 · Calendly 100 · Skool 99 · Hotmart 99 · Notion 96 · otras once 467",
+       "cells": [
+        {
+         "v": "2.371,65",
+         "em": true
+        }
+       ]
+      },
+      {
+       "nm": "Evento",
+       "s": "Airbnb 2.000 · Gamma Digital 321 · viáticos Fede 293 y Juana 184 · DJ 129",
+       "cells": [
+        {
+         "v": "2.926,56",
+         "em": true
+        }
+       ]
+      },
+      {
+       "nm": "Otros gastos",
+       "s": "GROW 1.050 · PedidosYa 5",
+       "cells": [
+        {
+         "v": "1.054,69",
+         "em": true
+        }
+       ]
+      },
+      {
+       "nm": "Comisiones de transacción",
+       "s": "Transferencias y cobro de Livo",
+       "cells": [
+        {
+         "v": "689,24",
+         "em": true
+        }
+       ]
+      },
+      {
+       "nm": "Subtotal gastos",
+       "tot": true,
+       "cells": [
+        {
+         "v": "12.372,73",
+         "em": true
+        }
+       ]
+      },
+      {
+       "nm": "Total pagado por el trabajo",
+       "s": "Personas y gastos",
+       "tot": true,
+       "cells": [
+        {
+         "v": "78.924,69",
+         "em": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "tabla",
+     "cols": [
+      {
+       "l": "Concepto",
+       "w": "5fr"
+      },
+      {
+       "l": "Pagado",
+       "s": "en noviembre",
+       "w": "1fr"
+      }
+     ],
+     "dense": true,
+     "label": "Préstamo y adelantos",
+     "kicker": "Fuera del ejercicio",
+     "title": "Préstamo y <span class=\"em\">adelantos</span>",
+     "sub": "Salieron de la caja en noviembre, aparte de los pagos del trabajo. Montos en dólares, sin el US$.",
+     "rows": [
+      {
+       "nm": "Préstamo y adelanto de bono · Facu",
+       "s": "17 de noviembre · se descuenta de la liquidación final y de parte de los sueldos",
+       "cells": [
+        {
+         "v": "30.000,00",
+         "em": true
+        }
+       ]
+      },
+      {
+       "nm": "Adelanto de bono · Fede",
+       "s": "24 de noviembre",
+       "cells": [
+        {
+         "v": "3.000,00",
+         "em": true
+        }
+       ]
+      },
+      {
+       "nm": "Adelanto de bono · Juana",
+       "s": "24 de noviembre",
+       "cells": [
+        {
+         "v": "1.996,00",
+         "em": true
+        }
+       ]
+      },
+      {
+       "nm": "Adelanto · Teo",
+       "s": "24 de noviembre · a cuenta de su reparto de noviembre, ya descontado",
+       "cells": [
+        {
+         "v": "1.201,00",
+         "em": true
+        }
+       ]
+      },
+      {
+       "nm": "Adelanto · Facu",
+       "s": "30 de noviembre · pago a Juan Carusso",
+       "cells": [
+        {
+         "v": "144,47",
+         "em": true
+        }
+       ]
+      },
+      {
+       "nm": "Subtotal préstamo y adelantos",
+       "tot": true,
+       "cells": [
+        {
+         "v": "36.341,47",
+         "em": true
+        }
+       ]
+      },
+      {
+       "nm": "Pagado por el trabajo",
+       "tot": true,
+       "cells": [
+        {
+         "v": "78.924,69",
+         "em": true
+        }
+       ]
+      },
+      {
+       "nm": "Total que salió de la caja",
+       "tot": true,
+       "cells": [
+        {
+         "v": "115.266,16",
+         "em": true
+        }
+       ]
+      }
+     ]
     },
     {
      "type": "proporciones",
@@ -12766,7 +13158,7 @@
         {
          "pc": "14%",
          "dot": "var(--cc-blue)",
-         "nm": "Comercial del curso B2C",
+         "nm": "Comercial · curso y Founders",
          "amt": "US$12.243"
         },
         {
@@ -12778,7 +13170,7 @@
        ]
       }
      ],
-     "foot": "<div>El reparto a los cinco es el 41% del costo del mes, contra el 42% de octubre. El comercial del curso es el 14% y el contenido y diseño el 17%.</div>",
+     "foot": "",
      "footMarginTop": "24px",
      "pageNum": "04"
     },
@@ -12788,7 +13180,7 @@
      "variant": "blue",
      "kicker": "05 · La lectura del mes",
      "big": "Noviembre, el segundo mes más <span class=\"em\" style=\"color:#fff;\">alto</span> del año.",
-     "note": "<b>Facturado / del mes</b> = el trabajo de noviembre y sus costos. <b>Caja</b> = lo que entró y salió de la cuenta. Noviembre facturó US$133.398 con US$86.762 de costos: resultado del trabajo +US$46.636. Entraron US$76.126 y salieron US$115.266: resultado de caja −US$39.140. El saldo pasa de US$85.057 a US$45.917. El <b>evento</b> son US$2.927: Airbnb US$2.000, Gamma Digital US$321, viáticos de Fede US$293 y de Juana US$184, y el DJ US$129. La <b>inversión</b> son US$3.613, toda pauta de Facebook en 13 cargos. <b>Otros gastos</b> son US$1.055: GROW US$1.050 y un pedido de comida. A diferencia de octubre, la planilla carga el evento, los otros gastos y las comisiones también como costo del mes. Desde noviembre <b>0800 incluye Livo</b>: US$5.000 de Livo, US$5.000 de Coderhouse, US$1.500 de Cocos facturados sin cobrar y US$648 de Lola.",
+     "note": "Noviembre facturó US$133.398 con US$86.762 de costos: resultado del trabajo +US$46.636. Entraron US$76.126 y salieron US$115.266: resultado de caja −US$39.140. El saldo pasa de US$85.057 a US$45.917.",
      "pageLabel": "11 · Noviembre 2026",
      "noteOpacity": "0.85",
      "pageNum": "05"
