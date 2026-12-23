@@ -5,15 +5,15 @@
   "uso": "interno entre socios",
   "actualizado": "2026-12",
   "fuentes": [
-   "Informes 2026 (4).xlsx (resumen mensual, octubre cerrado)",
-   "Gestión 2026 (4).xlsx (libro diario al 10 de noviembre + económico + cuentas + distribución)",
+   "Informes 2026 (spreadsheetId 1zwK432B…) — resumen mensual, noviembre cerrado, leído el 22 de diciembre",
+   "Gestión 2026 (spreadsheetId 1mrjVnVZ…) — libro diario al 22 de diciembre + económico + cuentas + distribución",
    "Facturación Real - Cáscara.xlsx (curso B2C: señas y reservas caídas)",
-   "Unidades - Cascara (2).xlsx (cuenta por unidad de negocio y comisiones de growth, hasta octubre)",
-   "Resumen de contenido Mensual (Notion) — informe de contenido por cuenta",
+   "Unidades - Cascara (spreadsheetId 1njbOU7Z…) — cuenta por unidad de negocio y comisiones de growth",
+   "Contenido (spreadsheetId 1W_i-_uQ…) — registro pieza por pieza de contenido y diseño, por área, equipo, formato y unidad",
    "Acuerdos principales V4 (agosto 2026) — tasas de caja central y reparto",
    "Airtable · Reporte de Venta (unidades vendidas por producto)"
   ],
-  "auditoria": "Auditoría de noviembre 2026 contra Informes 2026 (4) y el libro diario de Gestión 2026. <b>Octubre:</b> facturado US$45.875, costo del mes US$68.264, cobrado US$67.428, pagado US$95.825; el saldo pasa de US$126.002 a US$97.605. El libro diario cierra octubre en US$97.605,82: el mes cuadra exacto entre las dos planillas. El reparto del mes sale de la hoja Distribución (US$28.479 a los cinco, US$4.143 a Cáscara y US$339 a Segundo, sobre US$32.961 de resultado), la cuenta de cada unidad de Unidades - Cascara (2) y el contenido por persona de la hoja Equipo (23 personas, US$19.615). El comercial del mes de la planilla, US$9.615,86, se abre exacto en US$4.292,92 del curso y US$5.322,94 de Founders. De los US$19.615 de contenido y diseño, las hojas de unidad sólo cargan US$6.835: quedan US$12.780 sin unidad asignada. <b>Error de planilla:</b> en la hoja <i>Octubre Founders</i> la línea de Cáscara está rotulada 10% pero trae US$4.899, que es el 20% del resultado; con ese número la unidad repartiría 110%. El informe usa US$2.449,50, que es lo que cierra contra el 90% que se llevan los cinco. Al 10 de noviembre el saldo es US$75.411. <b>Septiembre:</b> la planilla corrigió el contenido (US$5.822 → US$7.917) y el diseño (US$2.878 → US$3.393), así que el costo del mes pasó de US$83.998 a US$92.029 y el resultado del trabajo de +US$58.902 a +US$50.871. El informe de contenido por cuenta de Azu sigue sumando US$8.700,10: quedan US$2.610 sin asignar a una cuenta. <b>Diferencias abiertas en las planillas:</b> (1) el libro diario cierra septiembre en US$126.002,35 y la hoja de Informes en US$126.000,52 — la diferencia son US$217,18 de un movimiento del 30/9 que figura dos veces en el diario, una como “Vivienne Westwood S.R.L.” y otra como “adelanto a Facu”; octubre arranca del diario. (2) Julio cierra en US$80.328,43 en la hoja de Informes y agosto abre en US$79.207: el libro diario paga a Teo US$2.736 en julio y la hoja tiene US$1.614, así que faltan US$1.121,43 de egreso en julio. El sitio ya usa la cifra corregida; la planilla todavía no. (3) Septiembre no tiene económico cargado en Herramientas (fin US$2.472), Pauta (US$479) ni Inversión (US$2.470). (4) El reparto por oferta de la hoja Distribución suma US$27 menos que el económico de los cinco. <b>Facturación:</b> el sitio usa criterio REAL para el curso B2C (reservas caídas descontadas) hasta agosto; septiembre va provisorio con señas (US$72.205) y octubre toma los US$13.100 de la planilla. Por eso la facturación del sitio (US$617.408 en diez meses) no coincide con la suma de “Total facturado” de la planilla (US$689.310): los US$71.902 de diferencia son las reservas caídas del curso y dos cobros de trabajo previo de febrero (Acrule US$3.000 y Wires US$3.500) que no se cuentan como facturación del mes. Airtable, por fecha de cierre, da otra cifra más: en octubre el curso cerró US$16.600 contra los US$13.100 de la planilla. <b>Pendiente de cargar:</b> el reparto de octubre por unidad, el contenido por persona, los costos por unidad, 0800, growth, el saldo por cuenta bancaria y el trámite de la LLC."
+  "auditoria": "<b>Corrección de diciembre 2026:</b> la planilla bajó el curso B2C de agosto de US$47.024 a US$37.300 facturados y de US$44.790 a US$31.367 cobrados, y el evento de octubre de US$13.107 a US$12.231. Con eso la cadena de saldos del sitio coincide con la planilla y con el libro diario: agosto cierra en US$76.455, septiembre en US$112.578, octubre en US$85.057 y noviembre en US$45.917. Noviembre se recargó con la planilla al 22 de diciembre: facturado US$133.398, costo del mes US$86.762, cobrado US$76.126 y pagado US$115.266.<br><br>Auditoría de noviembre 2026 contra Informes 2026 (4) y el libro diario de Gestión 2026. <b>Octubre:</b> facturado US$45.875, costo del mes US$68.264, cobrado US$67.428, pagado US$94.949; el saldo pasa de US$112.578 a US$85.057 (cifras de diciembre). El reparto del mes sale de la hoja Distribución (US$28.479 a los cinco, US$4.143 a Cáscara y US$339 a Segundo, sobre US$32.961 de resultado), la cuenta de cada unidad de Unidades - Cascara (2) y el contenido por persona de la hoja Equipo (23 personas, US$19.615). El comercial del mes de la planilla, US$9.615,86, se abre exacto en US$4.292,92 del curso y US$5.322,94 de Founders. De los US$19.615 de contenido y diseño, las hojas de unidad sólo cargan US$6.835: quedan US$12.780 sin unidad asignada. <b>Error de planilla:</b> en la hoja <i>Octubre Founders</i> la línea de Cáscara está rotulada 10% pero trae US$4.899, que es el 20% del resultado; con ese número la unidad repartiría 110%. El informe usa US$2.449,50, que es lo que cierra contra el 90% que se llevan los cinco. Al 10 de noviembre el saldo es US$75.411. <b>Septiembre:</b> la planilla corrigió el contenido (US$5.822 → US$7.917) y el diseño (US$2.878 → US$3.393), así que el costo del mes pasó de US$83.998 a US$92.029 y el resultado del trabajo de +US$58.902 a +US$50.871. El informe de contenido por cuenta de Azu sigue sumando US$8.700,10: quedan US$2.610 sin asignar a una cuenta. <b>Diferencias abiertas en las planillas:</b> (1) <i>Resuelto en diciembre:</i> el libro diario y la hoja de Informes cierran septiembre en el mismo número, US$112.577,93; los US$217,18 que figuraban dos veces el 30/9 ya no están. (2) Julio cierra en US$80.328,43 en la hoja de Informes y agosto abre en US$79.207: el libro diario paga a Teo US$2.736 en julio y la hoja tiene US$1.614, así que faltan US$1.121,43 de egreso en julio. El sitio ya usa la cifra corregida; la planilla todavía no. (3) Septiembre no tiene económico cargado en Herramientas (fin US$2.472), Pauta (US$479) ni Inversión (US$2.470). (4) El reparto por oferta de la hoja Distribución suma US$27 menos que el económico de los cinco. <b>Facturación:</b> el sitio usa criterio REAL para el curso B2C (reservas caídas descontadas) hasta agosto; septiembre va provisorio con señas (US$72.205) y octubre toma los US$13.100 de la planilla. Por eso la facturación del sitio (US$617.408 en diez meses) no coincide con la suma de “Total facturado” de la planilla (US$689.310): los US$71.902 de diferencia son las reservas caídas del curso y dos cobros de trabajo previo de febrero (Acrule US$3.000 y Wires US$3.500) que no se cuentan como facturación del mes. Airtable, por fecha de cierre, da otra cifra más: en octubre el curso cerró US$16.600 contra los US$13.100 de la planilla. <b>Pendiente de cargar:</b> el reparto de octubre por unidad, el contenido por persona, los costos por unidad, 0800, growth, el saldo por cuenta bancaria y el trámite de la LLC."
  },
  "glosario": {
   "trabajo": "El trabajo del mes = lo facturado por el trabajo del mes + sus costos, se haya cobrado/pagado o no. ¿El negocio da plata? NO usar 'devengado'.",
@@ -1614,14 +1614,14 @@
    "key": "agosto",
    "label": "Agosto",
    "n": 8,
-   "facturado": 93100,
+   "facturado": 83376,
    "costos": 57893,
-   "resTrabajo": 35207,
-   "cobrado": 86133,
+   "resTrabajo": 25483,
+   "cobrado": 72710,
    "pagado": 75462,
-   "resCaja": 10671,
+   "resCaja": -2752,
    "saldoInicial": 79206.99,
-   "saldoFinal": 89878.38,
+   "saldoFinal": 76455.41,
    "socios": {
     "Facu": 6748,
     "Fede": 5551,
@@ -1630,8 +1630,8 @@
    "ingresos": [
     {
      "n": "La cáscara · B2C",
-     "eco": 47024,
-     "fin": 44790,
+     "eco": 37300,
+     "fin": 31367,
      "tag": "b2c"
     },
     {
@@ -1791,33 +1791,33 @@
     }
    ],
    "totalIngresos": {
-    "facturado": 93099.62,
-    "cobrado": 86133.06
+    "facturado": 83375.62,
+    "cobrado": 72710.06
    },
    "totalEgresos": {
     "costo": 57893.01,
     "pagado": 75461.67
    },
-   "nota": "Facturado US$93.100 con US$57.893 de costos: resultado del trabajo +US$35.207. Entraron US$86.133 y salieron US$75.462, que incluyen un <b>reintegro de US$10.000 a un cliente de 0800</b>: resultado de caja +US$10.671. El saldo pasa de US$79.207 a US$89.878. Aparece la unidad <b>0800</b> con US$18.422 facturados y Cáscara Founders con US$17.000. El curso va en criterio real: US$47.024, con 4 reservas caídas descontadas.",
+   "nota": "Facturado US$83.376 con US$57.893 de costos: resultado del trabajo +US$25.483. Entraron US$72.710 y salieron US$75.462, que incluyen un <b>reintegro de US$10.000 a un cliente de 0800</b>: resultado de caja −US$2.752. El saldo pasa de US$79.207 a US$76.455. Aparece la unidad <b>0800</b> con US$18.422 facturados y Cáscara Founders con US$17.000. <b>Corregido en diciembre:</b> la planilla bajó el curso de US$47.024 a US$37.300 facturados y de US$44.790 a US$31.367 cobrados. Con eso agosto cierra en US$76.455, igual que el libro diario.",
    "proporciones": {
     "ingresos": {
      "base": "caja",
-     "total": 86133,
+     "total": 72710,
      "partes": [
       {
        "cat": "Curso B2C",
-       "val": 44790,
-       "pct": 52
+       "val": 31367,
+       "pct": 43
       },
       {
        "cat": "Servicios a clientes",
        "val": 22921,
-       "pct": 27
+       "pct": 32
       },
       {
        "cat": "0800",
        "val": 18422,
-       "pct": 21
+       "pct": 25
       }
      ]
     },
@@ -1887,8 +1887,8 @@
    "cobrado": 104139,
    "pagado": 68016,
    "resCaja": 36123,
-   "saldoInicial": 89878.1,
-   "saldoFinal": 126001.53,
+   "saldoInicial": 76455.41,
+   "saldoFinal": 112577.93,
    "socios": {
     "Facu": 10806,
     "Fede": 10192,
@@ -2051,13 +2051,13 @@
    ],
    "totalIngresos": {
     "facturado": 142900.0,
-    "cobrado": 104139.26
+    "cobrado": 104138.34
    },
    "totalEgresos": {
     "costo": 92029.09,
     "pagado": 68015.82
    },
-   "nota": "Facturado US$142.900 con US$92.029 de costos: resultado del trabajo +US$50.871. Entraron US$104.139 y salieron US$68.016: resultado de caja +US$36.123. El saldo pasa de US$89.878 a US$126.002. <b>Cáscara Founders</b> facturó US$48.200 y el curso US$72.205. La facturación del curso va provisoria, con señas: falta descontar las reservas caídas del mes. <b>Corregido en noviembre:</b> las herramientas (US$2.472), la pauta (US$479) y la inversión (US$2.470) no estaban contadas como costo del mes y ahora sí, por eso el costo sube US$5.421. Con eso septiembre cierra exacto contra el libro diario.",
+   "nota": "Facturado US$142.900 con US$92.029 de costos: resultado del trabajo +US$50.871. Entraron US$104.139 y salieron US$68.016: resultado de caja +US$36.123. El saldo pasa de US$76.455 a US$112.578. <b>Cáscara Founders</b> facturó US$48.200 y el curso US$72.205. La facturación del curso va provisoria, con señas: falta descontar las reservas caídas del mes. <b>Corregido en noviembre:</b> las herramientas (US$2.472), la pauta (US$479) y la inversión (US$2.470) no estaban contadas como costo del mes y ahora sí, por eso el costo sube US$5.421. Con eso septiembre cierra exacto contra el libro diario.",
    "proporciones": {
     "ingresos": {
      "base": "caja",
@@ -2429,7 +2429,7 @@
     "quedo": 8727,
     "conAcuerdo": 14450,
     "diferencia": 5723,
-    "saldoCierre": 126002,
+    "saldoCierre": 112578,
     "saldoAlDia": {
      "fecha": "2026-10-29",
      "valor": 82948,
@@ -2495,10 +2495,10 @@
    "costos": 68264,
    "resTrabajo": -22389,
    "cobrado": 67428,
-   "pagado": 95825,
-   "resCaja": -28397,
-   "saldoInicial": 126001.53,
-   "saldoFinal": 97605.0,
+   "pagado": 94949,
+   "resCaja": -27521,
+   "saldoInicial": 112577.93,
+   "saldoFinal": 85056.93,
    "socios": {
     "Facu": 7616,
     "Fede": 4552,
@@ -2622,7 +2622,7 @@
     {
      "n": "Evento · viaje a España",
      "eco": 0,
-     "fin": 13106
+     "fin": 12231
     },
     {
      "n": "Otros gastos",
@@ -2647,13 +2647,13 @@
    ],
    "totalIngresos": {
     "facturado": 45875.0,
-    "cobrado": 67428.47
+    "cobrado": 67428.0
    },
    "totalEgresos": {
     "costo": 68263.62,
-    "pagado": 95825.0
+    "pagado": 94949.0
    },
-   "nota": "<b>Facturado / del mes</b> = el trabajo de este mes y sus costos, se haya cobrado o no. <b>Caja</b> = lo que realmente entró y salió de la cuenta. Octubre facturó US$45.875 con US$68.264 de costos: resultado del trabajo −US$22.389. Entraron US$67.428 y salieron US$95.825: resultado de caja −US$28.397. Lo cobrado por Cáscara Founders (US$31.930) y por el curso (US$21.723) está por encima de lo facturado del mes porque son cuotas de ventas de meses anteriores. La línea <b>Evento</b> (US$13.107) es el viaje a España. <b>Corregido en noviembre:</b> faltaban los US$5.000 que 0800 cobró de Coderhouse el 13 de octubre y la inversión bajó de US$1.300 a US$1.252. Octubre arranca en US$126.002, el cierre de septiembre. <b>A revisar:</b> el libro diario cierra octubre en US$98.481 y el informe en US$97.605. La diferencia son US$876 en la línea del evento, que el diario tiene en US$12.231.",
+   "nota": "<b>Facturado / del mes</b> = el trabajo de este mes y sus costos, se haya cobrado o no. <b>Caja</b> = lo que realmente entró y salió de la cuenta. Octubre facturó US$45.875 con US$68.264 de costos: resultado del trabajo −US$22.389. Entraron US$67.428 y salieron US$94.949: resultado de caja −US$27.521. Lo cobrado por Cáscara Founders (US$31.930) y por el curso (US$21.723) está por encima de lo facturado del mes porque son cuotas de ventas de meses anteriores. La línea <b>Evento</b> (US$12.231) es el viaje a España. <b>Corregido en diciembre:</b> el evento pasó de US$13.107 a US$12.231, el valor del libro diario. Octubre arranca en US$112.578, el cierre de septiembre, y cierra en US$85.057 — igual que el diario.",
    "proporciones": {
     "ingresos": {
      "base": "caja",
@@ -2886,7 +2886,7 @@
      }
     ],
     "quedo": 4143,
-    "saldoCierre": 97605,
+    "saldoCierre": 85057,
     "saldoAlDia": {
      "fecha": "2026-11-10",
      "valor": 75411
@@ -2915,14 +2915,14 @@
    "key": "noviembre",
    "label": "Noviembre",
    "n": 11,
-   "facturado": 137898,
-   "costos": 78863,
-   "resTrabajo": 59035,
-   "cobrado": 78574,
+   "facturado": 133398,
+   "costos": 86762,
+   "resTrabajo": 46636,
+   "cobrado": 76126,
    "pagado": 115266,
-   "resCaja": -36692,
+   "resCaja": -39140,
    "saldoInicial": 85056.93,
-   "saldoFinal": 48364.64,
+   "saldoFinal": 45916.64,
    "socios": {
     "Facu": 6224,
     "Fede": 8104,
@@ -2931,18 +2931,18 @@
    "ingresos": [
     {
      "n": "La cáscara · B2C",
-     "eco": 95750,
-     "fin": 52343,
+     "eco": 93750,
+     "fin": 51295,
      "tag": "b2c"
     },
     {
      "n": "Cáscara Founders",
-     "eco": 31500,
-     "fin": 15583
+     "eco": 27500,
+     "fin": 14183
     },
     {
      "n": "0800",
-     "eco": 10648,
+     "eco": 12148,
      "fin": 10648
     }
    ],
@@ -2959,43 +2959,43 @@
     },
     {
      "n": "Comercial · B2C",
-     "eco": 11501,
+     "eco": 12243,
      "fin": 13083
     },
     {
      "n": "Resto del equipo",
-     "eco": 9076,
+     "eco": 11476,
      "fin": 11618
     },
     {
      "n": "Herramientas y otros",
-     "eco": 7702,
+     "eco": 12459,
      "fin": 12373
     }
    ],
    "totalIngresos": {
-    "facturado": 137897.87,
-    "cobrado": 78573.87
+    "facturado": 133397.87,
+    "cobrado": 76125.87
    },
    "totalEgresos": {
-    "costo": 78863.06,
+    "costo": 86762.31,
     "pagado": 115266.16
    },
-   "nota": "<b>Facturado / del mes</b> = el trabajo de noviembre y sus costos. <b>Caja</b> = lo que entró y salió de la cuenta. Noviembre facturó US$137.898, el mes más alto del año, con US$78.863 de costos: resultado del trabajo +US$59.035. Entraron US$78.574 y salieron US$115.266: resultado de caja −US$36.692. <b>Evento (US$2.927), otros gastos (US$1.055) y comisiones (US$689) figuran sólo en caja.</b> La planilla no les carga costo económico, igual que en octubre, así que el costo del mes no los incluye. Devengándolos también, el resultado del trabajo bajaría a US$54.364. El <b>evento</b> son US$2.927: Airbnb US$2.000, Gamma Digital US$321, viáticos de Fede US$293 y de Juana US$184, y el DJ US$129. La <b>inversión</b> son US$3.613, toda pauta de Facebook en 13 cargos. <b>Otros gastos</b> son US$1.055: GROW US$1.050 y un pedido de comida. <b>El saldo no empalma con octubre en este sitio.</b> La planilla corrigió septiembre y octubre hacia abajo en US$13.424: cierra octubre en US$85.057 y el informe de octubre lo muestra en US$97.605. Noviembre arranca de los US$85.057 de la planilla. Desde noviembre <b>0800 incluye Livo</b>: US$5.000 de Livo, US$5.000 de Coderhouse y US$648 de Lola.",
+   "nota": "<b>Facturado / del mes</b> = el trabajo de noviembre y sus costos. <b>Caja</b> = lo que entró y salió de la cuenta. Noviembre facturó US$133.398 con US$86.762 de costos: resultado del trabajo +US$46.636. Entraron US$76.126 y salieron US$115.266: resultado de caja −US$39.140. El saldo pasa de US$85.057 a US$45.917. El <b>evento</b> son US$2.927: Airbnb US$2.000, Gamma Digital US$321, viáticos de Fede US$293 y de Juana US$184, y el DJ US$129. La <b>inversión</b> son US$3.613, toda pauta de Facebook en 13 cargos. <b>Otros gastos</b> son US$1.055: GROW US$1.050 y un pedido de comida. A diferencia de octubre, la planilla carga el evento, los otros gastos y las comisiones también como costo del mes. Desde noviembre <b>0800 incluye Livo</b>: US$5.000 de Livo, US$5.000 de Coderhouse, US$1.500 de Cocos facturados sin cobrar y US$648 de Lola.",
    "proporciones": {
     "ingresos": {
      "base": "caja",
-     "total": 78574,
+     "total": 76126,
      "partes": [
       {
        "cat": "Curso B2C",
-       "val": 52343,
+       "val": 51295,
        "pct": 67
       },
       {
        "cat": "Founders",
-       "val": 15583,
-       "pct": 20
+       "val": 14183,
+       "pct": 19
       },
       {
        "cat": "0800",
@@ -3006,27 +3006,27 @@
     },
     "egresos": {
      "base": "costo del mes",
-     "total": 78863,
+     "total": 86762,
      "partes": [
       {
        "cat": "Reparto a los cinco",
        "val": 35693,
-       "pct": 45
+       "pct": 41
       },
       {
        "cat": "Contenido y diseño",
        "val": 14891,
-       "pct": 19
+       "pct": 17
       },
       {
        "cat": "Comercial del curso B2C",
-       "val": 11501,
-       "pct": 15
+       "val": 12243,
+       "pct": 14
       },
       {
        "cat": "Resto del equipo y herramientas",
-       "val": 16778,
-       "pct": 21
+       "val": 23935,
+       "pct": 28
       }
      ]
     }
@@ -3102,14 +3102,14 @@
   },
   "q3": {
    "label": "Tercer trimestre (Jul–Sep)",
-   "facturado": 318886,
+   "facturado": 309162,
    "costos": 211370,
-   "resTrabajo": 107516,
-   "cobrado": 269785,
+   "resTrabajo": 97792,
+   "cobrado": 256362,
    "pagado": 179034,
-   "resCaja": 90751,
+   "resCaja": 77328,
    "saldoInicial": 35250.45,
-   "saldoFinal": 126001.53,
+   "saldoFinal": 112577.93,
    "ventaB2C": 187321
   }
  },
@@ -3165,31 +3165,31 @@
   },
   {
    "mes": "Agosto",
-   "cobrado": 86133.06,
+   "cobrado": 72710.06,
    "pagado": 75461.67,
-   "resCaja": 10671.39,
-   "saldoFinal": 89878.38
+   "resCaja": -2751.59,
+   "saldoFinal": 76455.41
   },
   {
    "mes": "Septiembre",
-   "cobrado": 104139.26,
+   "cobrado": 104138.34,
    "pagado": 68015.82,
    "resCaja": 36123.44,
-   "saldoFinal": 126001.53
+   "saldoFinal": 112577.93
   },
   {
    "mes": "Octubre",
-   "cobrado": 67428.47,
-   "pagado": 95825.0,
-   "resCaja": -28396.53,
-   "saldoFinal": 97605.0
+   "cobrado": 67428.0,
+   "pagado": 94949.0,
+   "resCaja": -27520.53,
+   "saldoFinal": 85056.93
   },
   {
    "mes": "Noviembre",
-   "cobrado": 78573.87,
+   "cobrado": 76125.87,
    "pagado": 115266.16,
-   "resCaja": -36692.29,
-   "saldoFinal": 48364.64
+   "resCaja": -39140.29,
+   "saldoFinal": 45916.64
   }
  ],
  "cursoB2CMensual": [
@@ -3230,8 +3230,8 @@
   },
   {
    "mes": "Agosto",
-   "facturado": 47024,
-   "cobrado": 44790
+   "facturado": 37300,
+   "cobrado": 31367
   },
   {
    "mes": "Septiembre",
@@ -3243,6 +3243,11 @@
    "mes": "Octubre",
    "facturado": 13100,
    "cobrado": 21723
+  },
+  {
+   "mes": "Noviembre",
+   "facturado": 93750,
+   "cobrado": 51295
   }
  ],
  "charts": {
@@ -3662,11 +3667,11 @@
       "fin": 222.76
      }
     ],
+    "nota": "<b>Facturado / del mes</b> = el trabajo de este mes y sus costos, se haya cobrado o no. <b>Caja</b> = lo que realmente entró y salió de la cuenta. Las líneas <b>Juana · devolución</b> y <b>Fede · devolución</b> no son ventas: era plata de ellos que ya estaba en la caja de Cáscara —habían usado las cuentas de la empresa para cobrar servicios personales en 2025— y se usó para saldar su cuenta personal con la empresa. Por eso la caja del mes (US$24.777) queda muy por encima de lo cobrado por trabajo (US$12.777). En enero todavía no hay actividad del curso <b>B2C La cáscara</b>.",
     "totIngEco": 12669,
     "totIngFin": 24777,
     "totEgrEco": 13414,
-    "totEgrFin": 11043,
-    "nota": "<b>Facturado / del mes</b> = el trabajo de este mes y sus costos, se haya cobrado o no. <b>Caja</b> = lo que realmente entró y salió de la cuenta. Las líneas <b>Juana · devolución</b> y <b>Fede · devolución</b> no son ventas: era plata de ellos que ya estaba en la caja de Cáscara —habían usado las cuentas de la empresa para cobrar servicios personales en 2025— y se usó para saldar su cuenta personal con la empresa. Por eso la caja del mes (US$24.777) queda muy por encima de lo cobrado por trabajo (US$12.777). En enero todavía no hay actividad del curso <b>B2C La cáscara</b>."
+    "totEgrFin": 11043
    }
   },
   "febrero": {
@@ -4200,11 +4205,11 @@
       "fin": 1920
      }
     ],
+    "nota": "Con el curso <b>B2C La cáscara</b> ya facturado (US$45.244), febrero da positivo por las dos lecturas (trabajo +US$8.778). De esa venta entraron US$35.896 en caja; el resto se cobra más adelante. <b>Wires y Acrule·enero</b> entraron en caja pero su facturado corresponde a meses anteriores. La línea de Juana (US$250) es un pago que le correspondía — movimiento de su cuenta personal.",
     "totIngEco": 49722,
     "totIngFin": 44054,
-    "totEgrEco": 40944.09,
-    "totEgrFin": 18605.09,
-    "nota": "Con el curso <b>B2C La cáscara</b> ya facturado (US$45.244), febrero da positivo por las dos lecturas (trabajo +US$8.778). De esa venta entraron US$35.896 en caja; el resto se cobra más adelante. <b>Wires y Acrule·enero</b> entraron en caja pero su facturado corresponde a meses anteriores. La línea de Juana (US$250) es un pago que le correspondía — movimiento de su cuenta personal."
+    "totEgrEco": 40944,
+    "totEgrFin": 18605
    }
   },
   "marzo": {
@@ -4736,11 +4741,11 @@
       "fin": 124
      }
     ],
+    "nota": "Mes de <b>signos opuestos</b>: por el trabajo del mes cierra muy positivo (+US$4.276) porque el curso B2C facturó US$39.542, pero en caja sólo entraron US$32.944 de esa venta — y <b>LIVO facturó US$5.000 que no se cobraron</b>. Por eso la caja del mes da negativa (−US$3.127) y el saldo baja levemente. Es el mes que mejor muestra por qué hay que leer las dos columnas juntas. La línea de Juana (US$400) es un movimiento de su cuenta personal, no una venta.",
     "totIngEco": 45042,
     "totIngFin": 35466,
-    "totEgrEco": 40765.81,
-    "totEgrFin": 38593.38,
-    "nota": "Mes de <b>signos opuestos</b>: por el trabajo del mes cierra muy positivo (+US$4.276) porque el curso B2C facturó US$39.542, pero en caja sólo entraron US$32.944 de esa venta — y <b>LIVO facturó US$5.000 que no se cobraron</b>. Por eso la caja del mes da negativa (−US$3.127) y el saldo baja levemente. Es el mes que mejor muestra por qué hay que leer las dos columnas juntas. La línea de Juana (US$400) es un movimiento de su cuenta personal, no una venta."
+    "totEgrEco": 40766,
+    "totEgrFin": 38593
    }
   },
   "abril": {
@@ -5269,11 +5274,11 @@
       "fin": 555.1
      }
     ],
+    "nota": "Mes equilibrado: las dos lecturas dan positivo (+US$3.575 por el trabajo del mes, +US$5.689 en caja). Se <b>cobró parte de lo que había quedado pendiente</b> de marzo — LIVO entró US$10.000 en caja. En egresos, lo pagado supera al costo del mes porque se pusieron al día pagos atrasados (Facu cobró US$5.921 en caja contra US$2.000 de sueldo del mes). La <b>distribución del curso B2C pasa a Franco</b> (antes era el revenue-share cruzado con Rein).",
     "totIngEco": 37305,
     "totIngFin": 48461,
-    "totEgrEco": 33730.11,
-    "totEgrFin": 42771.95,
-    "nota": "Mes equilibrado: las dos lecturas dan positivo (+US$3.575 por el trabajo del mes, +US$5.689 en caja). Se <b>cobró parte de lo que había quedado pendiente</b> de marzo — LIVO entró US$10.000 en caja. En egresos, lo pagado supera al costo del mes porque se pusieron al día pagos atrasados (Facu cobró US$5.921 en caja contra US$2.000 de sueldo del mes). La <b>distribución del curso B2C pasa a Franco</b> (antes era el revenue-share cruzado con Rein)."
+    "totEgrEco": 33730,
+    "totEgrFin": 42772
    }
   },
   "mayo": {
@@ -5835,11 +5840,11 @@
       "fin": 1816
      }
     ],
+    "nota": "El <b>mejor mes del período</b>. El curso B2C facturó US$75.773 (de los que entraron US$52.346 en caja) y aparece <b>Nivel 2</b>: la primera cohorte del nivel siguiente, 4 alumnas × US$2.000 (cobrado US$3.990, pendiente US$4.010). El resultado del trabajo (+US$43.011) es muy alto porque se facturó muchísimo; gran parte sigue por cobrar, por eso la caja (+US$21.559) es más moderada pero igual récord. El saldo trepa a US$57.875. Incluye US$3.089 del <b>evento Cáscara</b> (sonido, mobiliario, hoodies, stickers, impresión del diario, TV, seguridad).",
     "totIngEco": 94773,
-    "totIngFin": 62834.7,
-    "totEgrEco": 51761.59,
-    "totEgrFin": 41275.63,
-    "nota": "El <b>mejor mes del período</b>. El curso B2C facturó US$75.773 (de los que entraron US$52.346 en caja) y aparece <b>Nivel 2</b>: la primera cohorte del nivel siguiente, 4 alumnas × US$2.000 (cobrado US$3.990, pendiente US$4.010). El resultado del trabajo (+US$43.011) es muy alto porque se facturó muchísimo; gran parte sigue por cobrar, por eso la caja (+US$21.559) es más moderada pero igual récord. El saldo trepa a US$57.875. Incluye US$3.089 del <b>evento Cáscara</b> (sonido, mobiliario, hoodies, stickers, impresión del diario, TV, seguridad)."
+    "totIngFin": 62835,
+    "totEgrEco": 51762,
+    "totEgrFin": 41276
    }
   },
   "junio": {
@@ -6416,11 +6421,11 @@
       "fin": 551
      }
     ],
+    "nota": "<b>Facturado / del mes</b> = el trabajo de junio y sus costos, se haya cobrado o no. <b>Caja</b> = lo que realmente entró y salió. Las líneas donde la caja supera a lo del mes (socios, Comercial B2C, Franco) son pagos de puesta al día de meses anteriores. Saldo: US$57.875 → US$35.250.",
     "totIngEco": 13136,
     "totIngFin": 32786,
-    "totEgrEco": 35914.18,
-    "totEgrFin": 55411.09,
-    "nota": "<b>Facturado / del mes</b> = el trabajo de junio y sus costos, se haya cobrado o no. <b>Caja</b> = lo que realmente entró y salió. Las líneas donde la caja supera a lo del mes (socios, Comercial B2C, Franco) son pagos de puesta al día de meses anteriores. Saldo: US$57.875 → US$35.250."
+    "totEgrEco": 35914,
+    "totEgrFin": 55411
    }
   },
   "julio": {
@@ -6989,11 +6994,11 @@
       "fin": 69
      }
     ],
+    "nota": "<b>Facturado / del mes</b> = el trabajo de julio y sus costos, se haya cobrado o no. <b>Caja</b> = lo que realmente entró y salió. El curso B2C va en criterio real: US$68.092 (descuenta 5 reservas caídas y suma el cash de sus señas). Saldo: US$35.250 → US$79.207. Corrección oct-2026: el libro diario paga a Teo US$2.736 en el mes (la planilla de Informes tenía US$1.614), así que lo pagado del mes es US$35.556 y julio cierra en US$79.207.",
     "totIngEco": 82886,
-    "totIngFin": 79512.73,
-    "totEgrEco": 61448.42,
-    "totEgrFin": 34434.3,
-    "nota": "<b>Facturado / del mes</b> = el trabajo de julio y sus costos, se haya cobrado o no. <b>Caja</b> = lo que realmente entró y salió. El curso B2C va en criterio real: US$68.092 (descuenta 5 reservas caídas y suma el cash de sus señas). Saldo: US$35.250 → US$79.207. Corrección oct-2026: el libro diario paga a Teo US$2.736 en el mes (la planilla de Informes tenía US$1.614), así que lo pagado del mes es US$35.556 y julio cierra en US$79.207."
+    "totIngFin": 79513,
+    "totEgrEco": 61448,
+    "totEgrFin": 35556
    }
   },
   "agosto": {
@@ -7007,19 +7012,19 @@
      "kicker": "Informe mensual · 2026",
      "no": "Mes 08",
      "month": "Agosto",
-     "sub": "Nace la unidad <span class=\"em\">0800</span>, el segundo mes de más facturación del año y el saldo toca un nuevo <span class=\"em\">máximo</span>.",
+     "sub": "Nace la unidad <span class=\"em\">0800</span>, que factura y cobra US$18.422 en su primer mes, y la caja cierra en rojo por un reintegro de US$10.000.",
      "meta": [
       {
        "label": "Resultado del trabajo",
-       "value": "+US$35.207"
+       "value": "+US$25.483"
       },
       {
        "label": "Resultado de caja",
-       "value": "+US$10.671"
+       "value": "−US$2.752"
       },
       {
        "label": "Saldo final",
-       "value": "US$89.878"
+       "value": "US$76.455"
       }
      ]
     },
@@ -7030,11 +7035,11 @@
      "title": "El trabajo y la <span class=\"em\">caja</span>",
      "trabajo": {
       "tag": "El trabajo del mes",
-      "sub": "Lo facturado por el trabajo del mes y sus costos. El curso va en criterio real, sin las reservas caídas.",
+      "sub": "Lo facturado por el trabajo del mes y sus costos, se haya cobrado o pagado o no.",
       "io": [
        {
         "l": "Facturado",
-        "v": "US$93.100"
+        "v": "US$83.376"
        },
        {
         "l": "Costos",
@@ -7042,7 +7047,7 @@
        }
       ],
       "resL": "Resultado del trabajo",
-      "resFig": "+US$35.207"
+      "resFig": "+US$25.483"
      },
      "caja": {
       "tag": "La caja del mes",
@@ -7050,7 +7055,7 @@
       "io": [
        {
         "l": "Entró",
-        "v": "US$86.133"
+        "v": "US$72.710"
        },
        {
         "l": "Salió",
@@ -7058,7 +7063,8 @@
        }
       ],
       "resL": "Resultado de caja",
-      "resFig": "+US$10.671"
+      "resFig": "−US$2.752",
+      "resNeg": true
      },
      "flow": [
       {
@@ -7067,7 +7073,7 @@
       },
       {
        "l": "+ Cobros",
-       "v": "US$86.133",
+       "v": "US$72.710",
        "blue": true
       },
       {
@@ -7076,11 +7082,11 @@
       },
       {
        "l": "Saldo final",
-       "v": "US$89.878",
+       "v": "US$76.455",
        "accent": true
       }
      ],
-     "foot": "<div><b>Las dos lecturas en azul.</b> US$93.100 facturados — el segundo mejor mes del año, detrás de mayo — con la unidad 0800 sumando desde el primer mes. La caja crece menos (+US$10.671) porque salió un reintegro de US$10.000. El saldo pasa de US$79.207 a US$89.878.</div>",
+     "foot": "<div>US$83.376 facturados, con la unidad 0800 sumando desde el primer mes. La caja cierra en −US$2.752 porque salió un reintegro de US$10.000. El saldo pasa de US$79.207 a US$76.455.</div>",
      "pageNum": "01"
     },
     {
@@ -7089,9 +7095,9 @@
      "kicker": "02 · Ingresos",
      "title": "De dónde entró la plata",
      "totals": {
-      "fact": "US$93.100",
+      "fact": "US$83.376",
       "factSmall": "Trabajo facturado en agosto",
-      "cob": "US$86.133",
+      "cob": "US$72.710",
       "cobSmall": "Incluye cuotas B2C de ventas previas"
      },
      "rowsMarginTop": "20px",
@@ -7100,40 +7106,40 @@
        "label": "La cáscara",
        "small": "Línea B2C propia",
        "width": "100%",
-       "amount": "US$44.790",
-       "amountSpan": "52% de la caja",
+       "amount": "US$31.367",
+       "amountSpan": "43% de la caja",
        "b2c": true
       },
       {
        "label": "0800",
        "small": "Unidad de negocio nueva",
-       "width": "41%",
+       "width": "59%",
        "amount": "US$18.422",
-       "amountSpan": "21% de la caja"
+       "amountSpan": "25% de la caja"
       },
       {
        "label": "Cáscara Founders",
        "small": "Aceleradora",
-       "width": "32%",
+       "width": "45%",
        "amount": "US$14.129",
-       "amountSpan": "17% de la caja"
+       "amountSpan": "20% de la caja"
       },
       {
        "label": "Livo",
        "small": "Cuenta de servicio",
-       "width": "11%",
+       "width": "16%",
        "amount": "US$5.000",
-       "amountSpan": "6% de la caja"
+       "amountSpan": "7% de la caja"
       },
       {
        "label": "Workshop · Cero",
        "small": "Actividades y cuentas chicas",
-       "width": "8%",
+       "width": "12%",
        "amount": "US$3.792",
-       "amountSpan": "4% de la caja"
+       "amountSpan": "5% de la caja"
       }
      ],
-     "foot": "<div><b>Nace 0800</b>, una unidad de negocio nueva: US$18.422 en su primer mes, facturados y cobrados completos. El curso sigue siendo la mitad de la caja (US$44.790). <b>Cáscara Founders</b> factura US$17.000 y cobra US$14.129. La facturación real del curso en agosto: US$47.024, con 4 reservas caídas ya descontadas.</div>",
+     "foot": "<div><b>Nace 0800</b>, una unidad de negocio nueva: US$18.422 en su primer mes, facturados y cobrados completos. El curso cobró US$31.367, el 43% de la caja. <b>Cáscara Founders</b> factura US$17.000 y cobra US$14.129. El curso facturó US$37.300 en agosto.</div>",
      "footMarginTop": "24px",
      "pageNum": "02"
     },
@@ -7353,24 +7359,24 @@
       {
        "t": "De dónde entró la plata",
        "s": "Sobre la caja del mes (lo que entró)",
-       "donut": "conic-gradient(var(--cc-blue) 0 52.0%, var(--cc-ink) 52.0% 78.6%, var(--cc-ink-muted) 78.6% 100%)",
-       "centerBig": "US$86.133",
+       "donut": "conic-gradient(var(--cc-blue) 0 43.14%, var(--cc-ink) 43.14% 74.66%, var(--cc-ink-muted) 74.66% 100%)",
+       "centerBig": "US$72.710",
        "centerLabel": "Entró",
        "legend": [
         {
-         "pc": "52%",
+         "pc": "43%",
          "dot": "var(--cc-blue)",
          "nm": "Curso B2C",
-         "amt": "US$44.790"
+         "amt": "US$31.367"
         },
         {
-         "pc": "27%",
+         "pc": "32%",
          "dot": "var(--cc-ink)",
          "nm": "Servicios a clientes",
          "amt": "US$22.921"
         },
         {
-         "pc": "21%",
+         "pc": "25%",
          "dot": "var(--cc-ink-muted)",
          "nm": "0800",
          "amt": "US$18.422"
@@ -7420,8 +7426,8 @@
      "label": "Cierre · Agosto",
      "variant": "blue",
      "kicker": "06 · La lectura del mes",
-     "big": "Una <span class=\"em\" style=\"color:#fff;\">unidad nueva</span>, el segundo mejor mes de facturación y el saldo en su máximo.",
-     "note": "Agosto estrena 0800 como unidad de negocio (US$18.422 facturados y cobrados) y suma US$17.000 de Cáscara Founders. El trabajo cierra en +US$35.207 y la caja en +US$10.671: entraron US$86.133 y salieron US$75.462, con un reintegro de US$10.000 a un cliente de 0800. El saldo pasa de US$79.207 a US$89.878. El curso va en criterio real: US$47.024, con 4 reservas caídas descontadas.",
+     "big": "Una <span class=\"em\" style=\"color:#fff;\">unidad nueva</span>, y la caja en rojo por un reintegro.",
+     "note": "Facturado US$83.376 con US$57.893 de costos: resultado del trabajo +US$25.483. Entraron US$72.710 y salieron US$75.462, que incluyen un <b>reintegro de US$10.000 a un cliente de 0800</b>: resultado de caja −US$2.752. El saldo pasa de US$79.207 a US$76.455. Aparece la unidad <b>0800</b> con US$18.422 facturados y Cáscara Founders con US$17.000. <b>Corregido en diciembre:</b> la planilla bajó el curso de US$47.024 a US$37.300 facturados y de US$44.790 a US$31.367 cobrados. Con eso agosto cierra en US$76.455, igual que el libro diario.",
      "pageLabel": "08 · Agosto 2026",
      "noteOpacity": "0.85"
     }
@@ -7430,8 +7436,8 @@
     "ingresos": [
      {
       "n": "La cáscara · B2C",
-      "eco": 47024,
-      "fin": 44790,
+      "eco": 37300,
+      "fin": 31367,
       "tag": "b2c"
      },
      {
@@ -7590,8 +7596,12 @@
       "tag": "dev"
      }
     ],
-    "nota": "Re-sincronizado con la planilla corregida (oct-2026): el costo del mes es US$57.893 y lo pagado US$75.462. Con la corrección de julio (pago a Teo), agosto abre en US$79.207 — igual que la planilla — y cierra en US$89.878. La diferencia de US$1.121 que quedaba anotada está resuelta."
-   }
+    "totIngEco": 83376,
+    "totIngFin": 72710,
+    "totEgrEco": 57893,
+    "totEgrFin": 75462
+   },
+   "nota": "Re-sincronizado con la planilla (dic-2026): el costo del mes es US$57.893 y lo pagado US$75.462. En diciembre la planilla bajó el curso de US$47.024 a US$37.300 facturados y de US$44.790 a US$31.367 cobrados, así que agosto cierra en US$76.455 — el mismo número que el libro diario y el saldo con el que abre septiembre."
   },
   "septiembre": {
    "screenLabel": "Septiembre",
@@ -7612,11 +7622,11 @@
       },
       {
        "label": "Resultado de caja",
-       "value": "+US$36.123"
+       "value": "US$112.578"
       },
       {
        "label": "Saldo final",
-       "value": "US$126.002"
+       "value": "US$112.578"
       }
      ]
     },
@@ -7660,7 +7670,7 @@
      "flow": [
       {
        "l": "Saldo inicial",
-       "v": "US$89.878"
+       "v": "US$76.455"
       },
       {
        "l": "+ Cobros",
@@ -7673,11 +7683,11 @@
       },
       {
        "l": "Saldo final",
-       "v": "US$126.002",
+       "v": "US$112.578",
        "accent": true
       }
      ],
-     "foot": "<div>US$142.900 facturados contra US$92.029 de costos dan +US$50.871 de resultado del trabajo. Entraron US$104.139 y salieron US$68.016, y el saldo pasa de US$89.878 a US$126.002. En noviembre la planilla corrigió el contenido y el diseño del mes a US$11.310: el costo pasó de US$83.998 a US$92.029. El curso figura provisorio, con señas.</div>",
+     "foot": "<div>US$142.900 facturados contra US$92.029 de costos dan +US$50.871 de resultado del trabajo. Entraron US$104.139 y salieron US$68.016, y el saldo pasa de US$76.455 a US$112.578. En noviembre la planilla corrigió el contenido y el diseño del mes a US$11.310: el costo pasó de US$83.998 a US$92.029. El curso figura provisorio, con señas.</div>",
      "pageNum": "01"
     },
     {
@@ -8862,13 +8872,13 @@
          "dim": true
         },
         {
-         "v": "126.002",
+         "v": "112.578",
          "em": true
         }
        ]
       }
      ],
-     "foot": "De los US$126.002 al cierre de septiembre, US$8.727 son lo que quedó de las dos unidades del mes. El libro diario registra el movimiento pero no el banco, así que el saldo no se puede abrir por cuenta.",
+     "foot": "De los US$112.578 al cierre de septiembre, US$8.727 son lo que quedó de las dos unidades del mes. El libro diario registra el movimiento pero no el banco, así que el saldo no se puede abrir por cuenta.",
      "footMarginTop": "18px"
     },
     {
@@ -8955,7 +8965,7 @@
      "variant": "blue",
      "kicker": "05 · La lectura del mes",
      "big": "Septiembre en <span class=\"em\" style=\"color:#fff;\">cuatro</span> números.",
-     "note": "Facturado US$142.900 contra US$92.029 de costos: resultado del trabajo +US$50.871. Entraron US$104.139 y salieron US$68.016: resultado de caja +US$36.123. El saldo pasa de US$89.878 a US$126.002. El reparto del mes es US$50.229 entre los cinco, US$8.726 para Cáscara y US$1.201 para Segundo. La facturación del curso va provisoria: falta descontar las reservas caídas de septiembre.",
+     "note": "Facturado US$142.900 contra US$92.029 de costos: resultado del trabajo +US$50.871. Entraron US$104.139 y salieron US$68.016: resultado de caja +US$36.123. El saldo pasa de US$76.455 a US$112.578. El reparto del mes es US$50.229 entre los cinco, US$8.726 para Cáscara y US$1.201 para Segundo. La facturación del curso va provisoria: falta descontar las reservas caídas de septiembre.",
      "pageLabel": "09 · Septiembre 2026",
      "noteOpacity": "0.85",
      "pageNum": "05"
@@ -9065,12 +9075,12 @@
      {
       "n": "Costos de contenido",
       "eco": 9417,
-      "fin": 7239
+      "fin": 7739
      },
      {
       "n": "Costos de diseño",
       "eco": 4893,
-      "fin": 4536
+      "fin": 4036
      },
      {
       "n": "La cáscara · Comercial",
@@ -9080,12 +9090,12 @@
      },
      {
       "n": "Herramientas",
-      "eco": 0,
+      "eco": 2472,
       "fin": 2472
      },
      {
       "n": "Inversión",
-      "eco": 0,
+      "eco": 2470,
       "fin": 2470
      },
      {
@@ -9100,7 +9110,7 @@
      },
      {
       "n": "Pauta",
-      "eco": 0,
+      "eco": 479,
       "fin": 479
      },
      {
@@ -9114,7 +9124,11 @@
       "fin": 244
      }
     ],
-    "nota": "Reconciliado contra el libro diario de Gestión 2026: entraron US$104.139,26 y salieron US$68.015,82. El reparto por oferta sale de la hoja Distribución. El curso figura provisorio con señas (US$72.205): falta descontar las reservas caídas del mes. La cuenta por unidad sale de Unidades - Cascara.xlsx; el reparto se calcula sobre el resultado de cada unidad. Cero no es una venta: es el recupero de lo que Cáscara pagó de contenido de ese proyecto. En noviembre la planilla corrigió el contenido y el diseño del mes a US$11.310 —el mismo monto que se pagó en octubre—, y el costo del mes pasó de US$83.998 a US$92.029."
+    "nota": "Reconciliado contra el libro diario de Gestión 2026: entraron US$104.138,34 y salieron US$68.015,82. El reparto por oferta sale de la hoja Distribución. El curso figura provisorio con señas (US$72.205): falta descontar las reservas caídas del mes. La cuenta por unidad sale de Unidades - Cascara.xlsx; el reparto se calcula sobre el resultado de cada unidad. Cero no es una venta: es el recupero de lo que Cáscara pagó de contenido de ese proyecto. En noviembre la planilla corrigió el contenido y el diseño del mes a US$11.310 —el mismo monto que se pagó en octubre—, y el costo del mes pasó de US$83.998 a US$92.029.",
+    "totIngEco": 142900,
+    "totIngFin": 104138,
+    "totEgrEco": 92029,
+    "totEgrFin": 68016
    }
   },
   "octubre": {
@@ -9142,7 +9156,7 @@
      {
       "n": "0800",
       "eco": 3775,
-      "fin": 3775
+      "fin": 8775
      }
     ],
     "egresos": [
@@ -9234,13 +9248,13 @@
      },
      {
       "n": "Inversión",
-      "eco": 1300,
+      "eco": 1252,
       "fin": 1252
      },
      {
       "n": "Evento · viaje a España",
       "eco": 0,
-      "fin": 13106
+      "fin": 12231
      },
      {
       "n": "Otros gastos",
@@ -9263,7 +9277,11 @@
       "fin": 25
      }
     ],
-    "nota": "Reconciliado contra el libro diario de Gestión 2026: lo que entró es lo mismo en las dos planillas, US$67.428,47. En los egresos hay US$876 de diferencia en la línea del evento —el informe dice US$13.107 y el diario US$12.231—, así que el informe cierra octubre en US$97.605 y el diario en US$98.481. Está a revisar. Octubre arranca en US$126.002, que es donde cierra septiembre en el diario y en la hoja de Informes: la planilla se corrigió en noviembre y los US$217,18 que figuraban dos veces ya no están. El reparto por unidad sale de la hoja Distribución, la cuenta de cada unidad de Unidades - Cascara y el contenido por persona de la hoja Equipo. La línea <b>Evento</b> (US$13.107) es el viaje a España, que no tiene costo económico cargado a ningún mes."
+    "nota": "Reconciliado contra el libro diario de Gestión 2026: entraron US$67.428 y salieron US$94.949, y octubre cierra en US$85.057 en las dos planillas. En diciembre se resolvió la diferencia de US$876 que quedaba anotada en la línea del evento: el informe decía US$13.107 y el diario US$12.231; vale el diario. Octubre arranca en US$112.578, el cierre de septiembre. El reparto por unidad sale de la hoja Distribución, la cuenta de cada unidad de Unidades - Cascara y el contenido por persona de la hoja Equipo. La línea <b>Evento</b> (US$12.231) es el viaje a España, que no tiene costo económico cargado a ningún mes.",
+    "totIngEco": 45875,
+    "totIngFin": 67428,
+    "totEgrEco": 68264,
+    "totEgrFin": 94949
    },
    "slides": [
     {
@@ -9280,11 +9298,11 @@
       },
       {
        "label": "Resultado de caja",
-       "value": "−US$28.397"
+       "value": "−US$27.521"
       },
       {
        "label": "Saldo final",
-       "value": "US$97.605"
+       "value": "US$85.057"
       }
      ]
     },
@@ -9320,17 +9338,17 @@
        },
        {
         "l": "Salió",
-        "v": "US$95.825"
+        "v": "US$94.949"
        }
       ],
       "resL": "Resultado de caja",
-      "resFig": "−US$28.397",
+      "resFig": "−US$27.521",
       "resNeg": true
      },
      "flow": [
       {
        "l": "Saldo inicial",
-       "v": "US$126.002"
+       "v": "US$112.578"
       },
       {
        "l": "+ Cobros",
@@ -9339,15 +9357,15 @@
       },
       {
        "l": "− Pagos",
-       "v": "US$95.825"
+       "v": "US$94.949"
       },
       {
        "l": "Saldo final",
-       "v": "US$97.605",
+       "v": "US$85.057",
        "accent": true
       }
      ],
-     "foot": "<div>US$45.875 facturados contra US$68.264 de costos dan −US$22.389 de resultado del trabajo. Entraron US$67.428 y salieron US$95.825, y el saldo pasa de US$126.002 a US$97.605. El informe cierra octubre en US$97.605 y el libro diario en US$98.481: la diferencia son US$876 en la línea del evento, a revisar. Octubre arranca en US$126.002, que es donde cierra septiembre en el diario y en la hoja de Informes: la planilla se corrigió en noviembre y los US$217,18 que figuraban dos veces ya no están.</div>",
+     "foot": "<div>US$45.875 facturados contra US$68.264 de costos dan −US$22.389 de resultado del trabajo. Entraron US$67.428 y salieron US$94.949, y el saldo pasa de US$112.578 a US$85.057 — el mismo cierre que el libro diario. <b>Corregido en diciembre:</b> la línea del evento pasó de US$13.107 a US$12.231, el valor del diario, y los saldos de septiembre y octubre bajaron US$13.423 al corregirse el cobro del curso de agosto.</div>",
      "pageNum": "01"
     },
     {
@@ -9535,8 +9553,8 @@
        "finW": "39%"
       }
      ],
-     "foot": "Durante octubre salieron US$95.825 de la cuenta. Dentro de eso hay US$13.107 del viaje a España, que no tiene costo económico cargado a ningún mes. El resto paga el trabajo de septiembre, cuyo costo fue US$92.029.",
-     "footRight": "Costo del mes · <b>US$68.264</b> &nbsp;·&nbsp; pagado · <b>US$95.825</b>",
+     "foot": "Durante octubre salieron US$94.949 de la cuenta. Dentro de eso hay US$12.231 del viaje a España, que no tiene costo económico cargado a ningún mes. El resto paga el trabajo de septiembre, cuyo costo fue US$92.029.",
+     "footRight": "Costo del mes · <b>US$68.264</b> &nbsp;·&nbsp; pagado · <b>US$94.949</b>",
      "footMarginTop": "26px",
      "pageNum": "03"
     },
@@ -10617,7 +10635,7 @@
      "variant": "blue",
      "kicker": "07 · La lectura del mes",
      "big": "Octubre en <span class=\"em\" style=\"color:#fff;\">cuatro</span> números.",
-     "note": "Facturado US$45.875 contra US$68.264 de costos: resultado del trabajo −US$22.389. Entraron US$67.428 y salieron US$95.825: resultado de caja −US$28.397. El saldo pasa de US$126.002 a US$97.605. El reparto del mes es US$28.479 entre los cinco, US$4.143 para Cáscara y US$339 para Segundo, calculado sobre US$32.961 de resultado entre las dos unidades. Dentro de los pagos del mes hay US$13.107 del viaje a España.",
+     "note": "Facturado US$45.875 contra US$68.264 de costos: resultado del trabajo −US$22.389. Entraron US$67.428 y salieron US$94.949: resultado de caja −US$27.521. El saldo pasa de US$112.578 a US$85.057. El reparto del mes es US$28.479 entre los cinco, US$4.143 para Cáscara y US$339 para Segundo, calculado sobre US$32.961 de resultado entre las dos unidades. Dentro de los pagos del mes hay US$12.231 del viaje a España.",
      "pageLabel": "10 · Octubre 2026",
      "noteOpacity": "0.85",
      "pageNum": "07"
@@ -11196,15 +11214,15 @@
      "meta": [
       {
        "label": "Resultado de caja",
-       "value": "+US$90.751"
+       "value": "+US$77.328"
       },
       {
        "label": "Saldo",
-       "value": "US$35.250 → US$126.002"
+       "value": "US$35.250 → US$112.578"
       },
       {
        "label": "Resultado del trabajo",
-       "value": "+US$107.516"
+       "value": "+US$97.792"
       }
      ]
     },
@@ -11216,7 +11234,7 @@
      "items": [
       {
        "label": "Entró en caja",
-       "fig": "US$269.785",
+       "fig": "US$256.362",
        "note": "Entre julio y septiembre. El primer semestre entero había cobrado US$248.379."
       },
       {
@@ -11226,14 +11244,14 @@
       },
       {
        "label": "Resultado de caja",
-       "fig": "+US$90.751",
-       "note": "El saldo pasa de US$35.250 a US$126.002. El primer semestre había cerrado en +US$40.679.",
+       "fig": "+US$77.328",
+       "note": "El saldo pasa de US$35.250 a US$112.578. El primer semestre había cerrado en +US$40.679.",
        "key": true
       },
       {
        "label": "Resultado del trabajo",
-       "fig": "+US$107.516",
-       "note": "Se facturó US$318.886 contra US$211.370 de costos. Septiembre aportó US$142.900."
+       "fig": "+US$97.792",
+       "note": "Se facturó US$309.162 contra US$211.370 de costos. Septiembre aportó US$142.900."
       }
      ],
      "pageNum": "01"
@@ -11435,12 +11453,12 @@
        "saldo": "US$79.207"
       },
       {
-       "net": "+10.671",
-       "inH": 314,
+       "net": "−2.752",
+       "inH": 265,
        "egH": 275,
        "m": "Agosto",
        "saldoLabel": "Saldo",
-       "saldo": "US$89.878"
+       "saldo": "US$76.455"
       },
       {
        "net": "+36.123",
@@ -11448,11 +11466,11 @@
        "egH": 248,
        "m": "Septiembre",
        "saldoLabel": "Saldo",
-       "saldo": "US$126.002"
+       "saldo": "US$112.578"
       }
      ],
-     "foot": "Resultado de caja por mes: julio +US$43.957, agosto +US$10.671 y septiembre +US$36.123. Agosto incluye un reintegro de US$10.000 a un cliente de 0800.",
-     "footRight": "<b>+US$90.751</b> de caja en el trimestre",
+     "foot": "Resultado de caja por mes: julio +US$43.957, agosto −US$2.752 y septiembre +US$36.123. Agosto incluye un reintegro de US$10.000 a un cliente de 0800.",
+     "footRight": "<b>+US$77.328</b> de caja en el trimestre",
      "pageNum": "03"
     },
     {
@@ -11466,7 +11484,7 @@
       "io": [
        {
         "l": "Facturado",
-        "v": "US$318.886"
+        "v": "US$309.162"
        },
        {
         "l": "Costos",
@@ -11474,7 +11492,7 @@
        }
       ],
       "resL": "Resultado del trabajo",
-      "resFig": "+US$107.516"
+      "resFig": "+US$97.792"
      },
      "caja": {
       "tag": "La caja · Q3",
@@ -11482,7 +11500,7 @@
       "io": [
        {
         "l": "Entró",
-        "v": "US$269.785"
+        "v": "US$256.362"
        },
        {
         "l": "Salió",
@@ -11490,25 +11508,25 @@
        }
       ],
       "resL": "Resultado de caja",
-      "resFig": "+US$90.751"
+      "resFig": "+US$77.328"
      },
-     "foot": "Entraron US$269.785 y salieron US$179.034. Quedan US$49.101 facturados sin cobrar: cuotas del curso y de Cáscara Founders ya vendidas.",
+     "foot": "Entraron US$256.362 y salieron US$179.034. Quedan US$52.800 facturados sin cobrar: cuotas del curso y de Cáscara Founders ya vendidas.",
      "pageNum": "04"
     },
     {
      "type": "hero",
      "label": "De dónde vino la caja",
      "kicker": "04 · De dónde vino la caja",
-     "fig": "60%",
-     "line": "El curso <span class=\"em\">B2C</span> aporta el <span class=\"em\">60%</span> de la caja del trimestre. <span class=\"em\">Cáscara Founders</span> el 18% y <span class=\"em\">0800</span> el 11%.",
+     "fig": "57%",
+     "line": "El curso <span class=\"em\">B2C</span> aporta el <span class=\"em\">57%</span> de la caja del trimestre. <span class=\"em\">Cáscara Founders</span> el 19% y <span class=\"em\">0800</span> el 11%.",
      "strip": [
       {
-       "b": "US$160.562",
-       "span": "Cobrado por el curso · 60% de la caja"
+       "b": "US$147.139",
+       "span": "Cobrado por el curso · 57% de la caja"
       },
       {
        "b": "US$48.313",
-       "span": "Cobrado por Founders · 18% de la caja"
+       "span": "Cobrado por Founders · 19% de la caja"
       },
       {
        "b": "US$29.422",
@@ -11524,7 +11542,7 @@
      "wordmarkWhite": true,
      "bigTiza": true,
      "big": "El trimestre en <span class=\"em\" style=\"color:#fff;\">cuatro</span> números.",
-     "note": "Facturado US$318.886 contra US$211.370 de costos: resultado del trabajo +US$107.516. Entraron US$269.785 y salieron US$179.034: resultado de caja +US$90.751. El saldo pasa de US$35.250 a US$126.002. El curso aportó el 60% de la caja del trimestre, Cáscara Founders el 18% y 0800 el 11%. La facturación del curso de septiembre va provisoria.",
+     "note": "Facturado US$309.162 contra US$211.370 de costos: resultado del trabajo +US$97.792. Entraron US$256.362 y salieron US$179.034: resultado de caja +US$77.328. El saldo pasa de US$35.250 a US$112.578. El curso aportó el 57% de la caja del trimestre, Cáscara Founders el 19% y 0800 el 11%. La facturación del curso de septiembre va provisoria.",
      "noteOpacity": ".7",
      "pageLabel": "Julio – Septiembre 2026"
     }
@@ -12404,8 +12422,8 @@
       },
       {
        "label": "Saldo al cierre de octubre",
-       "fig": "US$97.605",
-       "note": "El informe cierra octubre en US$97.605 y el libro diario en US$98.481: la diferencia son US$876 en la línea del evento, a revisar. Al 10 de noviembre el saldo del diario es US$75.411: en el medio entraron US$5.648 de 0800 y salieron US$27.613 del costo de octubre más US$1.105 de gastos del propio noviembre. Octubre incluye US$13.107 del viaje a España."
+       "fig": "US$85.057",
+       "note": "El informe y el libro diario cierran octubre en el mismo número: US$85.057. Al 10 de noviembre el saldo del diario es US$75.411: en el medio entraron US$5.648 de 0800 y salieron US$27.613 del costo de octubre más US$1.105 de gastos del propio noviembre. Octubre incluye US$12.231 del viaje a España."
       }
      ],
      "pageNum": "03"
@@ -12461,18 +12479,18 @@
     "ingresos": [
      {
       "n": "La cáscara · B2C",
-      "eco": 95750,
-      "fin": 52343,
+      "eco": 93750,
+      "fin": 51295,
       "tag": "b2c"
      },
      {
       "n": "Cáscara Founders",
-      "eco": 31500,
-      "fin": 15583
+      "eco": 27500,
+      "fin": 14183
      },
      {
       "n": "0800",
-      "eco": 10648,
+      "eco": 12148,
       "fin": 10648
      }
     ],
@@ -12489,20 +12507,24 @@
      },
      {
       "n": "Comercial · B2C",
-      "eco": 11501,
+      "eco": 12243,
       "fin": 13083
      },
      {
       "n": "Resto del equipo",
-      "eco": 9076,
+      "eco": 11476,
       "fin": 11618
      },
      {
       "n": "Herramientas y otros",
-      "eco": 7702,
+      "eco": 12459,
       "fin": 12373
      }
-    ]
+    ],
+    "totIngEco": 133398,
+    "totIngFin": 76126,
+    "totEgrEco": 86762,
+    "totEgrFin": 115266
    },
    "slides": [
     {
@@ -12515,15 +12537,15 @@
      "meta": [
       {
        "label": "Resultado del trabajo",
-       "value": "+US$59.035"
+       "value": "+US$46.636"
       },
       {
        "label": "Resultado de caja",
-       "value": "−US$36.692"
+       "value": "−US$39.140"
       },
       {
        "label": "Saldo final",
-       "value": "US$48.365"
+       "value": "US$45.917"
       }
      ]
     },
@@ -12538,15 +12560,15 @@
       "io": [
        {
         "l": "Facturado",
-        "v": "US$137.898"
+        "v": "US$133.398"
        },
        {
         "l": "Costos",
-        "v": "US$78.863"
+        "v": "US$86.762"
        }
       ],
       "resL": "Resultado del trabajo",
-      "resFig": "+US$59.035"
+      "resFig": "+US$46.636"
      },
      "caja": {
       "tag": "La caja del mes",
@@ -12554,7 +12576,7 @@
       "io": [
        {
         "l": "Entró",
-        "v": "US$78.574"
+        "v": "US$76.126"
        },
        {
         "l": "Salió",
@@ -12562,7 +12584,7 @@
        }
       ],
       "resL": "Resultado de caja",
-      "resFig": "−US$36.692",
+      "resFig": "−US$39.140",
       "resNeg": true
      },
      "flow": [
@@ -12572,7 +12594,7 @@
       },
       {
        "l": "+ Cobros",
-       "v": "US$78.574",
+       "v": "US$76.126",
        "blue": true
       },
       {
@@ -12581,11 +12603,11 @@
       },
       {
        "l": "Saldo final",
-       "v": "US$48.365",
+       "v": "US$45.917",
        "accent": true
       }
      ],
-     "foot": "<div>US$137.898 facturados contra US$78.863 de costos dan +US$59.035 de resultado del trabajo. Entraron US$78.574 y salieron US$115.266, y el saldo pasa de US$85.057 a US$48.365. <b>Evento (US$2.927), otros gastos (US$1.055) y comisiones (US$689) figuran sólo en caja.</b> La planilla no les carga costo económico, igual que en octubre, así que el costo del mes no los incluye. Devengándolos también, el resultado del trabajo bajaría a US$54.364. <b>El saldo no empalma con octubre en este sitio.</b> La planilla corrigió septiembre y octubre hacia abajo en US$13.424: cierra octubre en US$85.057 y el informe de octubre lo muestra en US$97.605. Noviembre arranca de los US$85.057 de la planilla.</div>",
+     "foot": "<div>US$133.398 facturados contra US$86.762 de costos dan +US$46.636 de resultado del trabajo. Entraron US$76.126 y salieron US$115.266, y el saldo pasa de US$85.057 a US$45.917 — el mismo cierre que el libro diario. A diferencia de octubre, la planilla carga el <b>evento</b> (US$2.927), los <b>otros gastos</b> (US$1.055) y las <b>comisiones</b> (US$689) también como costo del mes, no sólo en caja.</div>",
      "pageNum": "01"
     },
     {
@@ -12594,9 +12616,9 @@
      "kicker": "02 · Ingresos",
      "title": "De dónde entró la plata",
      "totals": {
-      "fact": "US$137.898",
+      "fact": "US$133.398",
       "factSmall": "Trabajo facturado en noviembre",
-      "cob": "US$78.574",
+      "cob": "US$76.126",
       "cobSmall": "Las cuotas se cobran en los meses siguientes"
      },
      "rowsMarginTop": "20px",
@@ -12605,26 +12627,26 @@
        "label": "La cáscara",
        "small": "Curso propio",
        "width": "100%",
-       "amount": "US$52.343",
+       "amount": "US$51.295",
        "amountSpan": "67% de la caja",
        "b2c": true
       },
       {
        "label": "Cáscara Founders",
        "small": "Aceleradora",
-       "width": "30%",
-       "amount": "US$15.583",
-       "amountSpan": "20% de la caja"
+       "width": "28%",
+       "amount": "US$14.183",
+       "amountSpan": "19% de la caja"
       },
       {
        "label": "0800",
-       "small": "Incluye Livo, Coderhouse y Lola",
-       "width": "20%",
+       "small": "Incluye Livo, Coderhouse, Cocos y Lola",
+       "width": "21%",
        "amount": "US$10.648",
        "amountSpan": "14% de la caja"
       }
      ],
-     "foot": "<div>El curso facturó US$95.750 y cobró US$52.343; Founders facturó US$31.500 y cobró US$15.583. En las dos la facturación del mes está muy por encima de lo cobrado: son ventas en cuotas que entran en los meses siguientes. 0800 facturó y cobró US$10.648.</div>",
+     "foot": "<div>El curso facturó US$93.750 y cobró US$51.295; Founders facturó US$27.500 y cobró US$14.183. En las dos la facturación del mes está muy por encima de lo cobrado: son ventas en cuotas que entran en los meses siguientes. 0800 facturó US$12.148 y cobró US$10.648: los US$1.500 de Cocos quedaron sin cobrar.</div>",
      "footMarginTop": "18px",
      "pageNum": "02"
     },
@@ -12640,7 +12662,7 @@
      "groups": [
       {
        "label": "Reparto a los cinco",
-       "pct": "45%",
+       "pct": "41%",
        "small": "Socios, Franco y Teo",
        "eco": "US$35.693",
        "ecoW": "58%",
@@ -12649,7 +12671,7 @@
       },
       {
        "label": "Contenido y diseño",
-       "pct": "19%",
+       "pct": "17%",
        "small": "Producción y diseño",
        "eco": "US$14.891",
        "ecoW": "24%",
@@ -12658,34 +12680,34 @@
       },
       {
        "label": "Comercial · B2C",
-       "pct": "15%",
+       "pct": "14%",
        "small": "Comercial del curso y de Founders",
-       "eco": "US$11.501",
-       "ecoW": "19%",
+       "eco": "US$12.243",
+       "ecoW": "20%",
        "fin": "US$13.083",
        "finW": "21%"
       },
       {
        "label": "Resto del equipo",
-       "pct": "12%",
+       "pct": "13%",
        "small": "Equipo de apoyo",
-       "eco": "US$9.076",
-       "ecoW": "15%",
+       "eco": "US$11.476",
+       "ecoW": "19%",
        "fin": "US$11.618",
        "finW": "19%"
       },
       {
        "label": "Herramientas y otros",
-       "pct": "10%",
+       "pct": "15%",
        "small": "Herramientas, pauta e inversión",
-       "eco": "US$7.702",
-       "ecoW": "12%",
+       "eco": "US$12.459",
+       "ecoW": "20%",
        "fin": "US$12.373",
        "finW": "20%"
       }
      ],
-     "foot": "Durante noviembre salieron US$115.266 de la cuenta, que pagan el trabajo de octubre. El <b>evento</b> son US$2.927: Airbnb US$2.000, Gamma Digital US$321, viáticos de Fede US$293 y de Juana US$184, y el DJ US$129. La <b>inversión</b> son US$3.613, toda pauta de Facebook en 13 cargos. <b>Otros gastos</b> son US$1.055: GROW US$1.050 y un pedido de comida. <b>Evento (US$2.927), otros gastos (US$1.055) y comisiones (US$689) figuran sólo en caja.</b> La planilla no les carga costo económico, igual que en octubre, así que el costo del mes no los incluye. Devengándolos también, el resultado del trabajo bajaría a US$54.364.",
-     "footRight": "Costo del mes · <b>US$78.863</b> &nbsp;·&nbsp; pagado · <b>US$115.266</b>",
+     "foot": "Durante noviembre salieron US$115.266 de la cuenta, que pagan el trabajo de octubre. El <b>evento</b> son US$2.927: Airbnb US$2.000, Gamma Digital US$321, viáticos de Fede US$293 y de Juana US$184, y el DJ US$129. La <b>inversión</b> son US$3.613, toda pauta de Facebook en 13 cargos. <b>Otros gastos</b> son US$1.055: GROW US$1.050 y un pedido de comida. A diferencia de octubre, la planilla carga el evento, los otros gastos y las comisiones también como costo del mes.",
+     "footRight": "Costo del mes · <b>US$86.762</b> &nbsp;·&nbsp; pagado · <b>US$115.266</b>",
      "footMarginTop": "26px",
      "pageNum": "03"
     },
@@ -12698,21 +12720,21 @@
       {
        "t": "De dónde entró la plata",
        "s": "Sobre la caja del mes (lo que entró)",
-       "donut": "conic-gradient(var(--cc-blue) 0 66.62%, var(--cc-ink) 66.62% 86.45%, var(--cc-ink-muted) 86.45% 100%)",
-       "centerBig": "US$78.574",
+       "donut": "conic-gradient(var(--cc-blue) 0 67.38%, var(--cc-ink) 67.38% 86.01%, var(--cc-ink-muted) 86.01% 100%)",
+       "centerBig": "US$76.126",
        "centerLabel": "Entró",
        "legend": [
         {
          "pc": "67%",
          "dot": "var(--cc-blue)",
          "nm": "Curso B2C",
-         "amt": "US$52.343"
+         "amt": "US$51.295"
         },
         {
-         "pc": "20%",
+         "pc": "19%",
          "dot": "var(--cc-ink)",
          "nm": "Founders",
-         "amt": "US$15.583"
+         "amt": "US$14.183"
         },
         {
          "pc": "14%",
@@ -12725,38 +12747,38 @@
       {
        "t": "En qué se fue la plata",
        "s": "Sobre el costo del mes (lo que costó)",
-       "donut": "conic-gradient(var(--cc-ink) 0 45.26%, var(--cc-ink-muted) 45.26% 64.14%, var(--cc-blue) 64.14% 78.72%, var(--cc-ink-faint) 78.72% 100%)",
-       "centerBig": "US$78.863",
+       "donut": "conic-gradient(var(--cc-ink) 0 41.14%, var(--cc-ink-muted) 41.14% 58.30%, var(--cc-blue) 58.30% 72.41%, var(--cc-ink-faint) 72.41% 100%)",
+       "centerBig": "US$86.762",
        "centerLabel": "Costo",
        "legend": [
         {
-         "pc": "45%",
+         "pc": "41%",
          "dot": "var(--cc-ink)",
          "nm": "Reparto a los cinco",
          "amt": "US$35.693"
         },
         {
-         "pc": "19%",
+         "pc": "17%",
          "dot": "var(--cc-ink-muted)",
          "nm": "Contenido y diseño",
          "amt": "US$14.891"
         },
         {
-         "pc": "15%",
+         "pc": "14%",
          "dot": "var(--cc-blue)",
          "nm": "Comercial del curso B2C",
-         "amt": "US$11.501"
+         "amt": "US$12.243"
         },
         {
-         "pc": "21%",
+         "pc": "28%",
          "dot": "var(--cc-ink-faint)",
          "nm": "Resto del equipo y herramientas",
-         "amt": "US$16.778"
+         "amt": "US$23.935"
         }
        ]
       }
      ],
-     "foot": "<div>El reparto a los cinco es el 45% del costo del mes, contra el 42% de octubre. El comercial del curso es el 15% y el contenido y diseño el 19%.</div>",
+     "foot": "<div>El reparto a los cinco es el 41% del costo del mes, contra el 42% de octubre. El comercial del curso es el 14% y el contenido y diseño el 17%.</div>",
      "footMarginTop": "24px",
      "pageNum": "04"
     },
@@ -12765,8 +12787,8 @@
      "label": "Cierre · Noviembre",
      "variant": "blue",
      "kicker": "05 · La lectura del mes",
-     "big": "Noviembre, el mes más <span class=\"em\" style=\"color:#fff;\">alto</span> del año.",
-     "note": "Facturado US$137.898 contra US$78.863 de costos: resultado del trabajo +US$59.035. Entraron US$78.574 y salieron US$115.266: resultado de caja −US$36.692. El saldo pasa de US$85.057 a US$48.365. <b>Evento (US$2.927), otros gastos (US$1.055) y comisiones (US$689) figuran sólo en caja.</b> La planilla no les carga costo económico, igual que en octubre, así que el costo del mes no los incluye. Devengándolos también, el resultado del trabajo bajaría a US$54.364. <b>El saldo no empalma con octubre en este sitio.</b> La planilla corrigió septiembre y octubre hacia abajo en US$13.424: cierra octubre en US$85.057 y el informe de octubre lo muestra en US$97.605. Noviembre arranca de los US$85.057 de la planilla.",
+     "big": "Noviembre, el segundo mes más <span class=\"em\" style=\"color:#fff;\">alto</span> del año.",
+     "note": "<b>Facturado / del mes</b> = el trabajo de noviembre y sus costos. <b>Caja</b> = lo que entró y salió de la cuenta. Noviembre facturó US$133.398 con US$86.762 de costos: resultado del trabajo +US$46.636. Entraron US$76.126 y salieron US$115.266: resultado de caja −US$39.140. El saldo pasa de US$85.057 a US$45.917. El <b>evento</b> son US$2.927: Airbnb US$2.000, Gamma Digital US$321, viáticos de Fede US$293 y de Juana US$184, y el DJ US$129. La <b>inversión</b> son US$3.613, toda pauta de Facebook en 13 cargos. <b>Otros gastos</b> son US$1.055: GROW US$1.050 y un pedido de comida. A diferencia de octubre, la planilla carga el evento, los otros gastos y las comisiones también como costo del mes. Desde noviembre <b>0800 incluye Livo</b>: US$5.000 de Livo, US$5.000 de Coderhouse, US$1.500 de Cocos facturados sin cobrar y US$648 de Lola.",
      "pageLabel": "11 · Noviembre 2026",
      "noteOpacity": "0.85",
      "pageNum": "05"
@@ -12783,65 +12805,65 @@
    "kpis": [
     {
      "l": "Facturación total",
-     "v": "US$755.306",
+     "v": "US$741.082",
      "s": "Todo el <b>trabajo facturado</b> en 11 meses."
     },
     {
      "l": "Cobrado de eso",
-     "v": "US$651.516",
+     "v": "US$635.644",
      "s": "La parte de esa facturación que <b>ya entró</b> a la cuenta."
     },
     {
      "l": "Falta cobrar",
-     "v": "US$103.790",
+     "v": "US$105.438",
      "s": "<b>Facturado que todavía no entró</b> — cuotas del curso y de Founders ya vendidas."
     },
     {
      "key": true,
      "l": "Saldo en cuenta",
-     "v": "US$48.365",
-     "s": "La plata que <b>hay al cierre de noviembre</b> según la hoja de Informes. La planilla corrigió septiembre y octubre hacia abajo en <b>US$13.424</b>, que todavía no está reflejado en esos dos informes."
+     "v": "US$45.917",
+     "s": "La plata que <b>hay al cierre de noviembre</b>. Coincide con el libro diario, que cierra el mes en US$45.918."
     }
    ],
    "donuts": [
     {
      "t": "De dónde vino la caja",
-     "sub": "US$664.166 cobrados · 11 meses",
-     "donut": "conic-gradient(var(--cc-blue) 0 61.15%, var(--cc-ink) 61.15% 75.90%, var(--cc-ink-muted) 75.90% 83.26%, var(--cc-ink-faint) 83.26% 100%)",
-     "centerBig": "US$664k",
+     "sub": "US$648.294 cobrados · 11 meses",
+     "donut": "conic-gradient(var(--cc-blue) 0 60.41%, var(--cc-ink) 60.41% 75.31%, var(--cc-ink-muted) 75.31% 82.84%, var(--cc-ink-faint) 82.84% 100%)",
+     "centerBig": "US$648k",
      "centerLabel": "Cobrado",
      "legend": [
       {
        "dot": "var(--cc-blue)",
        "nm": "Curso B2C",
-       "amt": "US$406.108",
-       "pc": "61%"
+       "amt": "US$391.637",
+       "pc": "60%"
       },
       {
        "dot": "var(--cc-ink)",
        "nm": "Cáscara Founders",
-       "amt": "US$98.021",
+       "amt": "US$96.621",
        "pc": "15%"
       },
       {
        "dot": "var(--cc-ink-muted)",
        "nm": "0800",
        "amt": "US$48.845",
-       "pc": "7%"
+       "pc": "8%"
       },
       {
        "dot": "var(--cc-ink-faint)",
        "nm": "Otras entradas",
-       "amt": "US$111.192",
+       "amt": "US$111.191",
        "pc": "17%"
       }
      ]
     },
     {
      "t": "En qué se fue la plata",
-     "sub": "US$569.654 de costos · 11 meses",
-     "donut": "conic-gradient(var(--cc-ink) 0 45.42%, var(--cc-ink-muted) 45.42% 77.02%, var(--cc-blue) 77.02% 95.68%, var(--cc-ink-faint) 95.68% 100%)",
-     "centerBig": "US$570k",
+     "sub": "US$577.553 de costos · 11 meses",
+     "donut": "conic-gradient(var(--cc-ink) 0 44.79%, var(--cc-ink-muted) 44.79% 76.37%, var(--cc-blue) 76.37% 94.90%, var(--cc-ink-faint) 94.90% 100%)",
+     "centerBig": "US$578k",
      "centerLabel": "Costos",
      "legend": [
       {
@@ -12853,20 +12875,20 @@
       {
        "dot": "var(--cc-ink-muted)",
        "nm": "Equipo y producción",
-       "amt": "US$180.013",
+       "amt": "US$182.413",
        "pc": "32%"
       },
       {
        "dot": "var(--cc-blue)",
        "nm": "Comercial del curso B2C",
-       "amt": "US$106.295",
-       "pc": "19%"
+       "amt": "US$107.037",
+       "pc": "18%"
       },
       {
        "dot": "var(--cc-ink-faint)",
        "nm": "Herramientas y otros",
-       "amt": "US$24.636",
-       "pc": "4%"
+       "amt": "US$29.393",
+       "pc": "5%"
       }
      ]
     }
@@ -12925,10 +12947,10 @@
       "m": "Julio"
      },
      {
-      "v": "US$93.100",
-      "vCob": "US$86.133",
-      "factH": 98,
-      "cobH": 90,
+      "v": "US$83.376",
+      "vCob": "US$72.710",
+      "factH": 88,
+      "cobH": 76,
       "m": "Agosto"
      },
      {
@@ -12946,16 +12968,16 @@
       "m": "Octubre"
      },
      {
-      "v": "US$137.898",
-      "vCob": "US$78.574",
-      "factH": 145,
-      "cobH": 82,
+      "v": "US$133.398",
+      "vCob": "US$76.126",
+      "factH": 140,
+      "cobH": 80,
       "m": "Noviembre"
      }
     ],
-    "foot": "Noviembre facturó US$137.898 y cobró US$78.574: es el mes más alto del año en facturación. Octubre había facturado US$45.875 y cobrado US$67.428. La barra llena es lo facturado por el trabajo del mes; la de contorno, lo que se cobró."
+    "foot": "Noviembre facturó US$133.398 y cobró US$76.126: es el segundo mes más alto del año en facturación, detrás de septiembre (US$142.900). Octubre había facturado US$45.875 y cobrado US$67.428. La barra llena es lo facturado por el trabajo del mes; la de contorno, lo que se cobró."
    },
-   "dashNote": "<b>Facturación = cobrado + falta cobrar</b> (US$755.306 = 651.516 + 103.790). A la cuenta entraron US$664.166 en total: esos US$651.516 de facturación más US$12.650 de las cuentas personales de Juana y Fede, que no son ventas. <b>Desde noviembre 0800 incluye a Livo</b>; en los meses anteriores Livo figura aparte.",
+   "dashNote": "<b>Facturación = cobrado + falta cobrar</b> (US$741.082 = 635.644 + 105.438). A la cuenta entraron US$648.294 en total: esos US$635.644 de facturación más US$12.650 de las cuentas personales de Juana y Fede, que no son ventas. <b>Desde noviembre 0800 incluye a Livo</b>; en los meses anteriores Livo figura aparte.",
    "unidades": {
     "t": "Las unidades vendidas, mes a mes",
     "sub": "Ventas cerradas por producto, según la fecha de cierre en Airtable",
@@ -13287,17 +13309,17 @@
       "href": "mes.html?m=agosto",
       "no": "08",
       "month": "Agosto",
-      "head": "Nace la unidad 0800. Facturado US$93.100 y saldo US$89.878.",
+      "head": "Nace la unidad 0800. Facturado US$83.376 y saldo US$76.455.",
       "metrics": [
        {
         "label": "Trabajo",
-        "value": "+US$35.207",
+        "value": "+US$25.483",
         "cls": "pos"
        },
        {
         "label": "Caja",
-        "value": "+US$10.671",
-        "cls": "pos"
+        "value": "−US$2.752",
+        "cls": "neg"
        }
       ]
      },
@@ -13306,7 +13328,7 @@
       "href": "mes.html?m=septiembre",
       "no": "09",
       "month": "Septiembre",
-      "head": "Facturado US$142.900, trabajo +US$50.871 y saldo US$126.002.",
+      "head": "Facturado US$142.900, trabajo +US$50.871 y saldo US$112.578.",
       "metrics": [
        {
         "label": "Trabajo",
@@ -13325,7 +13347,7 @@
       "href": "mes.html?m=octubre",
       "no": "10",
       "month": "Octubre",
-      "head": "Facturado US$45.875 con US$68.264 de costos. El saldo baja a US$97.605.",
+      "head": "Facturado US$45.875 con US$68.264 de costos. El saldo baja a US$85.057.",
       "metrics": [
        {
         "label": "Trabajo",
@@ -13334,7 +13356,7 @@
        },
        {
         "label": "Caja",
-        "value": "−US$28.397",
+        "value": "−US$27.521",
         "cls": "neg"
        }
       ]
@@ -13344,16 +13366,16 @@
       "href": "mes.html?m=noviembre",
       "no": "11",
       "month": "Noviembre",
-      "head": "Mes récord: US$137.898 facturados y +US$59.035 de resultado del trabajo. La caja igual cae.",
+      "head": "Facturado US$133.398 con US$86.762 de costos. El saldo baja a US$45.917.",
       "metrics": [
        {
         "label": "Trabajo",
-        "value": "+US$59.035",
+        "value": "+US$46.636",
         "cls": "pos"
        },
        {
         "label": "Caja",
-        "value": "−US$36.692",
+        "value": "−US$39.140",
         "cls": "neg"
        }
       ]
@@ -13409,16 +13431,16 @@
       "href": "resumen.html?r=q3",
       "no": "Q3",
       "month": "Tercer trimestre",
-      "head": "Julio – Septiembre. Facturado US$318.886, caja +US$90.751 y saldo US$126.002.",
+      "head": "Julio – Septiembre. Facturado US$309.162, caja +US$77.328 y saldo US$112.578.",
       "metrics": [
        {
         "label": "Resultado caja",
-        "value": "+US$90.751",
+        "value": "+US$77.328",
         "cls": "pos"
        },
        {
         "label": "Saldo",
-        "value": "US$126.002",
+        "value": "US$112.578",
         "cls": "num"
        }
       ]
@@ -13450,17 +13472,17 @@
       "href": "resumen.html?r=caja",
       "no": "→",
       "noStyle": "color:var(--cc-blue-lt);",
-      "month": "La caja que viene",
-      "head": "Qué ya salió y qué falta del costo de octubre, y cómo queda la caja hasta diciembre.",
+      "month": "La caja que venía",
+      "head": "Proyección hecha al 10 de noviembre. Noviembre terminó cerrando en US$45.917.",
       "metrics": [
        {
-        "label": "Falta pagar de oct",
-        "value": "US$35.572",
+        "label": "Proyectado al 30 nov",
+        "value": "US$45.158",
         "cls": "num"
        },
        {
-        "label": "Saldo al 30 de nov",
-        "value": "US$45.158",
+        "label": "Cerró en",
+        "value": "US$45.917",
         "cls": "num"
        }
       ]
@@ -13468,7 +13490,7 @@
     ]
    }
   ],
-  "footer": "<b>Moneda:</b> dólares (US$). &nbsp;·&nbsp; <b>Cómo se lee:</b> \"trabajo\" = lo facturado por el trabajo del mes y sus costos; \"caja\" = lo que realmente entró y salió de la cuenta. &nbsp;·&nbsp; Números según planillas <b>Informes 2026</b> y <b>Gestión 2026</b> (Informes actualizada a noviembre; libro diario al 6 de diciembre)."
+  "footer": "<b>Moneda:</b> dólares (US$). &nbsp;·&nbsp; <b>Cómo se lee:</b> \"trabajo\" = lo facturado por el trabajo del mes y sus costos; \"caja\" = lo que realmente entró y salió de la cuenta. &nbsp;·&nbsp; Números según planillas <b>Informes 2026</b> y <b>Gestión 2026</b> (Informes actualizada a noviembre; libro diario al 22 de diciembre)."
  },
  "unidades": [
   {
@@ -13599,9 +13621,9 @@
   "generada": "2026-11-11",
   "ventana": "2026-11-11 a 2026-11-30",
   "base": "Informes 2026 (5) y Gestión 2026 (6), libro diario al 10 de noviembre",
-  "saldoCierreOctubre": 97605,
+  "saldoCierreOctubre": 85057,
   "cobradoOctubre": 67428,
-  "pagadoOctubre": 95825,
+  "pagadoOctubre": 94949,
   "costoOctubreAPagar": 68264,
   "quedaDespues": 39839,
   "saldoAlDia": {
