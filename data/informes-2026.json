@@ -13253,34 +13253,34 @@
     },
     {
      "t": "En qué se fue la plata",
-     "sub": "US$577.553 de costos · 11 meses",
-     "donut": "conic-gradient(var(--cc-ink) 0 44.79%, var(--cc-ink-muted) 44.79% 76.37%, var(--cc-blue) 76.37% 94.90%, var(--cc-ink-faint) 94.90% 100%)",
-     "centerBig": "US$578k",
+     "sub": "US$582.926 de costos · 11 meses",
+     "donut": "conic-gradient(var(--cc-ink) 0 44.38%, var(--cc-ink-muted) 44.38% 75.67%, var(--cc-blue) 75.67% 94.04%, var(--cc-ink-faint) 94.04% 100%)",
+     "centerBig": "US$583k",
      "centerLabel": "Costos",
      "legend": [
       {
        "dot": "var(--cc-ink)",
        "nm": "Reparto a los cinco",
        "amt": "US$258.710",
-       "pc": "45%"
+       "pc": "44%"
       },
       {
        "dot": "var(--cc-ink-muted)",
        "nm": "Equipo y producción",
        "amt": "US$182.413",
-       "pc": "32%"
+       "pc": "31%"
       },
       {
        "dot": "var(--cc-blue)",
-       "nm": "Comercial del curso B2C",
+       "nm": "Comercial · curso y Founders",
        "amt": "US$107.037",
        "pc": "18%"
       },
       {
        "dot": "var(--cc-ink-faint)",
        "nm": "Herramientas y otros",
-       "amt": "US$29.393",
-       "pc": "5%"
+       "amt": "US$34.766",
+       "pc": "6%"
       }
      ]
     }
