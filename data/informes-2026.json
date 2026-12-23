@@ -12999,94 +12999,13 @@
          "em": true
         }
        ]
-      }
-     ]
-    },
-    {
-     "type": "tabla",
-     "cols": [
-      {
-       "l": "Concepto",
-       "w": "5fr"
       },
       {
-       "l": "Pagado",
-       "s": "en noviembre",
-       "w": "1fr"
-      }
-     ],
-     "dense": true,
-     "label": "Préstamo y adelantos",
-     "kicker": "Fuera del ejercicio",
-     "title": "Préstamo y <span class=\"em\">adelantos</span>",
-     "sub": "Salieron de la caja en noviembre, aparte de los pagos del trabajo. Montos en dólares, sin el US$.",
-     "rows": [
-      {
-       "nm": "Préstamo y adelanto de bono · Facu",
-       "s": "17 de noviembre · se descuenta de la liquidación final y de parte de los sueldos",
-       "cells": [
-        {
-         "v": "30.000,00",
-         "em": true
-        }
-       ]
-      },
-      {
-       "nm": "Adelanto de bono · Fede",
-       "s": "24 de noviembre",
-       "cells": [
-        {
-         "v": "3.000,00",
-         "em": true
-        }
-       ]
-      },
-      {
-       "nm": "Adelanto de bono · Juana",
-       "s": "24 de noviembre",
-       "cells": [
-        {
-         "v": "1.996,00",
-         "em": true
-        }
-       ]
-      },
-      {
-       "nm": "Adelanto · Teo",
-       "s": "24 de noviembre · a cuenta de su reparto de noviembre, ya descontado",
-       "cells": [
-        {
-         "v": "1.201,00",
-         "em": true
-        }
-       ]
-      },
-      {
-       "nm": "Adelanto · Facu",
-       "s": "30 de noviembre · pago a Juan Carusso",
-       "cells": [
-        {
-         "v": "144,47",
-         "em": true
-        }
-       ]
-      },
-      {
-       "nm": "Subtotal préstamo y adelantos",
+       "nm": "Préstamo y adelantos",
        "tot": true,
        "cells": [
         {
          "v": "36.341,47",
-         "em": true
-        }
-       ]
-      },
-      {
-       "nm": "Pagado por el trabajo",
-       "tot": true,
-       "cells": [
-        {
-         "v": "78.924,69",
          "em": true
         }
        ]
