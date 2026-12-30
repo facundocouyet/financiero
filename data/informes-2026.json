@@ -14000,12 +14000,16 @@
        "w": ".8fr"
       },
       {
+       "l": "% real",
+       "w": ".8fr"
+      },
+      {
        "l": "La cáscara",
        "w": "1fr"
       },
       {
        "l": "% Founders",
-       "w": ".9fr"
+       "w": "1fr"
       },
       {
        "l": "Founders",
@@ -14013,17 +14017,21 @@
       },
       {
        "l": "0800",
-       "w": ".8fr"
+       "w": ".7fr"
       },
       {
        "l": "Total",
-       "w": "1fr"
+       "w": ".9fr"
       }
      ],
      "rows": [
       {
        "nm": "Franco",
        "cells": [
+        {
+         "v": "24%",
+         "dim": true
+        },
         {
          "v": "19,2%",
          "dim": true
@@ -14048,6 +14056,10 @@
        "nm": "Fede",
        "cells": [
         {
+         "v": "23%",
+         "dim": true
+        },
+        {
          "v": "18,4%",
          "dim": true
         },
@@ -14067,6 +14079,10 @@
       {
        "nm": "Teo",
        "cells": [
+        {
+         "v": "21%",
+         "dim": true
+        },
         {
          "v": "16,8%",
          "dim": true
@@ -14091,6 +14107,10 @@
        "nm": "Facu",
        "cells": [
         {
+         "v": "14%",
+         "dim": true
+        },
+        {
          "v": "11,2%",
          "dim": true
         },
@@ -14110,6 +14130,10 @@
       {
        "nm": "Juana",
        "cells": [
+        {
+         "v": "18%",
+         "dim": true
+        },
         {
          "v": "14,4%",
          "dim": true
@@ -14135,6 +14159,10 @@
        "tot": true,
        "cells": [
         {
+         "v": "100%",
+         "dim": true
+        },
+        {
          "v": "80%",
          "dim": true
         },
@@ -14156,6 +14184,10 @@
        "s": "Queda en la empresa",
        "cells": [
         {
+         "v": "—",
+         "dim": true
+        },
+        {
          "v": "20%",
          "dim": true
         },
@@ -14176,7 +14208,8 @@
        ]
       }
      ],
-     "dense": true
+     "dense": true,
+     "foot": "<b>Por qué hay un % real:</b> primero el 20% de La Cáscara queda para la empresa. El % curso es la parte de cada persona dentro del 80% restante, y el % real es esa misma parte sobre el total. Por ejemplo, el 24% de ese 80% es el 19,2%."
     },
     {
      "type": "tabla",
