@@ -13349,7 +13349,6 @@
      "groups": [
       {
        "label": "Reparto a los cinco",
-       "pct": "41%",
        "small": "Socios, Franco y Teo",
        "eco": "US$35.693",
        "ecoW": "100%",
@@ -13358,7 +13357,6 @@
       },
       {
        "label": "Contenido y diseño",
-       "pct": "17%",
        "small": "Producción y diseño",
        "eco": "US$14.891",
        "ecoW": "42%",
@@ -13367,8 +13365,7 @@
       },
       {
        "label": "Comercial",
-       "pct": "14%",
-       "small": "Curso 9.957 · Founders 2.285",
+       "small": "Curso 9.957 · Founders 2.285<br>18,7% de lo cobrado por curso y Founders",
        "eco": "US$12.243",
        "ecoW": "34%",
        "fin": "US$13.082",
@@ -13376,7 +13373,6 @@
       },
       {
        "label": "Resto del equipo",
-       "pct": "13%",
        "small": "Equipo de apoyo",
        "eco": "US$11.476",
        "ecoW": "32%",
@@ -13385,7 +13381,6 @@
       },
       {
        "label": "Herramientas y otros",
-       "pct": "15%",
        "small": "Herramientas, pauta e inversión",
        "eco": "US$12.459",
        "ecoW": "35%",

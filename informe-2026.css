@@ -508,7 +508,7 @@ a.g-doc{ color:var(--klein); }
 .grande .row__label .b2c{ font-size:28px; }
 .grande .row__amt b{ font-size:38px; }
 .grande .row__amt span{ font-size:29px; }
-.grande .drow{ grid-template-columns:500px 1fr; padding:14px 0; }
+.grande .drow{ grid-template-columns:500px 1fr; padding:10px 0; }
 .grande .drow__label .pct{ font-size:38px; }
 .grande .dbar{ grid-template-columns:1fr 210px; }
 .grande .dbar__v{ font-size:31px; }
