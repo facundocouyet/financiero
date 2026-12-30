@@ -2973,9 +2973,19 @@
      "fin": 12373
     },
     {
-     "n": "Préstamo y adelantos a socios · fuera del ejercicio",
+     "n": "Préstamo",
      "eco": 0,
-     "fin": 36341
+     "fin": 10000
+    },
+    {
+     "n": "Posible adelanto de bono",
+     "eco": 0,
+     "fin": 24996
+    },
+    {
+     "n": "Adelantos del reparto de noviembre",
+     "eco": 0,
+     "fin": 1345
     }
    ],
    "totalIngresos": {
@@ -12495,46 +12505,540 @@
      },
      {
       "n": "0800",
-      "eco": 12148,
-      "fin": 10648
+      "eco": 12147.87,
+      "fin": 10647.87,
+      "sub": [
+       {
+        "n": "Livo",
+        "eco": 5000,
+        "fin": 5000
+       },
+       {
+        "n": "Coderhouse",
+        "eco": 5000,
+        "fin": 5000
+       },
+       {
+        "n": "Cocos",
+        "eco": 1500,
+        "fin": null
+       },
+       {
+        "n": "Lola",
+        "eco": 647.87,
+        "fin": 647.87
+       }
+      ]
      }
     ],
     "egresos": [
      {
       "n": "Reparto a los cinco",
       "eco": 35693,
-      "fin": 25280
-     },
-     {
-      "n": "Contenido y diseño",
-      "eco": 14891,
-      "fin": 16572
+      "fin": 25279.54,
+      "sub": [
+       {
+        "n": "Franco",
+        "eco": 8794,
+        "fin": 8347.49
+       },
+       {
+        "n": "Fede",
+        "eco": 8104,
+        "fin": 1567.1,
+        "s": "Otros 3.000 de octubre los cobró ese mes"
+       },
+       {
+        "n": "Teo",
+        "eco": 6590,
+        "fin": 4101
+       },
+       {
+        "n": "Facu",
+        "eco": 6224,
+        "fin": 7650.51
+       },
+       {
+        "n": "Juana",
+        "eco": 5981,
+        "fin": 3613.44
+       }
+      ]
      },
      {
       "n": "Comercial · curso y Founders",
-      "eco": 12243,
-      "fin": 13082
+      "eco": 12242.57,
+      "fin": 13082.52,
+      "sub": [
+       {
+        "n": "Francisca",
+        "eco": 6241.32,
+        "fin": 7866.35
+       },
+       {
+        "n": "Scania",
+        "eco": 2314.35,
+        "fin": 3065.26
+       },
+       {
+        "n": "Milagros",
+        "eco": 1223.59,
+        "fin": 60
+       },
+       {
+        "n": "Agustina",
+        "eco": 1176.43,
+        "fin": 1192.46
+       },
+       {
+        "n": "Alejandro",
+        "eco": 1061.29,
+        "fin": 898.45
+       },
+       {
+        "n": "Gabriel",
+        "eco": 225.59,
+        "fin": null
+       }
+      ]
+     },
+     {
+      "n": "Contenido",
+      "eco": 8926.25,
+      "fin": 10450.9,
+      "sub": [
+       {
+        "n": "Tomás Etchandy",
+        "eco": 2174,
+        "fin": 2801
+       },
+       {
+        "n": "Facundo Suárez",
+        "eco": 1045,
+        "fin": 1829
+       },
+       {
+        "n": "Felipe Luna",
+        "eco": 928,
+        "fin": 725
+       },
+       {
+        "n": "Tomás France",
+        "eco": 908.5,
+        "fin": 130
+       },
+       {
+        "n": "Pedro Principi",
+        "eco": 852.75,
+        "fin": 1199
+       },
+       {
+        "n": "Nayara",
+        "eco": 658,
+        "fin": 472
+       },
+       {
+        "n": "Matías Núñez",
+        "eco": 601,
+        "fin": 425
+       },
+       {
+        "n": "Alex Rodríguez",
+        "eco": 445,
+        "fin": 220
+       },
+       {
+        "n": "Lucas Feldik",
+        "eco": 273,
+        "fin": null
+       },
+       {
+        "n": "Santiago Rivera",
+        "eco": 235,
+        "fin": 160
+       },
+       {
+        "n": "Fabrizio",
+        "eco": 152,
+        "fin": 120
+       },
+       {
+        "n": "Fran Martín",
+        "eco": 84,
+        "fin": 549.9
+       },
+       {
+        "n": "Tomás Verni",
+        "eco": 40,
+        "fin": 40
+       },
+       {
+        "n": "Milone",
+        "eco": null,
+        "fin": 1230
+       },
+       {
+        "n": "Nahuel Hernández",
+        "eco": null,
+        "fin": 300
+       },
+       {
+        "n": "Facundo de la Barrera",
+        "eco": null,
+        "fin": 250
+       },
+       {
+        "n": "Otros",
+        "eco": 530,
+        "fin": null
+       }
+      ]
+     },
+     {
+      "n": "Diseño",
+      "eco": 5965,
+      "fin": 6121,
+      "sub": [
+       {
+        "n": "Valentín Castro",
+        "eco": 2988,
+        "fin": 2166
+       },
+       {
+        "n": "Paulina Luna",
+        "eco": 1075,
+        "fin": 1090
+       },
+       {
+        "n": "Nic Mellone",
+        "eco": 530,
+        "fin": 915
+       },
+       {
+        "n": "Santiago Barragán",
+        "eco": 340,
+        "fin": 730
+       },
+       {
+        "n": "Hyper Hiro",
+        "eco": 268,
+        "fin": null
+       },
+       {
+        "n": "Juana Morales",
+        "eco": 265,
+        "fin": 1020
+       },
+       {
+        "n": "Belén Dorta",
+        "eco": 240,
+        "fin": null
+       },
+       {
+        "n": "Lola Etala",
+        "eco": 209,
+        "fin": null
+       },
+       {
+        "n": "Olivia Díaz",
+        "eco": 50,
+        "fin": 200
+       }
+      ]
      },
      {
       "n": "Resto del equipo",
       "eco": 11476,
-      "fin": 11618
+      "fin": 11618,
+      "sub": [
+       {
+        "n": "Aldi",
+        "eco": 2270,
+        "fin": 2673
+       },
+       {
+        "n": "Mila",
+        "eco": 1806,
+        "fin": 1985
+       },
+       {
+        "n": "Aye",
+        "eco": 1800,
+        "fin": 900
+       },
+       {
+        "n": "Alexia",
+        "eco": 1500,
+        "fin": null
+       },
+       {
+        "n": "Carlota",
+        "eco": 1300,
+        "fin": 1300
+       },
+       {
+        "n": "Azul",
+        "eco": 1200,
+        "fin": 1260
+       },
+       {
+        "n": "Anto",
+        "eco": 500,
+        "fin": 500
+       },
+       {
+        "n": "Segundo",
+        "eco": 500,
+        "fin": 2000
+       },
+       {
+        "n": "Flor",
+        "eco": 400,
+        "fin": 800
+       },
+       {
+        "n": "Mora",
+        "eco": 200,
+        "fin": 200
+       }
+      ]
      },
      {
-      "n": "Herramientas y otros",
-      "eco": 12459,
-      "fin": 12373
+      "n": "Herramientas",
+      "eco": 3589.0,
+      "fin": 3589.0,
+      "sub": [
+       {
+        "n": "Anthropic",
+        "eco": 590.55,
+        "fin": 590.55
+       },
+       {
+        "n": "Slack",
+        "eco": 455,
+        "fin": 455
+       },
+       {
+        "n": "Airtable",
+        "eco": 377.98,
+        "fin": 377.98
+       },
+       {
+        "n": "Higgsfield",
+        "eco": 337.38,
+        "fin": 337.38
+       },
+       {
+        "n": "Fathom",
+        "eco": 209,
+        "fin": 209
+       },
+       {
+        "n": "Manychat",
+        "eco": 172,
+        "fin": 172
+       },
+       {
+        "n": "Google Workspace",
+        "eco": 166.64,
+        "fin": 166.64
+       },
+       {
+        "n": "Wispr",
+        "eco": 144,
+        "fin": 144
+       },
+       {
+        "n": "PandaDoc",
+        "eco": 130,
+        "fin": 130
+       },
+       {
+        "n": "Lovable",
+        "eco": 100,
+        "fin": 100
+       },
+       {
+        "n": "Calendly",
+        "eco": 100,
+        "fin": 100
+       },
+       {
+        "n": "Skool",
+        "eco": 99,
+        "fin": 99
+       },
+       {
+        "n": "Hotmart",
+        "eco": 99,
+        "fin": 99
+       },
+       {
+        "n": "Notion",
+        "eco": 96,
+        "fin": 96
+       },
+       {
+        "n": "Frame",
+        "eco": 75,
+        "fin": 75
+       },
+       {
+        "n": "Studio Standard",
+        "eco": 70.42,
+        "fin": 70.42
+       },
+       {
+        "n": "Zapier",
+        "eco": 58.19,
+        "fin": 58.19
+       },
+       {
+        "n": "Supabase",
+        "eco": 55,
+        "fin": 55
+       },
+       {
+        "n": "LinkTwin",
+        "eco": 49,
+        "fin": 49
+       },
+       {
+        "n": "Adobe",
+        "eco": 46,
+        "fin": 46
+       },
+       {
+        "n": "OpenAI",
+        "eco": 41.43,
+        "fin": 41.43
+       },
+       {
+        "n": "Canva",
+        "eco": 37.42,
+        "fin": 37.42
+       },
+       {
+        "n": "Netlify",
+        "eco": 20,
+        "fin": 20
+       },
+       {
+        "n": "Vercel",
+        "eco": 20,
+        "fin": 20
+       },
+       {
+        "n": "Fireflies",
+        "eco": 18,
+        "fin": 18
+       },
+       {
+        "n": "Atlassian",
+        "eco": 18,
+        "fin": 18
+       },
+       {
+        "n": "Transcribeme",
+        "eco": 3.99,
+        "fin": 3.99
+       }
+      ]
      },
      {
-      "n": "Préstamo y adelantos a socios · fuera del ejercicio",
-      "eco": 0,
-      "fin": 36341
+      "n": "Pauta",
+      "eco": 4200,
+      "fin": 4113.24,
+      "sub": [
+       {
+        "n": "Facebook",
+        "eco": 3700,
+        "fin": 3613.24
+       },
+       {
+        "n": "Dylan",
+        "eco": 500,
+        "fin": 500
+       }
+      ]
+     },
+     {
+      "n": "Evento",
+      "eco": 2926.56,
+      "fin": 2926.56,
+      "sub": [
+       {
+        "n": "Airbnb",
+        "eco": 2000,
+        "fin": 2000
+       },
+       {
+        "n": "Gamma Digital",
+        "eco": 320.81,
+        "fin": 320.81
+       },
+       {
+        "n": "Viáticos Fede",
+        "eco": 293,
+        "fin": 293
+       },
+       {
+        "n": "Viáticos Juana",
+        "eco": 184,
+        "fin": 184
+       },
+       {
+        "n": "DJ",
+        "eco": 128.75,
+        "fin": 128.75
+       }
+      ]
+     },
+     {
+      "n": "Otros gastos",
+      "eco": 1054.69,
+      "fin": 1054.69,
+      "sub": [
+       {
+        "n": "GROW",
+        "eco": 1050,
+        "fin": 1050
+       },
+       {
+        "n": "PedidosYa",
+        "eco": 4.69,
+        "fin": 4.69
+       }
+      ]
+     },
+     {
+      "n": "Comisiones de transacción",
+      "eco": 689.24,
+      "fin": 689.24
+     },
+     {
+      "n": "Préstamo",
+      "eco": null,
+      "fin": 10000
+     },
+     {
+      "n": "Posible adelanto de bono",
+      "eco": null,
+      "fin": 24996
+     },
+     {
+      "n": "Adelantos del reparto de noviembre",
+      "eco": null,
+      "fin": 1345.47
      }
     ],
     "totIngEco": 133398,
     "totIngFin": 76126,
     "totEgrEco": 86762,
-    "totEgrFin": 115266
+    "totEgrFin": 115266,
+    "colEco": "Trabajo de noviembre",
+    "colFin": "Caja de noviembre",
+    "sub": "Son dos cuentas distintas. <b>Trabajo de noviembre</b>: lo que se facturó y lo que costó el mes, aunque se cobre o se pague después. <b>Caja de noviembre</b>: la plata que entró y salió de la cuenta en el mes, que incluye sobre todo pagos del trabajo de octubre."
    },
    "slides": [
     {
@@ -12835,13 +13339,13 @@
     },
     {
      "type": "egresos",
-     "label": "En qué se fue",
+     "label": "Costo y pagos",
      "kicker": "03 · Egresos",
-     "title": "En qué se fue la plata",
+     "title": "Lo que costó y lo que se <span class=\"em\">pagó</span>",
      "rowsGap": "12px",
-     "sub": "El <b>costo de noviembre</b> se paga en la primera quincena de diciembre. Lo <b>pagado durante noviembre</b> es sobre todo el trabajo de octubre.",
+     "sub": "El <b>costo de noviembre</b> se resta de lo facturado y se paga sobre todo en diciembre. Lo <b>pagado en noviembre</b> salió de la caja y es sobre todo trabajo de octubre.",
      "legendEco": "Costo de noviembre",
-     "legendFin": "Pagado durante noviembre",
+     "legendFin": "Pagado en noviembre",
      "groups": [
       {
        "label": "Reparto a los cinco",
@@ -12995,21 +13499,11 @@
      ],
      "rows": [
       {
-       "nm": "Inversión en pauta",
-       "s": "Facebook, 13 cargos",
-       "cells": [
-        {
-         "v": "3.613,24",
-         "em": true
-        }
-       ]
-      },
-      {
        "nm": "Pauta",
-       "s": "Dylan",
+       "s": "Facebook, 13 cargos 3.613 · Dylan 500",
        "cells": [
         {
-         "v": "500,00",
+         "v": "4.113,24",
          "em": true
         }
        ]
@@ -13073,6 +13567,47 @@
          "em": true
         }
        ]
+      }
+     ]
+    },
+    {
+     "type": "tabla",
+     "label": "Todo lo que salió",
+     "kicker": "El detalle de lo pagado",
+     "title": "Todo lo que <span class=\"em\">salió</span> de la caja",
+     "sub": "La suma de los pagos de noviembre. Montos en dólares, sin el US$.",
+     "dense": true,
+     "cols": [
+      {
+       "l": "Concepto",
+       "w": "5fr"
+      },
+      {
+       "l": "Pagado",
+       "s": "en noviembre",
+       "w": "1fr"
+      }
+     ],
+     "rows": [
+      {
+       "nm": "Personas",
+       "s": "Reparto de octubre, comercial, contenido, diseño y equipo",
+       "cells": [
+        {
+         "v": "66.551,96",
+         "em": true
+        }
+       ]
+      },
+      {
+       "nm": "Gastos",
+       "s": "Pauta, herramientas, evento, otros gastos y comisiones",
+       "cells": [
+        {
+         "v": "12.372,73",
+         "em": true
+        }
+       ]
       },
       {
        "nm": "Total pagado por el trabajo",
@@ -13086,7 +13621,34 @@
        ]
       },
       {
-       "nm": "Préstamo y adelantos",
+       "nm": "Préstamo",
+       "cells": [
+        {
+         "v": "10.000,00",
+         "em": true
+        }
+       ]
+      },
+      {
+       "nm": "Posible adelanto de bono",
+       "cells": [
+        {
+         "v": "24.996,00",
+         "em": true
+        }
+       ]
+      },
+      {
+       "nm": "Adelantos del reparto de noviembre",
+       "cells": [
+        {
+         "v": "1.345,47",
+         "em": true
+        }
+       ]
+      },
+      {
+       "nm": "Subtotal préstamo y adelantos",
        "tot": true,
        "cells": [
         {
@@ -13115,7 +13677,7 @@
      "cols": [
       {
        "t": "De dónde entró la plata",
-       "s": "Sobre la caja del mes (lo que entró)",
+       "s": "Lo que entró en la cuenta en noviembre",
        "donut": "conic-gradient(var(--cc-blue) 0 67.38%, var(--cc-ink) 67.38% 86.01%, var(--cc-ink-muted) 86.01% 100%)",
        "centerBig": "US$76.126",
        "centerLabel": "Entró",
@@ -13142,34 +13704,34 @@
       },
       {
        "t": "En qué se fue la plata",
-       "s": "Sobre el costo del mes (lo que costó)",
-       "donut": "conic-gradient(var(--cc-ink) 0 41.14%, var(--cc-ink-muted) 41.14% 58.30%, var(--cc-blue) 58.30% 72.41%, var(--cc-ink-faint) 72.41% 100%)",
-       "centerBig": "US$86.762",
-       "centerLabel": "Costo",
+       "s": "Pagos del trabajo, sin préstamo ni adelantos",
+       "donut": "conic-gradient(var(--cc-ink) 0 32.03%, var(--cc-ink-muted) 32.03% 53.03%, var(--cc-blue) 53.03% 69.60%, var(--cc-ink-faint) 69.60% 100%)",
+       "centerBig": "US$78.925",
+       "centerLabel": "Pagado",
        "legend": [
         {
-         "pc": "41%",
+         "pc": "32%",
          "dot": "var(--cc-ink)",
          "nm": "Reparto a los cinco",
-         "amt": "US$35.693"
+         "amt": "US$25.280"
+        },
+        {
+         "pc": "21%",
+         "dot": "var(--cc-ink-muted)",
+         "nm": "Contenido y diseño",
+         "amt": "US$16.572"
         },
         {
          "pc": "17%",
-         "dot": "var(--cc-ink-muted)",
-         "nm": "Contenido y diseño",
-         "amt": "US$14.891"
-        },
-        {
-         "pc": "14%",
          "dot": "var(--cc-blue)",
          "nm": "Comercial · curso y Founders",
-         "amt": "US$12.243"
+         "amt": "US$13.082"
         },
         {
-         "pc": "28%",
+         "pc": "30%",
          "dot": "var(--cc-ink-faint)",
          "nm": "Resto del equipo y herramientas",
-         "amt": "US$23.935"
+         "amt": "US$23.991"
         }
        ]
       }
@@ -13189,7 +13751,8 @@
      "noteOpacity": "0.85",
      "pageNum": "05"
     }
-   ]
+   ],
+   "grande": true
   }
  },
  "home": {

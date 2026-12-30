@@ -489,34 +489,39 @@
         '<span>' + ('0' + (i + 1)).slice(-2) + ' / ' + ('0' + n).slice(-2) + '</span></div>';
     var kfoot = (s.type === 'cover' || s.type === 'cierre')
       ? '<div class="kfoot"><span>Cáscara Collective</span><span>Uso interno entre socios</span></div>' : '';
-    return '<section data-label="' + (s.label || '') + '" data-screen-label="' + rep.screenLabel + '">' + frame + chrome + kfoot + '</section>';
+    return '<section' + (rep.grande ? ' class="grande"' : '') + ' data-label="' + (s.label || '') + '" data-screen-label="' + rep.screenLabel + '">' + frame + chrome + kfoot + '</section>';
   }
 
   // ---- Anexo (modal) ----
-  function detTable(caption, items, totEco, totFin) {
+  function detTable(caption, items, totEco, totFin, det) {
     var rows = items.map(function (it) {
       var cls = [];
       if (it.tag === 'b2c') cls.push('b2c');
       if (it.tag === 'dev') cls.push('dev');
-      return '<tr class="' + cls.join(' ') + '"><td>' + it.n + '</td><td>' + CC.cell(it.eco) + '</td><td>' + CC.cell(it.fin) + '</td></tr>';
+      // `sub` abre la categoría renglón por renglón (personas, proveedores…).
+      if (it.sub) cls.push('cat');
+      var subs = (it.sub || []).map(function (x) {
+        return '<tr class="it"><td>' + x.n + (x.s ? '<small>' + x.s + '</small>' : '') + '</td><td>' + CC.cell(x.eco) + '</td><td>' + CC.cell(x.fin) + '</td></tr>';
+      }).join('');
+      return '<tr class="' + cls.join(' ') + '"><td>' + it.n + '</td><td>' + CC.cell(it.eco) + '</td><td>' + CC.cell(it.fin) + '</td></tr>' + subs;
     }).join('');
     return '<table class="tbl"><caption>' + caption + '</caption>' +
-      '<thead><tr><th>Concepto</th><th>Facturado / del mes</th><th>Caja</th></tr></thead>' +
+      '<thead><tr><th>Concepto</th><th>' + (det.colEco || 'Facturado / del mes') + '</th><th>' + (det.colFin || 'Caja') + '</th></tr></thead>' +
       '<tbody>' + rows +
       '<tr class="total"><td>Total</td><td>' + CC.cell(totEco) + '</td><td>' + CC.cell(totFin) + '</td></tr>' +
       '</tbody></table>';
   }
 
   function monthModal(mesLabel, det) {
-    var sub = 'Detalle completo de ingresos y egresos, tal como figuran en la planilla. “Facturado / del mes” = el trabajo y los costos que corresponden a este mes; “Caja” = lo que realmente entró o salió de la cuenta.';
+    var sub = det.sub || 'Detalle completo de ingresos y egresos, tal como figuran en la planilla. “Facturado / del mes” = el trabajo y los costos que corresponden a este mes; “Caja” = lo que realmente entró o salió de la cuenta.';
     var nota = det.nota ? '<p class="modal__note">' + det.nota + '</p>' : '';
     return '<div class="modal__panel">' +
       '<div class="modal__head"><div><div class="modal__title">Anexo · <span class="em">' + mesLabel + ' 2026</span></div>' +
       '<div class="modal__sub">' + sub + '</div></div>' +
       '<button class="modal__x" aria-label="Cerrar">×</button></div>' +
-      '<div class="modal__body"><div class="modal__grid">' +
-        '<div>' + detTable('Ingresos', det.ingresos, det.totIngEco, det.totIngFin) + '</div>' +
-        '<div>' + detTable('Egresos', det.egresos, det.totEgrEco, det.totEgrFin) + '</div>' +
+      '<div class="modal__body"><div class="modal__grid' + (det.egresos.some(function (x) { return x.sub; }) ? ' modal__grid--full' : '') + '">' +
+        '<div>' + detTable('Ingresos', det.ingresos, det.totIngEco, det.totIngFin, det) + '</div>' +
+        '<div>' + detTable('Egresos', det.egresos, det.totEgrEco, det.totEgrFin, det) + '</div>' +
       '</div>' + nota + '</div>';
   }
 

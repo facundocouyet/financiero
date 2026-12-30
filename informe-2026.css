@@ -476,3 +476,77 @@ a.g-doc{ color:var(--klein); }
   letter-spacing:.16em; font-weight:500; }
 .ctot b{ display:block; font-family:var(--serif); font-style:italic; font-weight:400;
   font-size:42px; line-height:1; color:var(--klein); margin-top:10px; font-variant-numeric:tabular-nums; }
+
+
+/* ====== TIPOGRAFÍA GRANDE ======
+   Se activa por informe con "grande": true en el JSON. Sube sobre todo los
+   textos chicos; los márgenes del canvas no cambian. */
+.grande .chrome, .grande .kfoot, .grande .mcover__no{ font-size:22px; letter-spacing:.12em; }
+.grande .kicker{ font-size:24px; letter-spacing:.16em; }
+.grande .mcover__top .kicker{ font-size:46px; letter-spacing:0; }
+.grande .title{ font-size:62px; }
+.grande .lead{ font-size:32px; }
+.grande .mcover__sub{ font-size:38px; }
+.grande .mcover__meta{ font-size:68px; }
+.grande .mcover__meta b{ font-size:23px; letter-spacing:.12em; }
+.grande .book__tag{ font-size:36px; }
+.grande .book__sub{ font-size:28px; }
+.grande .io__l{ font-size:23px; letter-spacing:.12em; }
+.grande .io__v{ font-size:48px; }
+.grande .res__l{ font-size:32px; }
+.grande .res__fig{ font-size:68px; }
+.grande .flow{ gap:26px; }
+.grande .flow__l{ font-size:26px; letter-spacing:0; }
+.grande .flow__v{ font-size:38px; }
+.grande .flow__step.accent .flow__v{ font-size:48px; }
+.grande .io-total span{ font-size:23px; letter-spacing:.12em; }
+.grande .io-total b{ font-size:70px; }
+.grande .io-total small{ font-size:26px; }
+.grande .row{ grid-template-columns:470px 1fr 280px; padding:24px 0; }
+.grande .row__label, .grande .drow__label{ font-size:34px; }
+.grande .row__label small, .grande .drow__label small{ font-size:25px; }
+.grande .row__label .b2c{ font-size:28px; }
+.grande .row__amt b{ font-size:38px; }
+.grande .row__amt span{ font-size:29px; }
+.grande .drow{ grid-template-columns:500px 1fr; padding:14px 0; }
+.grande .drow__label .pct{ font-size:38px; }
+.grande .dbar{ grid-template-columns:1fr 210px; }
+.grande .dbar__v{ font-size:31px; }
+.grande .legend span{ font-size:22px; letter-spacing:.1em; }
+.grande .egresos .lead{ font-size:29px; }
+.grande .egresos .rows{ gap:0 !important; }
+.grande .foot{ font-size:29px; }
+.grande .tabla .lead{ font-size:29px; }
+.grande .gtable__h{ font-size:22px; letter-spacing:.1em; }
+.grande .tabla .gtable__h small{ font-size:21px; }
+.grande .tabla .gtable__r{ padding:16px 0; }
+.grande .tabla .g-name b{ font-size:33px; }
+.grande .tabla .g-name small{ font-size:25px; line-height:1.3; }
+.grande .tabla .g-v{ font-size:36px; }
+.grande .tabla .g-s{ font-size:32px; }
+.grande .tabla--dense .gtable__r{ padding:8px 0; }
+.grande .tabla--dense .g-name b{ font-size:31px; }
+.grande .tabla--dense .g-v{ font-size:34px; }
+.grande .propcol{ padding:36px 34px; }
+.grande .propcol__t{ font-size:36px; }
+.grande .propcol__s{ font-size:27px; }
+.grande .propcol__body{ gap:30px; }
+.grande .bigdonut{ width:280px; height:280px; }
+.grande .bigdonut__c{ width:204px; height:204px; }
+.grande .bigdonut__c span{ font-size:20px; letter-spacing:.1em; }
+.grande .pl__nm{ font-size:26px; }
+.grande .pl__amt{ font-size:26px; }
+.grande .pl__pc{ font-size:35px; min-width:66px; }
+.grande .close__big{ font-size:92px; }
+.grande .close__note{ font-size:38px; }
+
+/* anexo abierto por renglón */
+.modal__grid--full{ grid-template-columns:1fr; gap:44px; }
+.modal__grid--full .tbl caption{ font-size:34px; }
+.modal__grid--full .tbl th{ font-size:15px; letter-spacing:.1em; }
+.modal__grid--full .tbl td{ font-size:20px; width:1%; padding-left:48px; }
+.modal__grid--full .tbl td:first-child{ width:auto; padding-left:0; font-weight:700; }
+.modal__grid--full .tbl tr:not(.it) td{ font-size:23px; font-weight:700; padding-top:20px; }
+.modal__grid--full .tbl tr.it td:first-child{ font-weight:300; padding-left:28px; }
+.modal__grid--full .tbl tr.it small{ display:block; font-size:16px; color:var(--note); }
+.modal__grid--full .tbl tr.total td{ font-size:26px; }

@@ -158,3 +158,20 @@ h2 .em{ color:var(--blue); }
   .book__io{ gap:18px; }
   .book__io b{ font-size:22px; }
 }
+
+
+/* tipografía grande: <body class="grande"> (noviembre) */
+.grande .lead{ font-size:18px; }
+.grande .kicker{ font-size:14px; }
+.grande .book__tag, .grande .book__io span, .grande .book__res span, .grande .fstep span{ font-size:15px; }
+.grande .lg__nm{ font-size:19px; }
+.grande .lg__nm small{ font-size:17px; }
+.grande .dhead span:first-child{ font-size:14px; }
+.grande .dhead span:not(:first-child){ font-size:13px; }
+.grande .drow__n, .grande .drow__e, .grande .drow__f{ font-size:17px; }
+.grande .drow__n small{ font-size:15px; }
+.grande .sheet__sub{ font-size:15px; }
+.grande .close p{ font-size:18px; }
+.drow.cat{ padding-top:18px; }
+.drow.cat .drow__n, .drow.cat .drow__e, .drow.cat .drow__f{ font-weight:700; color:var(--ink); }
+.drow.it .drow__n{ font-weight:400; padding-left:12px; }
