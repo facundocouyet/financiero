@@ -13,7 +13,7 @@
    "Acuerdos principales V4 (agosto 2026) — tasas de caja central y reparto",
    "Airtable · Reporte de Venta (unidades vendidas por producto)"
   ],
-  "auditoria": "<b>Corrección de diciembre 2026:</b> la planilla bajó el curso B2C de agosto de US$47.024 a US$37.300 facturados y de US$44.790 a US$31.367 cobrados, y el evento de octubre de US$13.107 a US$12.231. Con eso la cadena de saldos del sitio coincide con la planilla y con el libro diario: agosto cierra en US$76.455, septiembre en US$112.578, octubre en US$85.057 y noviembre en US$45.917. Noviembre se recargó con la planilla al 22 de diciembre: facturado US$133.398, costo del mes US$86.762, cobrado US$76.126 y pagado US$115.266.<br><br>Auditoría de noviembre 2026 contra Informes 2026 (4) y el libro diario de Gestión 2026. <b>Octubre:</b> facturado US$45.875, costo del mes US$68.264, cobrado US$67.428, pagado US$94.949; el saldo pasa de US$112.578 a US$85.057 (cifras de diciembre). El reparto del mes sale de la hoja Distribución (US$28.479 a los cinco, US$4.143 a Cáscara y US$339 a Segundo, sobre US$32.961 de resultado), la cuenta de cada unidad de Unidades - Cascara (2) y el contenido por persona de la hoja Equipo (23 personas, US$19.615). El comercial del mes de la planilla, US$9.615,86, se abre exacto en US$4.292,92 del curso y US$5.322,94 de Founders. De los US$19.615 de contenido y diseño, las hojas de unidad sólo cargan US$6.835: quedan US$12.780 sin unidad asignada. <b>Error de planilla:</b> en la hoja <i>Octubre Founders</i> la línea de Cáscara está rotulada 10% pero trae US$4.899, que es el 20% del resultado; con ese número la unidad repartiría 110%. El informe usa US$2.449,50, que es lo que cierra contra el 90% que se llevan los cinco. Al 10 de noviembre el saldo es US$75.411. <b>Septiembre:</b> la planilla corrigió el contenido (US$5.822 → US$7.917) y el diseño (US$2.878 → US$3.393), así que el costo del mes pasó de US$83.998 a US$92.029 y el resultado del trabajo de +US$58.902 a +US$50.871. El informe de contenido por cuenta de Azu sigue sumando US$8.700,10: quedan US$2.610 sin asignar a una cuenta. <b>Diferencias abiertas en las planillas:</b> (1) <i>Resuelto en diciembre:</i> el libro diario y la hoja de Informes cierran septiembre en el mismo número, US$112.577,93; los US$217,18 que figuraban dos veces el 30/9 ya no están. (2) Julio cierra en US$80.328,43 en la hoja de Informes y agosto abre en US$79.207: el libro diario paga a Teo US$2.736 en julio y la hoja tiene US$1.614, así que faltan US$1.121,43 de egreso en julio. El sitio ya usa la cifra corregida; la planilla todavía no. (3) Septiembre no tiene económico cargado en Herramientas (fin US$2.472), Pauta (US$479) ni Inversión (US$2.470). (4) El reparto por oferta de la hoja Distribución suma US$27 menos que el económico de los cinco. <b>Facturación:</b> el sitio usa criterio REAL para el curso B2C (reservas caídas descontadas) hasta agosto; septiembre va provisorio con señas (US$72.205) y octubre toma los US$13.100 de la planilla. Por eso la facturación del sitio (US$617.408 en diez meses) no coincide con la suma de “Total facturado” de la planilla (US$689.310): los US$71.902 de diferencia son las reservas caídas del curso y dos cobros de trabajo previo de febrero (Acrule US$3.000 y Wires US$3.500) que no se cuentan como facturación del mes. Airtable, por fecha de cierre, da otra cifra más: en octubre el curso cerró US$16.600 contra los US$13.100 de la planilla. <b>Pendiente de cargar:</b> el reparto de octubre por unidad, el contenido por persona, los costos por unidad, 0800, growth, el saldo por cuenta bancaria y el trámite de la LLC."
+  "auditoria": "<b>Corrección de diciembre 2026:</b> la planilla bajó el curso B2C de agosto de US$47.024 a US$37.300 facturados y de US$44.790 a US$31.367 cobrados, y el evento de octubre de US$13.107 a US$12.231. Con eso la cadena de saldos del sitio coincide con la planilla y con el libro diario: agosto cierra en US$76.455, septiembre en US$112.578, octubre en US$85.057 y noviembre en US$45.244. Noviembre se recargó con la planilla al 22 de diciembre: facturado US$131.398, costo del mes US$83.892, cobrado US$76.126 y pagado US$115.940.<br><br>Auditoría de noviembre 2026 contra Informes 2026 (4) y el libro diario de Gestión 2026. <b>Octubre:</b> facturado US$45.875, costo del mes US$68.264, cobrado US$67.428, pagado US$94.949; el saldo pasa de US$112.578 a US$85.057 (cifras de diciembre). El reparto del mes sale de la hoja Distribución (US$28.479 a los cinco, US$4.143 a Cáscara y US$339 a Segundo, sobre US$32.961 de resultado), la cuenta de cada unidad de Unidades - Cascara (2) y el contenido por persona de la hoja Equipo (23 personas, US$19.615). El comercial del mes de la planilla, US$9.615,86, se abre exacto en US$4.292,92 del curso y US$5.322,94 de Founders. De los US$19.615 de contenido y diseño, las hojas de unidad sólo cargan US$6.835: quedan US$12.780 sin unidad asignada. <b>Error de planilla:</b> en la hoja <i>Octubre Founders</i> la línea de Cáscara está rotulada 10% pero trae US$4.899, que es el 20% del resultado; con ese número la unidad repartiría 110%. El informe usa US$2.449,50, que es lo que cierra contra el 90% que se llevan los cinco. Al 10 de noviembre el saldo es US$75.411. <b>Septiembre:</b> la planilla corrigió el contenido (US$5.822 → US$7.917) y el diseño (US$2.878 → US$3.393), así que el costo del mes pasó de US$83.998 a US$92.029 y el resultado del trabajo de +US$58.902 a +US$50.871. El informe de contenido por cuenta de Azu sigue sumando US$8.700,10: quedan US$2.610 sin asignar a una cuenta. <b>Diferencias abiertas en las planillas:</b> (1) <i>Resuelto en diciembre:</i> el libro diario y la hoja de Informes cierran septiembre en el mismo número, US$112.577,93; los US$217,18 que figuraban dos veces el 30/9 ya no están. (2) Julio cierra en US$80.328,43 en la hoja de Informes y agosto abre en US$79.207: el libro diario paga a Teo US$2.736 en julio y la hoja tiene US$1.614, así que faltan US$1.121,43 de egreso en julio. El sitio ya usa la cifra corregida; la planilla todavía no. (3) Septiembre no tiene económico cargado en Herramientas (fin US$2.472), Pauta (US$479) ni Inversión (US$2.470). (4) El reparto por oferta de la hoja Distribución suma US$27 menos que el económico de los cinco. <b>Facturación:</b> el sitio usa criterio REAL para el curso B2C (reservas caídas descontadas) hasta agosto; septiembre va provisorio con señas (US$72.205) y octubre toma los US$13.100 de la planilla. Por eso la facturación del sitio (US$617.408 en diez meses) no coincide con la suma de “Total facturado” de la planilla (US$689.310): los US$71.902 de diferencia son las reservas caídas del curso y dos cobros de trabajo previo de febrero (Acrule US$3.000 y Wires US$3.500) que no se cuentan como facturación del mes. Airtable, por fecha de cierre, da otra cifra más: en octubre el curso cerró US$16.600 contra los US$13.100 de la planilla. <b>Pendiente de cargar:</b> el reparto de octubre por unidad, el contenido por persona, los costos por unidad, 0800, growth, el saldo por cuenta bancaria y el trámite de la LLC."
  },
  "glosario": {
   "trabajo": "El trabajo del mes = lo facturado por el trabajo del mes + sus costos, se haya cobrado/pagado o no. ¿El negocio da plata? NO usar 'devengado'.",
@@ -2915,23 +2915,23 @@
    "key": "noviembre",
    "label": "Noviembre",
    "n": 11,
-   "facturado": 133398,
-   "costos": 86762,
-   "resTrabajo": 46636,
+   "facturado": 131398,
+   "costos": 83892,
+   "resTrabajo": 47506,
    "cobrado": 76126,
-   "pagado": 115266,
-   "resCaja": -39140,
+   "pagado": 115940,
+   "resCaja": -39814,
    "saldoInicial": 85056.93,
-   "saldoFinal": 45916.64,
+   "saldoFinal": 45244.24,
    "socios": {
-    "Facu": 6224,
-    "Fede": 8104,
-    "Juana": 5981
+    "Facu": 6621,
+    "Fede": 7841,
+    "Juana": 5531
    },
    "ingresos": [
     {
      "n": "La cáscara · B2C",
-     "eco": 93750,
+     "eco": 91750,
      "fin": 51295,
      "tag": "b2c"
     },
@@ -2949,12 +2949,12 @@
    "egresos": [
     {
      "n": "Reparto a los cinco",
-     "eco": 35693,
-     "fin": 25280
+     "eco": 35202,
+     "fin": 25953
     },
     {
      "n": "Contenido y diseño",
-     "eco": 14891,
+     "eco": 15111,
      "fin": 16572
     },
     {
@@ -2964,12 +2964,12 @@
     },
     {
      "n": "Resto del equipo",
-     "eco": 11476,
+     "eco": 10876,
      "fin": 11618
     },
     {
      "n": "Herramientas y otros",
-     "eco": 12459,
+     "eco": 10459,
      "fin": 12373
     },
     {
@@ -2989,14 +2989,14 @@
     }
    ],
    "totalIngresos": {
-    "facturado": 133397.87,
+    "facturado": 131397.87,
     "cobrado": 76125.87
    },
    "totalEgresos": {
-    "costo": 86762.31,
-    "pagado": 115266.16
+    "costo": 83891.6,
+    "pagado": 115939.63
    },
-   "nota": "Noviembre facturó US$133.398 con US$86.762 de costos: resultado del trabajo +US$46.636. Entraron US$76.126 y salieron US$115.266: resultado de caja −US$39.140. El saldo pasa de US$85.057 a US$45.917.",
+   "nota": "Noviembre facturó US$131.398, de los que falta cobrar US$67.018. Entraron US$76.126 y el mes costó US$83.892: resultado −US$7.766. De la cuenta salieron US$115.940, con préstamo y adelantos. El saldo pasa de US$85.057 a US$45.244.",
    "proporciones": {
     "ingresos": {
      "base": "caja",
@@ -3021,27 +3021,27 @@
     },
     "egresos": {
      "base": "costo del mes",
-     "total": 86762,
+     "total": 83892,
      "partes": [
       {
        "cat": "Reparto a los cinco",
-       "val": 35693,
-       "pct": 41
+       "val": 35202,
+       "pct": 42
       },
       {
        "cat": "Contenido y diseño",
-       "val": 14891,
-       "pct": 17
+       "val": 15111,
+       "pct": 18
       },
       {
        "cat": "Comercial · curso y Founders",
        "val": 12243,
-       "pct": 14
+       "pct": 15
       },
       {
        "cat": "Resto del equipo y herramientas",
-       "val": 23935,
-       "pct": 28
+       "val": 21335,
+       "pct": 25
       }
      ]
     }
@@ -3202,9 +3202,9 @@
   {
    "mes": "Noviembre",
    "cobrado": 76125.87,
-   "pagado": 115266.16,
-   "resCaja": -39140.29,
-   "saldoFinal": 45916.64
+   "pagado": 115939.63,
+   "resCaja": -39813.76,
+   "saldoFinal": 45244.24
   }
  ],
  "cursoB2CMensual": [
@@ -3261,7 +3261,7 @@
   },
   {
    "mes": "Noviembre",
-   "facturado": 93750,
+   "facturado": 91750,
    "cobrado": 51295
   }
  ],
@@ -12494,7 +12494,7 @@
     "ingresos": [
      {
       "n": "La cáscara · B2C",
-      "eco": 93750,
+      "eco": 91750,
       "fin": 51295,
       "tag": "b2c"
      },
@@ -12534,33 +12534,33 @@
     "egresos": [
      {
       "n": "Reparto a los cinco",
-      "eco": 35693,
-      "fin": 25279.54,
+      "eco": 35202.29,
+      "fin": 25953.01,
       "sub": [
        {
         "n": "Franco",
-        "eco": 8794,
+        "eco": 8680.75,
         "fin": 8347.49
        },
        {
         "n": "Fede",
-        "eco": 8104,
+        "eco": 7841.18,
         "fin": 1567.1,
         "s": "Otros 3.000 de octubre los cobró ese mes"
        },
        {
         "n": "Teo",
-        "eco": 6590,
+        "eco": 6529.16,
         "fin": 4101
        },
        {
         "n": "Facu",
-        "eco": 6224,
-        "fin": 7650.51
+        "eco": 6620.66,
+        "fin": 8323.98
        },
        {
         "n": "Juana",
-        "eco": 5981,
+        "eco": 5530.54,
         "fin": 3613.44
        }
       ]
@@ -12604,7 +12604,7 @@
      },
      {
       "n": "Contenido",
-      "eco": 8926.25,
+      "eco": 9146.25,
       "fin": 10450.9,
       "sub": [
        {
@@ -12688,8 +12688,18 @@
         "fin": 250
        },
        {
-        "n": "Otros",
-        "eco": 530,
+        "n": "Tomi Hernández",
+        "eco": 300,
+        "fin": null
+       },
+       {
+        "n": "María José García",
+        "eco": 250,
+        "fin": null
+       },
+       {
+        "n": "Federica Conde",
+        "eco": 200,
         "fin": null
        }
       ]
@@ -12748,7 +12758,7 @@
      },
      {
       "n": "Resto del equipo",
-      "eco": 11476,
+      "eco": 10876,
       "fin": 11618,
       "sub": [
        {
@@ -12793,12 +12803,12 @@
        },
        {
         "n": "Flor",
-        "eco": 400,
+        "eco": null,
         "fin": 800
        },
        {
         "n": "Mora",
-        "eco": 200,
+        "eco": null,
         "fin": 200
        }
       ]
@@ -12964,12 +12974,12 @@
      },
      {
       "n": "Evento",
-      "eco": 2926.56,
+      "eco": 926.56,
       "fin": 2926.56,
       "sub": [
        {
         "n": "Airbnb",
-        "eco": 2000,
+        "eco": null,
         "fin": 2000
        },
        {
@@ -13032,13 +13042,13 @@
       "fin": 1345.47
      }
     ],
-    "totIngEco": 133398,
+    "totIngEco": 131398,
     "totIngFin": 76126,
-    "totEgrEco": 86762,
-    "totEgrFin": 115266,
+    "totEgrEco": 83892,
+    "totEgrFin": 115940,
     "colEco": "Trabajo de noviembre",
     "colFin": "Caja de noviembre",
-    "sub": "Son dos cuentas distintas. <b>Trabajo de noviembre</b>: lo que se facturó y lo que costó el mes, aunque se cobre o se pague después. <b>Caja de noviembre</b>: la plata que entró y salió de la cuenta en el mes, que incluye sobre todo pagos del trabajo de octubre."
+    "sub": "Son dos cuentas distintas. <b>Trabajo de noviembre</b>: lo que se facturó y lo que costó el mes, aunque se cobre o se pague después. El resultado se calcula sobre lo cobrado, no sobre lo facturado. <b>Caja de noviembre</b>: la plata que entró y salió de la cuenta en el mes, que incluye sobre todo pagos del trabajo de octubre."
    },
    "slides": [
     {
@@ -13047,19 +13057,19 @@
      "kicker": "Informe mensual · 2026",
      "no": "Mes 11",
      "month": "Noviembre",
-     "sub": "Los números de noviembre: lo facturado y sus costos, lo que entró y salió de la cuenta.",
+     "sub": "Los números de noviembre: lo facturado, lo cobrado, los costos y la caja.",
      "meta": [
       {
-       "label": "Resultado del trabajo",
-       "value": "+US$46.636"
+       "label": "Facturado",
+       "value": "US$131.398"
       },
       {
-       "label": "Resultado de caja",
-       "value": "−US$39.140"
+       "label": "Cobrado",
+       "value": "US$76.126"
       },
       {
        "label": "Saldo final",
-       "value": "US$45.917"
+       "value": "US$45.244"
       }
      ]
     },
@@ -13070,19 +13080,20 @@
      "title": "El trabajo y la <span class=\"em\">caja</span>",
      "trabajo": {
       "tag": "El trabajo del mes",
-      "sub": "Lo facturado por el trabajo de noviembre y sus costos, se haya cobrado o pagado o no.",
+      "sub": "Lo cobrado en noviembre menos los costos del mes. Lo facturado, US$131.398, va aparte.",
       "io": [
        {
-        "l": "Facturado",
-        "v": "US$133.398"
+        "l": "Cobrado",
+        "v": "US$76.126"
        },
        {
         "l": "Costos",
-        "v": "US$86.762"
+        "v": "US$83.892"
        }
       ],
-      "resL": "Resultado del trabajo",
-      "resFig": "+US$46.636"
+      "resL": "Resultado del mes",
+      "resFig": "−US$7.766",
+      "resNeg": true
      },
      "caja": {
       "tag": "La caja del mes",
@@ -13094,11 +13105,11 @@
        },
        {
         "l": "Salió",
-        "v": "US$115.266"
+        "v": "US$115.940"
        }
       ],
       "resL": "Resultado de caja",
-      "resFig": "−US$39.140",
+      "resFig": "−US$39.814",
       "resNeg": true
      },
      "flow": [
@@ -13113,7 +13124,7 @@
       },
       {
        "l": "− Pagos del trabajo",
-       "v": "US$78.925"
+       "v": "US$79.598"
       },
       {
        "l": "− Préstamo y adelantos",
@@ -13121,7 +13132,7 @@
       },
       {
        "l": "Saldo final",
-       "v": "US$45.917",
+       "v": "US$45.244",
        "accent": true
       }
      ],
@@ -13130,10 +13141,10 @@
     },
     {
      "type": "tabla",
-     "label": "La rentabilidad",
-     "kicker": "Rentabilidad",
-     "title": "La <span class=\"em\">rentabilidad</span> del mes",
-     "sub": "Calculada sobre lo facturado en noviembre. Montos en dólares, sin el US$.",
+     "label": "El resultado del mes",
+     "kicker": "El resultado del mes",
+     "title": "El <span class=\"em\">resultado</span> del mes",
+     "sub": "Calculado sobre lo cobrado en noviembre, igual que las comisiones y el reparto. Montos en dólares, sin el US$.",
      "cols": [
       {
        "l": "Concepto",
@@ -13144,16 +13155,16 @@
        "w": "1fr"
       },
       {
-       "l": "% de lo facturado",
+       "l": "% de lo cobrado",
        "w": "1fr"
       }
      ],
      "rows": [
       {
-       "nm": "Facturado",
+       "nm": "Cobrado",
        "cells": [
         {
-         "v": "133.398",
+         "v": "76.125,87",
          "em": true
         },
         "100%"
@@ -13164,10 +13175,10 @@
        "s": "Equipo, contenido, comercial, herramientas y gastos",
        "cells": [
         {
-         "v": "−51.069",
+         "v": "−48.689,31",
          "em": true
         },
-        "38,3%"
+        "64,0%"
        ]
       },
       {
@@ -13175,11 +13186,11 @@
        "tot": true,
        "cells": [
         {
-         "v": "82.329",
+         "v": "27.436,56",
          "em": true
         },
         {
-         "v": "61,7%",
+         "v": "36,0%",
          "em": true
         }
        ]
@@ -13189,23 +13200,23 @@
        "s": "Socios, Franco y Teo",
        "cells": [
         {
-         "v": "−35.693",
+         "v": "−35.202,29",
          "em": true
         },
-        "26,8%"
+        "46,2%"
        ]
       },
       {
-       "nm": "EBITDA",
-       "s": "Resultado del trabajo",
+       "nm": "Resultado del mes",
+       "s": "Lo cobrado menos todos los costos",
        "tot": true,
        "cells": [
         {
-         "v": "46.636",
+         "v": "−7.765,73",
          "em": true
         },
         {
-         "v": "35,0%",
+         "v": "−10,2%",
          "em": true
         }
        ]
@@ -13274,10 +13285,10 @@
        "s": "El reparto de octubre, pagado en noviembre",
        "cells": [
         {
-         "v": "−25.280",
+         "v": "−25.953",
          "em": true
         },
-        "33,2%"
+        "34,1%"
        ]
       },
       {
@@ -13286,11 +13297,11 @@
        "tot": true,
        "cells": [
         {
-         "v": "−2.799",
+         "v": "−3.472",
          "em": true
         },
         {
-         "v": "−3,7%",
+         "v": "−4,6%",
          "em": true
         }
        ]
@@ -13303,10 +13314,10 @@
      "kicker": "02 · Ingresos",
      "title": "De dónde entró la plata",
      "totals": {
-      "fact": "US$133.398",
-      "factSmall": "Trabajo facturado en noviembre",
+      "fact": "US$131.398",
+      "factSmall": "De esto, falta cobrar US$67.018",
       "cob": "US$76.126",
-      "cobSmall": "Las cuotas se cobran en los meses siguientes"
+      "cobSmall": "Incluye cuotas de ventas anteriores"
      },
      "rowsMarginTop": "20px",
      "bars": [
@@ -13338,60 +13349,834 @@
      "pageNum": "02"
     },
     {
+     "type": "tabla",
+     "label": "Lo que se vendió",
+     "kicker": "Unidades vendidas",
+     "title": "Lo que se <span class=\"em\">vendió</span>",
+     "sub": "Las ventas cerradas en noviembre, por producto. Es el valor de los contratos, no lo facturado ni lo cobrado.",
+     "cols": [
+      {
+       "l": "Producto",
+       "w": "2.2fr"
+      },
+      {
+       "l": "Unidades",
+       "w": ".8fr"
+      },
+      {
+       "l": "Ticket promedio",
+       "w": "1.1fr"
+      },
+      {
+       "l": "Valor vendido",
+       "w": "1.1fr"
+      }
+     ],
+     "rows": [
+      {
+       "nm": "La cáscara · B2C",
+       "s": "Curso propio",
+       "cells": [
+        {
+         "v": "50",
+         "em": true
+        },
+        "US$1.876",
+        "US$93.800"
+       ]
+      },
+      {
+       "nm": "Cáscara Founders",
+       "s": "Aceleradora",
+       "cells": [
+        {
+         "v": "6",
+         "em": true
+        },
+        "US$4.000",
+        "US$24.000"
+       ]
+      },
+      {
+       "nm": "Founders Group",
+       "s": "Aceleradora",
+       "cells": [
+        {
+         "v": "2",
+         "em": true
+        },
+        "US$2.300",
+        "US$4.600"
+       ]
+      },
+      {
+       "nm": "Cáscara TV",
+       "s": "Primera venta",
+       "cells": [
+        {
+         "v": "1",
+         "em": true
+        },
+        "US$1.000",
+        "US$1.000"
+       ]
+      },
+      {
+       "nm": "Total del mes",
+       "tot": true,
+       "cells": [
+        {
+         "v": "59",
+         "em": true
+        },
+        {
+         "v": "—",
+         "dim": true
+        },
+        {
+         "v": "US$123.400",
+         "em": true
+        }
+       ]
+      }
+     ]
+    },
+    {
      "type": "egresos",
      "label": "Costo y pagos",
      "kicker": "03 · Egresos",
      "title": "Lo que costó y lo que se <span class=\"em\">pagó</span>",
      "rowsGap": "12px",
-     "sub": "El <b>costo de noviembre</b> se resta de lo facturado y se paga sobre todo en diciembre. Lo <b>pagado en noviembre</b> salió de la caja y es sobre todo trabajo de octubre.",
+     "sub": "El <b>costo de noviembre</b> es el trabajo del mes y se paga sobre todo en diciembre. Lo <b>pagado en noviembre</b> salió de la caja y es sobre todo trabajo de octubre.",
      "legendEco": "Costo de noviembre",
      "legendFin": "Pagado en noviembre",
      "groups": [
       {
        "label": "Reparto a los cinco",
        "small": "Socios, Franco y Teo",
-       "eco": "US$35.693",
+       "eco": "US$35.202",
        "ecoW": "100%",
-       "fin": "US$25.280",
-       "finW": "71%"
+       "fin": "US$25.953",
+       "finW": "74%"
       },
       {
        "label": "Contenido y diseño",
        "small": "Producción y diseño",
-       "eco": "US$14.891",
-       "ecoW": "42%",
+       "eco": "US$15.111",
+       "ecoW": "43%",
        "fin": "US$16.572",
-       "finW": "46%"
+       "finW": "47%"
       },
       {
        "label": "Comercial",
        "small": "Curso 9.957 · Founders 2.285<br>18,7% de lo cobrado por curso y Founders",
        "eco": "US$12.243",
-       "ecoW": "34%",
-       "fin": "US$13.082",
+       "ecoW": "35%",
+       "fin": "US$13.083",
        "finW": "37%"
       },
       {
        "label": "Resto del equipo",
        "small": "Equipo de apoyo",
-       "eco": "US$11.476",
-       "ecoW": "32%",
+       "eco": "US$10.876",
+       "ecoW": "31%",
        "fin": "US$11.618",
        "finW": "33%"
       },
       {
        "label": "Herramientas y otros",
        "small": "Herramientas, pauta e inversión",
-       "eco": "US$12.459",
-       "ecoW": "35%",
+       "eco": "US$10.459",
+       "ecoW": "30%",
        "fin": "US$12.373",
        "finW": "35%"
       }
      ],
      "foot": "",
-     "footRight": "Costo del mes · <b>US$86.762</b> &nbsp;·&nbsp; pagado por trabajo · <b>US$78.925</b>",
+     "footRight": "Costo del mes · <b>US$83.892</b> &nbsp;·&nbsp; pagado por trabajo · <b>US$79.598</b>",
      "footMarginTop": "26px",
      "pageNum": "03"
+    },
+    {
+     "type": "tabla",
+     "label": "La Cáscara",
+     "kicker": "Las unidades",
+     "title": "La cuenta de La <span class=\"em\">Cáscara</span>",
+     "sub": "Facturó US$91.750 en noviembre. La cuenta sale de lo cobrado. Montos en dólares, redondeados.",
+     "cols": [
+      {
+       "l": "Concepto",
+       "w": "2.4fr"
+      },
+      {
+       "l": "Noviembre",
+       "w": "1fr"
+      },
+      {
+       "l": "% de lo cobrado",
+       "w": "1fr"
+      }
+     ],
+     "rows": [
+      {
+       "nm": "Cobrado",
+       "cells": [
+        {
+         "v": "51.295",
+         "em": true
+        },
+        {
+         "v": "100%",
+         "dim": true
+        }
+       ]
+      },
+      {
+       "nm": "Comercial",
+       "cells": [
+        "−9.957",
+        {
+         "v": "19,4%",
+         "dim": true
+        }
+       ]
+      },
+      {
+       "nm": "Contenido",
+       "cells": [
+        "−2.961",
+        {
+         "v": "5,8%",
+         "dim": true
+        }
+       ]
+      },
+      {
+       "nm": "Diseño",
+       "cells": [
+        "−3.144",
+        {
+         "v": "6,1%",
+         "dim": true
+        }
+       ]
+      },
+      {
+       "nm": "Cámaras y DJ",
+       "cells": [
+        "−615",
+        {
+         "v": "1,2%",
+         "dim": true
+        }
+       ]
+      },
+      {
+       "nm": "Herramientas",
+       "cells": [
+        "−1.586",
+        {
+         "v": "3,1%",
+         "dim": true
+        }
+       ]
+      },
+      {
+       "nm": "Pauta",
+       "cells": [
+        "−400",
+        {
+         "v": "0,8%",
+         "dim": true
+        }
+       ]
+      },
+      {
+       "nm": "Aye",
+       "cells": [
+        "−630",
+        {
+         "v": "1,2%",
+         "dim": true
+        }
+       ]
+      },
+      {
+       "nm": "Queda para repartir",
+       "tot": true,
+       "cells": [
+        {
+         "v": "32.001",
+         "em": true
+        },
+        {
+         "v": "62,4%",
+         "em": true
+        }
+       ]
+      },
+      {
+       "nm": "A los cinco, 80%",
+       "cells": [
+        "25.601",
+        {
+         "v": "49,9%",
+         "dim": true
+        }
+       ]
+      },
+      {
+       "nm": "A Cáscara, 20%",
+       "cells": [
+        "6.400",
+        {
+         "v": "12,5%",
+         "dim": true
+        }
+       ]
+      }
+     ],
+     "dense": true
+    },
+    {
+     "type": "tabla",
+     "label": "Founders",
+     "kicker": "Las unidades",
+     "title": "La cuenta de Cáscara <span class=\"em\">Founders</span>",
+     "sub": "Facturó US$27.500 en noviembre. La cuenta sale de lo cobrado. Montos en dólares, redondeados.",
+     "cols": [
+      {
+       "l": "Concepto",
+       "w": "2.4fr"
+      },
+      {
+       "l": "Noviembre",
+       "w": "1fr"
+      },
+      {
+       "l": "% de lo cobrado",
+       "w": "1fr"
+      }
+     ],
+     "rows": [
+      {
+       "nm": "Cobrado",
+       "cells": [
+        {
+         "v": "14.183",
+         "em": true
+        },
+        {
+         "v": "100%",
+         "dim": true
+        }
+       ]
+      },
+      {
+       "nm": "Comercial",
+       "cells": [
+        "−2.285",
+        {
+         "v": "16,1%",
+         "dim": true
+        }
+       ]
+      },
+      {
+       "nm": "Contenido y diseño",
+       "cells": [
+        "−1.773",
+        {
+         "v": "12,5%",
+         "dim": true
+        }
+       ]
+      },
+      {
+       "nm": "Herramientas",
+       "cells": [
+        "−531",
+        {
+         "v": "3,7%",
+         "dim": true
+        }
+       ]
+      },
+      {
+       "nm": "Pauta",
+       "cells": [
+        "−100",
+        {
+         "v": "0,7%",
+         "dim": true
+        }
+       ]
+      },
+      {
+       "nm": "Aye",
+       "cells": [
+        "−270",
+        {
+         "v": "1,9%",
+         "dim": true
+        }
+       ]
+      },
+      {
+       "nm": "Queda para repartir",
+       "tot": true,
+       "cells": [
+        {
+         "v": "9.224",
+         "em": true
+        },
+        {
+         "v": "65,0%",
+         "em": true
+        }
+       ]
+      },
+      {
+       "nm": "A los cinco, 90%",
+       "cells": [
+        "8.301",
+        {
+         "v": "58,5%",
+         "dim": true
+        }
+       ]
+      },
+      {
+       "nm": "A Cáscara, 10%",
+       "cells": [
+        "922",
+        {
+         "v": "6,5%",
+         "dim": true
+        }
+       ]
+      }
+     ],
+     "dense": true
+    },
+    {
+     "type": "tabla",
+     "label": "0800",
+     "kicker": "Las unidades",
+     "title": "La cuenta de <span class=\"em\">0800</span>",
+     "sub": "Facturó US$12.148 en noviembre. La cuenta sale de lo que pagó cada cliente. Montos en dólares, redondeados.",
+     "cols": [
+      {
+       "l": "Cliente",
+       "w": "2.1fr"
+      },
+      {
+       "l": "Cobrado",
+       "w": "1fr"
+      },
+      {
+       "l": "Contenido y diseño",
+       "w": "1.2fr"
+      },
+      {
+       "l": "Fede y Facu",
+       "w": "1fr"
+      },
+      {
+       "l": "Queda",
+       "w": "1fr"
+      }
+     ],
+     "rows": [
+      {
+       "nm": "Coderhouse",
+       "cells": [
+        "5.000",
+        "−1.424",
+        "−1.300",
+        {
+         "v": "2.276",
+         "em": true
+        }
+       ]
+      },
+      {
+       "nm": "Livo",
+       "cells": [
+        "4.780",
+        "−640",
+        {
+         "v": "—",
+         "dim": true
+        },
+        {
+         "v": "4.140",
+         "em": true
+        }
+       ]
+      },
+      {
+       "nm": "Lola",
+       "cells": [
+        "648",
+        {
+         "v": "—",
+         "dim": true
+        },
+        {
+         "v": "—",
+         "dim": true
+        },
+        {
+         "v": "648",
+         "em": true
+        }
+       ]
+      },
+      {
+       "nm": "Cocos",
+       "cells": [
+        {
+         "v": "—",
+         "dim": true
+        },
+        "−150",
+        {
+         "v": "—",
+         "dim": true
+        },
+        {
+         "v": "−150",
+         "em": true
+        }
+       ]
+      },
+      {
+       "nm": "Newro",
+       "cells": [
+        {
+         "v": "—",
+         "dim": true
+        },
+        "−150",
+        {
+         "v": "—",
+         "dim": true
+        },
+        {
+         "v": "−150",
+         "em": true
+        }
+       ]
+      },
+      {
+       "nm": "Easy Life, Milo y Celimax",
+       "cells": [
+        {
+         "v": "—",
+         "dim": true
+        },
+        "−134",
+        {
+         "v": "—",
+         "dim": true
+        },
+        {
+         "v": "−134",
+         "em": true
+        }
+       ]
+      },
+      {
+       "nm": "Delfi Ferro",
+       "cells": [
+        {
+         "v": "—",
+         "dim": true
+        },
+        "−2.544",
+        {
+         "v": "—",
+         "dim": true
+        },
+        {
+         "v": "−2.544",
+         "em": true
+        }
+       ],
+       "s": "Lo devuelve en enero"
+      },
+      {
+       "nm": "Sin cliente asignado",
+       "cells": [
+        {
+         "v": "—",
+         "dim": true
+        },
+        "−1.145",
+        {
+         "v": "—",
+         "dim": true
+        },
+        {
+         "v": "−1.145",
+         "em": true
+        }
+       ]
+      },
+      {
+       "nm": "Total clientes",
+       "tot": true,
+       "cells": [
+        "10.428",
+        "−6.187",
+        "−1.300",
+        {
+         "v": "2.941",
+         "em": true
+        }
+       ]
+      },
+      {
+       "nm": "Equipo fijo",
+       "s": "Azu 1.200 · Mila 1.500 · Aldi 1.500",
+       "cells": [
+        {
+         "v": "—",
+         "dim": true
+        },
+        {
+         "v": "—",
+         "dim": true
+        },
+        {
+         "v": "—",
+         "dim": true
+        },
+        {
+         "v": "−4.200",
+         "em": true
+        }
+       ]
+      },
+      {
+       "nm": "Resultado de 0800",
+       "tot": true,
+       "cells": [
+        {
+         "v": "—",
+         "dim": true
+        },
+        {
+         "v": "—",
+         "dim": true
+        },
+        {
+         "v": "—",
+         "dim": true
+        },
+        {
+         "v": "−1.259",
+         "em": true
+        }
+       ]
+      }
+     ],
+     "dense": true
+    },
+    {
+     "type": "tabla",
+     "label": "El reparto",
+     "kicker": "El reparto",
+     "title": "Cómo se calcula el <span class=\"em\">reparto</span>",
+     "sub": "Cada persona cobra un porcentaje de lo que se reparte en cada unidad. En 0800 son montos fijos. Montos en dólares, redondeados.",
+     "cols": [
+      {
+       "l": "Persona",
+       "w": "1.5fr"
+      },
+      {
+       "l": "% curso",
+       "w": ".8fr"
+      },
+      {
+       "l": "La cáscara",
+       "w": "1fr"
+      },
+      {
+       "l": "% Founders",
+       "w": ".9fr"
+      },
+      {
+       "l": "Founders",
+       "w": ".9fr"
+      },
+      {
+       "l": "0800",
+       "w": ".8fr"
+      },
+      {
+       "l": "Total",
+       "w": "1fr"
+      }
+     ],
+     "rows": [
+      {
+       "nm": "Franco",
+       "cells": [
+        {
+         "v": "19,2%",
+         "dim": true
+        },
+        "6.144",
+        {
+         "v": "27,5%",
+         "dim": true
+        },
+        "2.537",
+        {
+         "v": "—",
+         "dim": true
+        },
+        {
+         "v": "8.681",
+         "em": true
+        }
+       ]
+      },
+      {
+       "nm": "Fede",
+       "cells": [
+        {
+         "v": "18,4%",
+         "dim": true
+        },
+        "5.888",
+        {
+         "v": "12,5%",
+         "dim": true
+        },
+        "1.153",
+        "800",
+        {
+         "v": "7.841",
+         "em": true
+        }
+       ]
+      },
+      {
+       "nm": "Teo",
+       "cells": [
+        {
+         "v": "16,8%",
+         "dim": true
+        },
+        "5.376",
+        {
+         "v": "12,5%",
+         "dim": true
+        },
+        "1.153",
+        {
+         "v": "—",
+         "dim": true
+        },
+        {
+         "v": "6.529",
+         "em": true
+        }
+       ]
+      },
+      {
+       "nm": "Facu",
+       "cells": [
+        {
+         "v": "11,2%",
+         "dim": true
+        },
+        "3.584",
+        {
+         "v": "27,5%",
+         "dim": true
+        },
+        "2.537",
+        "500",
+        {
+         "v": "6.621",
+         "em": true
+        }
+       ]
+      },
+      {
+       "nm": "Juana",
+       "cells": [
+        {
+         "v": "14,4%",
+         "dim": true
+        },
+        "4.608",
+        {
+         "v": "10%",
+         "dim": true
+        },
+        "922",
+        {
+         "v": "—",
+         "dim": true
+        },
+        {
+         "v": "5.531",
+         "em": true
+        }
+       ]
+      },
+      {
+       "nm": "Total a los cinco",
+       "tot": true,
+       "cells": [
+        {
+         "v": "80%",
+         "dim": true
+        },
+        "25.601",
+        {
+         "v": "90%",
+         "dim": true
+        },
+        "8.301",
+        "1.300",
+        {
+         "v": "35.202",
+         "em": true
+        }
+       ]
+      },
+      {
+       "nm": "Cáscara",
+       "s": "Queda en la empresa",
+       "cells": [
+        {
+         "v": "20%",
+         "dim": true
+        },
+        "6.400",
+        {
+         "v": "10%",
+         "dim": true
+        },
+        "922",
+        {
+         "v": "—",
+         "dim": true
+        },
+        {
+         "v": "7.323",
+         "em": true
+        }
+       ]
+      }
+     ],
+     "dense": true
     },
     {
      "type": "tabla",
@@ -13414,10 +14199,10 @@
      "rows": [
       {
        "nm": "Reparto de octubre",
-       "s": "Franco 8.347 · Facu 7.651 · Teo 4.101 · Juana 3.613 · Fede 4.567 (3.000 pagados en octubre y 1.567 en noviembre)",
+       "s": "Franco 8.347 · Facu 8.324 · Teo 4.101 · Juana 3.613 · Fede 4.567 (3.000 pagados en octubre y 1.567 en noviembre)",
        "cells": [
         {
-         "v": "25.279,54",
+         "v": "25.953,01",
          "em": true
         }
        ]
@@ -13467,7 +14252,7 @@
        "tot": true,
        "cells": [
         {
-         "v": "66.551,96",
+         "v": "67.225,43",
          "em": true
         }
        ]
@@ -13589,7 +14374,7 @@
        "s": "Reparto de octubre, comercial, contenido, diseño y equipo",
        "cells": [
         {
-         "v": "66.551,96",
+         "v": "67.225,43",
          "em": true
         }
        ]
@@ -13610,7 +14395,7 @@
        "tot": true,
        "cells": [
         {
-         "v": "78.924,69",
+         "v": "79.598,16",
          "em": true
         }
        ]
@@ -13657,7 +14442,7 @@
        "tot": true,
        "cells": [
         {
-         "v": "115.266,16",
+         "v": "115.939,63",
          "em": true
         }
        ]
@@ -13700,15 +14485,15 @@
       {
        "t": "En qué se fue la plata",
        "s": "Pagos del trabajo, sin préstamo ni adelantos",
-       "donut": "conic-gradient(var(--cc-ink) 0 32.03%, var(--cc-ink-muted) 32.03% 53.03%, var(--cc-blue) 53.03% 69.60%, var(--cc-ink-faint) 69.60% 100%)",
-       "centerBig": "US$78.925",
+       "donut": "conic-gradient(var(--cc-ink) 0 32.61%, var(--cc-ink-muted) 32.61% 53.42%, var(--cc-blue) 53.42% 69.86%, var(--cc-ink-faint) 69.86% 100%)",
+       "centerBig": "US$79.598",
        "centerLabel": "Pagado",
        "legend": [
         {
-         "pc": "32%",
+         "pc": "33%",
          "dot": "var(--cc-ink)",
          "nm": "Reparto a los cinco",
-         "amt": "US$25.280"
+         "amt": "US$25.953"
         },
         {
          "pc": "21%",
@@ -13717,10 +14502,10 @@
          "amt": "US$16.572"
         },
         {
-         "pc": "17%",
+         "pc": "16%",
          "dot": "var(--cc-blue)",
          "nm": "Comercial · curso y Founders",
-         "amt": "US$13.082"
+         "amt": "US$13.083"
         },
         {
          "pc": "30%",
@@ -13741,7 +14526,7 @@
      "variant": "blue",
      "kicker": "05 · La lectura del mes",
      "big": "Noviembre, el segundo mes más <span class=\"em\" style=\"color:#fff;\">alto</span> del año.",
-     "note": "Noviembre facturó US$133.398 con US$86.762 de costos: resultado del trabajo +US$46.636. Entraron US$76.126 y salieron US$115.266: resultado de caja −US$39.140. El saldo pasa de US$85.057 a US$45.917.",
+     "note": "Noviembre facturó US$131.398, de los que falta cobrar US$67.018. Entraron US$76.126 y el mes costó US$83.892: resultado −US$7.766. De la cuenta salieron US$115.940, con préstamo y adelantos. El saldo pasa de US$85.057 a US$45.244.",
      "pageLabel": "11 · Noviembre 2026",
      "noteOpacity": "0.85",
      "pageNum": "05"
@@ -13759,7 +14544,7 @@
    "kpis": [
     {
      "l": "Facturación total",
-     "v": "US$741.082",
+     "v": "US$739.082",
      "s": "Todo el <b>trabajo facturado</b> en 11 meses."
     },
     {
@@ -13769,14 +14554,14 @@
     },
     {
      "l": "Falta cobrar",
-     "v": "US$105.438",
+     "v": "US$103.438",
      "s": "<b>Facturado que todavía no entró</b> — cuotas del curso y de Founders ya vendidas."
     },
     {
      "key": true,
      "l": "Saldo en cuenta",
-     "v": "US$45.917",
-     "s": "La plata que <b>hay al cierre de noviembre</b>. Coincide con el libro diario, que cierra el mes en US$45.918."
+     "v": "US$45.244",
+     "s": "La plata que <b>hay al cierre de noviembre</b>. Coincide con el libro diario, que cierra el mes en US$45.244."
     }
    ],
    "donuts": [
@@ -13922,16 +14707,16 @@
       "m": "Octubre"
      },
      {
-      "v": "US$133.398",
+      "v": "US$131.398",
       "vCob": "US$76.126",
-      "factH": 140,
+      "factH": 138,
       "cobH": 80,
       "m": "Noviembre"
      }
     ],
-    "foot": "Noviembre facturó US$133.398 y cobró US$76.126: es el segundo mes más alto del año en facturación, detrás de septiembre (US$142.900). Octubre había facturado US$45.875 y cobrado US$67.428. La barra llena es lo facturado por el trabajo del mes; la de contorno, lo que se cobró."
+    "foot": "Noviembre facturó US$131.398 y cobró US$76.126: es el segundo mes más alto del año en facturación, detrás de septiembre (US$142.900). Octubre había facturado US$45.875 y cobrado US$67.428. La barra llena es lo facturado por el trabajo del mes; la de contorno, lo que se cobró."
    },
-   "dashNote": "<b>Facturación = cobrado + falta cobrar</b> (US$741.082 = 635.644 + 105.438). A la cuenta entraron US$648.294 en total: esos US$635.644 de facturación más US$12.650 de las cuentas personales de Juana y Fede, que no son ventas. <b>Desde noviembre 0800 incluye a Livo</b>; en los meses anteriores Livo figura aparte.",
+   "dashNote": "<b>Facturación = cobrado + falta cobrar</b> (US$739.082 = 635.644 + 103.438). A la cuenta entraron US$648.294 en total: esos US$635.644 de facturación más US$12.650 de las cuentas personales de Juana y Fede, que no son ventas. <b>Desde noviembre 0800 incluye a Livo</b>; en los meses anteriores Livo figura aparte.",
    "unidades": {
     "t": "Las unidades vendidas, mes a mes",
     "sub": "Ventas cerradas por producto, según la fecha de cierre en Airtable",
@@ -14106,7 +14891,7 @@
      59
     ],
     "total": 810,
-    "foot": "810 unidades entre febrero y noviembre. <b>Noviembre es el mes más alto del curso desde julio: 50 ventas cerradas contra 7 en octubre</b>, por un valor de contrato de US$94.100. Founders cerró 6 por US$25.000 y Founders Group 2 por US$4.600; aparece además la primera venta de Cáscara TV. El curso suma 339 en el año y los dos workshops 353, a un ticket de US$27. Son ventas cerradas por fecha de cierre, no facturación: la planilla descuenta las reservas caídas y los planes de pago reparten el cobro en cuotas."
+    "foot": "810 unidades entre febrero y noviembre. <b>Noviembre es el mes más alto del curso desde julio: 50 ventas cerradas contra 7 en octubre</b>, por un valor de contrato de US$93.800. Founders cerró 6 por US$24.000 y Founders Group 2 por US$4.600; aparece además la primera venta de Cáscara TV. El curso suma 339 en el año y los dos workshops 353, a un ticket de US$27. Son ventas cerradas por fecha de cierre, no facturación: la planilla descuenta las reservas caídas y los planes de pago reparten el cobro en cuotas."
    }
   },
   "sections": [
@@ -14320,16 +15105,15 @@
       "href": "mes.html?m=noviembre",
       "no": "11",
       "month": "Noviembre",
-      "head": "Facturado US$133.398 con US$86.762 de costos. El saldo baja a US$45.917.",
+      "head": "Facturado US$131.398, cobrado US$76.126. El saldo baja a US$45.244.",
       "metrics": [
        {
-        "label": "Trabajo",
-        "value": "+US$46.636",
-        "cls": "pos"
+        "label": "Cobrado",
+        "value": "US$76.126"
        },
        {
         "label": "Caja",
-        "value": "−US$39.140",
+        "value": "−US$39.814",
         "cls": "neg"
        }
       ]
@@ -14427,7 +15211,7 @@
       "no": "→",
       "noStyle": "color:var(--cc-blue-lt);",
       "month": "La caja que venía",
-      "head": "Proyección hecha al 10 de noviembre. Noviembre terminó cerrando en US$45.917.",
+      "head": "Proyección hecha al 10 de noviembre. Noviembre terminó cerrando en US$45.244.",
       "metrics": [
        {
         "label": "Proyectado al 30 nov",
@@ -14436,7 +15220,7 @@
        },
        {
         "label": "Cerró en",
-        "value": "US$45.917",
+        "value": "US$45.244",
         "cls": "num"
        }
       ]

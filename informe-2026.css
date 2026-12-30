@@ -524,6 +524,7 @@ a.g-doc{ color:var(--klein); }
 .grande .tabla .g-name small{ font-size:25px; line-height:1.3; }
 .grande .tabla .g-v{ font-size:36px; }
 .grande .tabla .g-s{ font-size:32px; }
+.grande .tabla .g-pend{ font-size:30px; }
 .grande .tabla--dense .gtable__r{ padding:8px 0; }
 .grande .tabla--dense .g-name b{ font-size:31px; }
 .grande .tabla--dense .g-v{ font-size:34px; }
