@@ -12709,6 +12709,91 @@
      ]
     },
     {
+     "type": "tabla",
+     "label": "El flujo de caja operativo",
+     "kicker": "Flujo de caja operativo",
+     "title": "La <span class=\"em\">caja</span> del trabajo",
+     "sub": "Calculada sobre lo que entró en noviembre, sin contar préstamo y adelantos. Montos en dólares, sin el US$.",
+     "cols": [
+      {
+       "l": "Concepto",
+       "w": "3fr"
+      },
+      {
+       "l": "Noviembre",
+       "w": "1fr"
+      },
+      {
+       "l": "% de lo que entró",
+       "w": "1fr"
+      }
+     ],
+     "rows": [
+      {
+       "nm": "Entró",
+       "s": "Cobros de noviembre",
+       "cells": [
+        {
+         "v": "76.126",
+         "em": true
+        },
+        "100%"
+       ]
+      },
+      {
+       "nm": "Pagos sin el reparto",
+       "s": "Equipo, contenido, comercial, herramientas y gastos",
+       "cells": [
+        {
+         "v": "−53.645",
+         "em": true
+        },
+        "70,5%"
+       ]
+      },
+      {
+       "nm": "Caja antes del reparto",
+       "tot": true,
+       "cells": [
+        {
+         "v": "22.481",
+         "em": true
+        },
+        {
+         "v": "29,5%",
+         "em": true
+        }
+       ]
+      },
+      {
+       "nm": "Reparto a los cinco",
+       "s": "El reparto de octubre, pagado en noviembre",
+       "cells": [
+        {
+         "v": "−25.280",
+         "em": true
+        },
+        "33,2%"
+       ]
+      },
+      {
+       "nm": "Flujo de caja operativo",
+       "s": "Lo que entró menos los pagos del trabajo",
+       "tot": true,
+       "cells": [
+        {
+         "v": "−2.799",
+         "em": true
+        },
+        {
+         "v": "−3,7%",
+         "em": true
+        }
+       ]
+      }
+     ]
+    },
+    {
      "type": "barras",
      "label": "De dónde entró",
      "kicker": "02 · Ingresos",
@@ -12830,7 +12915,7 @@
      "rows": [
       {
        "nm": "Reparto de octubre",
-       "s": "Franco 8.347 · Facu 7.651 · Teo 4.101 · Juana 3.613 · Fede 1.567",
+       "s": "Franco 8.347 · Facu 7.651 · Teo 4.101 · Juana 3.613 · Fede 4.567 (3.000 pagados en octubre y 1.567 en noviembre)",
        "cells": [
         {
          "v": "25.279,54",
